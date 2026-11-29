@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "dateLabel": "samedi 28 novembre 2026",
+ "date": "2026-11-29",
+ "dateLabel": "dimanche 29 novembre 2026",
  "picks": [
   {
    "sym": "MT.AS",
@@ -16,12 +16,12 @@
    "stop": 47.66816504442373,
    "target": 65.233253079033,
    "rr": 1.499999999999999,
-   "pTarget": 0.31725,
+   "pTarget": 0.3215,
    "holdDays": 63,
    "reviewDate": "2027-03-03T08:00:00.000Z",
    "validUntil": "2026-12-04T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.4431284889148002,
+   "expectancy": 0.6411187401208744,
    "price": 54.459999084472656,
    "chg": 4.730767470139718,
    "sizePct": 7.784504146876607,
@@ -105,29 +105,8 @@
     "hi52": 68.56,
     "lo52": 36.13
    },
-   "news": [
-    {
-     "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
-     "source": "Boursorama",
-     "time": 1795853776000,
-     "tone": "neutre"
-    },
-    {
-     "title": "Défense et acier en vedette : le CAC 40 clôture en hausse à 8156 points, S&P attendu au tournant sur la dette française",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSHpqcm0yOE9NNmdRUGVYZUYwWHRjcWJac2xVNjB2NmZUbjVvUTRiQ3FDc0xucWdaTDFIMDVHOEpHa21jSWUyY0FVOGJUY25VQk5FRmVHaU4xcjBKQklGbG1xd2MxOGpoUzFwejNnX2xGS1AzN1FVNnVGMGV2SXdTSml4TGJacC1WZ2pnVHVoQVg0eDNtbjdyLVB4N3BKZnRrX2FwUkgtc0tueFd4ZVlYQ19ZSFI5X2d0cFNMVWRTYTF4WDROUDVUV0Z2SHd3LXpPa09PVUFzdWY1U2RyT05kWjJDem9WRi0tSFdDY01hUTlDSV82Yjc2UngySEVoTW1HQ01ySTliYw?oc=5",
-     "source": "Idéal Investisseur",
-     "time": 1795799040000,
-     "tone": "positif"
-    }
-   ],
-   "ctx": {
-    "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
-    "source": "Boursorama",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
+   "news": [],
+   "ctx": null,
    "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 54,69 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
@@ -142,19 +121,19 @@
    "zoneLo": 13.866598555188606,
    "zoneHi": 13.946393762990752,
    "stop": 13.068646477167153,
-   "target": 16.086419297166643,
-   "rr": 2.781897313284968,
-   "pTarget": 0.2865,
+   "target": 16.087736391512696,
+   "rr": 2.7835479065753805,
+   "pTarget": 0.29525,
    "holdDays": 63,
    "reviewDate": "2027-03-03T08:00:00.000Z",
    "validUntil": "2026-12-04T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.5817170810143102,
+   "expectancy": 0.7861936504424671,
    "price": 13.84000015258789,
    "chg": 0.1809668690840205,
    "sizePct": 17.377733496942916,
    "riskPct": 5.754490366513675,
-   "gainPct": 16.008401289928624,
+   "gainPct": 16.017899613117333,
    "perf": {
     "w1": 2.518519648799189,
     "m1": 5.810399337269256,
@@ -227,36 +206,15 @@
     "fpe": 7.6833396,
     "eps": 2.15,
     "epsFwd": 1.8013,
-    "yield": 7.02,
+    "yield": 7.01,
     "rating": "2.8 - Hold",
     "target": null,
     "hi52": 17.535,
     "lo52": 12.885
    },
    "earningsWarning": "Résultats prévus le 16/02/2027 (date estimée) : risque de forte variation pendant la position.",
-   "news": [
-    {
-     "title": "\"On ne voit pas le besoin\" : Carrefour Market veut changer les horaires de ce magasin de la Creuse, les salariés s'y opposent",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaWxRM2pIbDNTbjJFTTZLem9GNk9ncmhBVkJudUk5VDNhZHBhdXVjcm9QQWVVUUFZaGx3Q21iX21HLUpFQzM2QkotRUlKN3k2aUgxaDF0eHFrd2EtcC1PLVhsY3ozMmZ0UDgyeXlWcm4zeVo3djV2SmRYVFpSclBLOEdyWkNqWnBwemV2YmxFMjVjOUwwb0JvVjRhVWtXaXpFUWx5T211eXJUZWgybE5LZkNHZkRwR2RCTHlnQ3NWSTh2aVVad0JlT1BtQ190SjZnNWlRUzUzYzBIUVBPaW5wYWwzZU1NU2NlU2lZRFpVREhpZkE?oc=5",
-     "source": "melty.fr",
-     "time": 1795870840000,
-     "tone": "neutre"
-    },
-    {
-     "title": "Carrefour : la Cour suprême a tranché contre sa carte de fidélité, un million de consommateurs mécontents à cause des intérêts abusifs",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbmxpOVUtZldnVVEwNFU3T2NJTmItMkFib2ktR0h4QUNvVmNhSFZ3Ylc3RlkxekVfZ0Myb3ItQzVscHg3YjJTeWU5bHZZQkFkeTFjNmRZN05NWllQRUdXdVdGbWZrQzZJc2g0S09RTVMzSHE0Qm1tSWhxTndkcVdNUmRQQzllQ0Q5RjlEU1FjTGZFR0Z2Yk5neXdmeGpQN1JNTTZGbXFUUk8wYnhkZFFDWVZhMy1ncTNiTEhGXzRVMUVub0FIN3RsS0Y3eDJISEJobFplSDBtc1lBMlNPY1d4VnZKbUV6dVpEMHhJTXZ5VEpLeFJBb3BKYzRVRmxPZm9EZnc?oc=5",
-     "source": "melty.fr",
-     "time": 1795825114000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": {
-    "title": "\"On ne voit pas le besoin\" : Carrefour Market veut changer les horaires de ce magasin de la Creuse, les salariés s'y opposent",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaWxRM2pIbDNTbjJFTTZLem9GNk9ncmhBVkJudUk5VDNhZHBhdXVjcm9QQWVVUUFZaGx3Q21iX21HLUpFQzM2QkotRUlKN3k2aUgxaDF0eHFrd2EtcC1PLVhsY3ozMmZ0UDgyeXlWcm4zeVo3djV2SmRYVFpSclBLOEdyWkNqWnBwemV2YmxFMjVjOUwwb0JvVjRhVWtXaXpFUWx5T211eXJUZWgybE5LZkNHZkRwR2RCTHlnQ3NWSTh2aVVad0JlT1BtQ190SjZnNWlRUzUzYzBIUVBPaW5wYWwzZU1NU2NlU2lZRFpVREhpZkE?oc=5",
-    "source": "melty.fr",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
+   "news": [],
+   "ctx": null,
    "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 13,87 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
@@ -271,19 +229,19 @@
    "zoneLo": 25.31999969482422,
    "zoneHi": 25.562676817485777,
    "stop": 22.893228468208644,
-   "target": 29.56861628340049,
-   "rr": 1.7507281040666864,
-   "pTarget": 0.33375,
+   "target": 29.52817376864567,
+   "rr": 1.734062950668101,
+   "pTarget": 0.34425,
    "holdDays": 63,
    "reviewDate": "2027-03-03T08:00:00.000Z",
    "validUntil": "2026-12-04T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.7232405574503058,
+   "expectancy": 0.909498384681781,
    "price": 25.209999084472656,
    "chg": -0.434441594302426,
    "sizePct": 10.433616245786798,
    "riskPct": 9.584404644016022,
-   "gainPct": 16.779686571026115,
+   "gainPct": 16.61996099739947,
    "perf": {
     "w1": 3.616930388516648,
     "m1": 4.216612351781324,
@@ -356,7 +314,7 @@
     "fpe": 10.474271,
     "eps": 2.06,
     "epsFwd": 2.40685,
-    "yield": 5.25,
+    "yield": 5.28,
     "rating": "2.1 - Buy",
     "target": null,
     "hi52": 30.85,
@@ -367,133 +325,112 @@
    "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 25,32 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
-   "sym": "STMPA.PA",
-   "name": "STMicroelectronics",
+   "sym": "ML.PA",
+   "name": "Michelin",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
    "pUp": 0.5544581132783674,
-   "expPct": 1.0093358457728963,
-   "start": "Acheter si le cours depasse 37,69 en seance (plus haut d'hier)",
-   "zoneLo": 37.689998626708984,
-   "zoneHi": 38.41295205777257,
-   "stop": 30.46046431607313,
-   "target": 48.53430009266277,
-   "rr": 1.5,
-   "pTarget": 0.31975,
+   "expPct": 0.9746670212343655,
+   "start": "Acheter si le cours depasse 31,69 en seance (plus haut d'hier)",
+   "zoneLo": 31.690000534057617,
+   "zoneHi": 31.87892679393911,
+   "stop": 29.800737935242676,
+   "target": 34.94432424216111,
+   "rr": 1.7225364595397161,
+   "pTarget": 0.33025,
    "holdDays": 63,
    "reviewDate": "2027-03-03T08:00:00.000Z",
    "validUntil": "2026-12-04T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.15740821853383485,
-   "price": 37.150001525878906,
-   "chg": 3.8579844854760514,
-   "sizePct": 5.2133369878694245,
-   "riskPct": 19.181572231506138,
-   "gainPct": 28.772358347259207,
+   "expectancy": 0.1424929991500084,
+   "price": 31.190000534057617,
+   "chg": -1.2662222747647056,
+   "sizePct": 16.773740481569625,
+   "riskPct": 5.961699485566522,
+   "gainPct": 10.269244724707503,
    "perf": {
-    "w1": 1.171024757301331,
-    "m1": -15.95973309115335,
-    "m3": -12.185317910673055,
-    "ytd": 65.55258753000312
+    "w1": -0.06407738225467918,
+    "m1": -2.8651512264293078,
+    "m3": -10.579129647535323,
+    "ytd": 10.17308768083851
    },
-   "support": 34.15999984741211,
-   "resistance": 44.060001373291016,
-   "sma50": 42.688599853515626,
-   "sma200": 45.30512496948242,
-   "rsi": 43.548253137281755,
-   "vol": 78.18176772888202,
-   "rs63": -10.429567415501495,
+   "support": 30.969999313354492,
+   "resistance": 34.29999923706055,
+   "sma50": 32.82900016784668,
+   "sma200": 32.714400091171264,
+   "rsi": 37.5516127476843,
+   "vol": 29.68607232248034,
+   "rs63": -8.823379152363763,
    "pros": [
+    "Croisement SMA 50 / 200",
     "Negative Volume Index",
-    "ADX (14) directionnel",
-    "Force relative 3 mois vs indice (%)"
+    "ADX (14) directionnel"
    ],
    "cons": [
-    "Croisement SMA 50 / 200",
-    "SMA 200"
+    "SMA 200",
+    "Chaikin Money Flow"
    ],
    "why": [
     "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,01 %."
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,97 %."
    ],
    "day": {
     "ref": {
-     "high": 37.69,
-     "low": 36.16,
-     "close": 37.15
+     "high": 31.69,
+     "low": 31.19,
+     "close": 31.19
     },
-    "pivot": 37,
-    "r1": 37.84,
-    "r2": 38.53,
-    "s1": 36.31,
-    "s2": 35.47,
-    "atr": 2.41,
+    "pivot": 31.36,
+    "r1": 31.52,
+    "r2": 31.86,
+    "s1": 31.02,
+    "s2": 30.86,
+    "atr": 0.63,
     "range": {
-     "lo": 35.34,
-     "hi": 38.96
+     "lo": 30.72,
+     "hi": 31.66
     },
     "up": {
-     "trigger": 37.69,
-     "stop": 37,
-     "target": 38.72,
-     "text": "Si le cours dépasse 37,69 en séance : achat possible, stop 37,00, objectif 38,72. Contre la tendance de fond : taille réduite."
+     "trigger": 31.52,
+     "stop": 31.36,
+     "target": 31.86,
+     "text": "Si le cours dépasse 31,52 en séance : achat possible, stop 31,36, objectif 31,86. Contre la tendance de fond : taille réduite."
     },
     "down": {
-     "trigger": 36.31,
-     "stop": 37,
-     "target": 35.28,
-     "text": "S'il passe sous 36,31 : pas d'achat, et sortie si tu détiens (objectif bas 35,28, invalidé au-dessus de 37,00)."
+     "trigger": 31.19,
+     "stop": 31.36,
+     "target": 30.86,
+     "text": "S'il passe sous 31,19 : pas d'achat, et sortie si tu détiens (objectif bas 30,86, invalidé au-dessus de 31,36)."
     },
     "trendUp": false,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 36,31 et 37,69 : rien à faire, c'est du bruit."
+    "flat": "Entre 31,19 et 31,52 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
     "since": 1788505200,
-    "gainPct": -17.09,
+    "gainPct": -11.29,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 75.81633,
-    "fpe": 15.146697,
-    "eps": 0.49,
-    "epsFwd": 2.45268,
-    "yield": 0.92,
-    "rating": "1.9 - Buy",
+    "pe": 3.0458987,
+    "fpe": 8.962644,
+    "eps": 10.24,
+    "epsFwd": 3.48,
+    "yield": 14.245014000000001,
+    "rating": "2.4 - Buy",
     "target": null,
-    "hi52": 70.85,
-    "lo52": 19.51
+    "hi52": 35.72,
+    "lo52": 27.46
    },
-   "earningsWarning": "Résultats prévus le 28/01/2027 : risque de forte variation pendant la position.",
-   "news": [
-    {
-     "title": "Paris termine la semaine dans le vert",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2VxX25VTFVSVjRmNUIyR1g0dWpfMi1TaVZhMUJuLV9mVXY5LVo1V0RoLURnUVB1OHc2WkZQOWdUZFY4WUpISV9ncldKQ3UwZDVwVVhCR3FGTnNfV3RRUUt1eV96YlZFd2haNXpwLWJXRC1CTTBvbXFvVF9zWVhHNUlrMWJDQmJiUlB6MXJEV1g2N0R1cG5hMU5SVEV2TlE?oc=5",
-     "source": "Zonebourse",
-     "time": 1795802907000,
-     "tone": "neutre"
-    },
-    {
-     "title": "La reconquête de STMicroelectronics passe par les STM32",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXVOVlV5NTNwVUJqUUNxNm1OeFhIcGhFVXp3a1VYZWpMOVZhX0RXVnRhQmltNER1Q2h2dHV1Wk5HZHRvcjdKWkU5QTcyMU1hbHRRN2FOYWQydXN5enI1b1VSS256T1QycU5NTnFPeG9OZ2Z0QmJ2NGlfUTFHb1Q4WEMycXNkMmlOZmxjaE9feHVxMnVYaXd3dFlHeGxqblJaRC1ha2NMOVFqNnZaTUkyQlRjMXJBcGc?oc=5",
-     "source": "Zonebourse",
-     "time": 1795791604000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": {
-    "title": "La reconquête de STMicroelectronics passe par les STM32",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXVOVlV5NTNwVUJqUUNxNm1OeFhIcGhFVXp3a1VYZWpMOVZhX0RXVnRhQmltNER1Q2h2dHV1Wk5HZHRvcjdKWkU5QTcyMU1hbHRRN2FOYWQydXN5enI1b1VSS256T1QycU5NTnFPeG9OZ2Z0QmJ2NGlfUTFHb1Q4WEMycXNkMmlOZmxjaE9feHVxMnVYaXd3dFlHeGxqblJaRC1ha2NMOVFqNnZaTUkyQlRjMXJBcGc?oc=5",
-    "source": "Zonebourse",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 37,69 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+   "earningsWarning": "Résultats prévus le 11/02/2027 : risque de forte variation pendant la position.",
+   "news": [],
+   "ctx": null,
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 31,69 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
    "sym": "TEP.PA",
@@ -507,19 +444,19 @@
    "zoneLo": 69.44000244140625,
    "zoneHi": 70.21691567461806,
    "stop": 61.670870109288124,
-   "target": 83.35725588028612,
-   "rr": 1.791352347204203,
-   "pTarget": 0.334,
+   "target": 83.15160613556239,
+   "rr": 1.764882242701856,
+   "pTarget": 0.34075,
    "holdDays": 63,
    "reviewDate": "2027-03-03T08:00:00.000Z",
    "validUntil": "2026-12-04T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.8093310305612211,
+   "expectancy": 0.8613146133559171,
    "price": 68.73999786376953,
    "chg": 1.1179677394917764,
    "sizePct": 8.937935341162424,
    "riskPct": 11.18826621395031,
-   "gainPct": 20.04212694350537,
+   "gainPct": 19.745972367622027,
    "perf": {
     "w1": 3.4929234549556654,
     "m1": -13.51283975785984,
@@ -592,35 +529,14 @@
     "fpe": 5.0831537,
     "eps": 7.91,
     "epsFwd": 13.5231,
-    "yield": 6.62,
+    "yield": 6.55,
     "rating": null,
     "target": null,
     "hi52": 82.7,
     "lo52": 43.65
    },
-   "news": [
-    {
-     "title": "TP prend 1,12%",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83YkxLV2tVVlNZaUQxNlhtWkhNLVllbmFPbUxYVDhqenkzR014ZTdvMEdBdzRETUJ5MUFEOFVLU3V6Ylo5TTBjREx6bjVMMnJBMGpKZ0xETjZTRmw4V181bER5WGlCT1BlY3Zyck9wa1hKSkJHTGFfSWRYZVB0cXc?oc=5",
-     "source": "Boursier.com",
-     "time": 1795798271000,
-     "tone": "neutre"
-    },
-    {
-     "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-     "source": "Boursorama",
-     "time": 1795766400000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": {
-    "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-    "source": "Boursorama",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
+   "news": [],
+   "ctx": null,
    "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 69,44 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   }
  ],
@@ -712,8 +628,178 @@
  ],
  "agenda": {
   "today": [],
-  "tomorrow": [],
-  "week": [],
+  "tomorrow": [
+   {
+    "day": "2026-11-30",
+    "dayLabel": "lun. 30/11",
+    "time": "02:05",
+    "ts": 1796000700000,
+    "cur": "JPY",
+    "country": "Japon",
+    "flag": "🇯🇵",
+    "title": "BOJ Gov Ueda Speaks",
+    "original": "BOJ Gov Ueda Speaks",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-11-30",
+    "dayLabel": "lun. 30/11",
+    "time": "14:30",
+    "ts": 1796045400000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Croissance du PIB (sur un mois)",
+    "original": "GDP m/m",
+    "impact": "fort",
+    "forecast": "-0.1%",
+    "previous": "0.0%"
+   }
+  ],
+  "week": [
+   {
+    "day": "2026-11-30",
+    "dayLabel": "lun. 30/11",
+    "time": "02:05",
+    "ts": 1796000700000,
+    "cur": "JPY",
+    "country": "Japon",
+    "flag": "🇯🇵",
+    "title": "BOJ Gov Ueda Speaks",
+    "original": "BOJ Gov Ueda Speaks",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-11-30",
+    "dayLabel": "lun. 30/11",
+    "time": "14:30",
+    "ts": 1796045400000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Croissance du PIB (sur un mois)",
+    "original": "GDP m/m",
+    "impact": "fort",
+    "forecast": "-0.1%",
+    "previous": "0.0%"
+   },
+   {
+    "day": "2026-12-01",
+    "dayLabel": "mar. 01/12",
+    "time": "09:15",
+    "ts": 1796112900000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "RBA Gov Bullock Speaks",
+    "original": "RBA Gov Bullock Speaks",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-02",
+    "dayLabel": "mer. 02/12",
+    "time": "01:30",
+    "ts": 1796171400000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "Croissance du PIB (sur un trimestre)",
+    "original": "GDP q/q",
+    "impact": "fort",
+    "forecast": "0.5%",
+    "previous": "0.4%"
+   },
+   {
+    "day": "2026-12-02",
+    "dayLabel": "mer. 02/12",
+    "time": "08:30",
+    "ts": 1796196600000,
+    "cur": "CHF",
+    "country": "Suisse",
+    "flag": "🇨🇭",
+    "title": "Inflation (indice des prix à la consommation) (sur un mois)",
+    "original": "CPI m/m",
+    "impact": "fort",
+    "forecast": "-0.3%",
+    "previous": "0.2%"
+   },
+   {
+    "day": "2026-12-04",
+    "dayLabel": "ven. 04/12",
+    "time": "14:30",
+    "ts": 1796391000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Employment Change",
+    "original": "Employment Change",
+    "impact": "fort",
+    "forecast": "20.3K",
+    "previous": "-4.7K"
+   },
+   {
+    "day": "2026-12-04",
+    "dayLabel": "ven. 04/12",
+    "time": "14:30",
+    "ts": 1796391000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Taux de chômage",
+    "original": "Unemployment Rate",
+    "impact": "fort",
+    "forecast": "6.7%",
+    "previous": "6.7%"
+   },
+   {
+    "day": "2026-12-04",
+    "dayLabel": "ven. 04/12",
+    "time": "14:30",
+    "ts": 1796391000000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Salaire horaire moyen (sur un mois)",
+    "original": "Average Hourly Earnings m/m",
+    "impact": "fort",
+    "forecast": "0.3%",
+    "previous": "0.4%"
+   },
+   {
+    "day": "2026-12-04",
+    "dayLabel": "ven. 04/12",
+    "time": "14:30",
+    "ts": 1796391000000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Créations d'emplois non agricoles (NFP)",
+    "original": "Non-Farm Employment Change",
+    "impact": "fort",
+    "forecast": "92K",
+    "previous": "165K"
+   },
+   {
+    "day": "2026-12-04",
+    "dayLabel": "ven. 04/12",
+    "time": "14:30",
+    "ts": 1796391000000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Taux de chômage",
+    "original": "Unemployment Rate",
+    "impact": "fort",
+    "forecast": "4.1%",
+    "previous": "4.1%"
+   }
+  ],
   "ok": true
  },
  "earnings": {
@@ -780,16 +866,16 @@
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 95.44000244140625,
-   "chg": 0.8772876288977383,
-   "m1": -17.23898483006172
+   "last": 90.83999633789062,
+   "chg": -3.984784111763817,
+   "m1": -21.227890584214336
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3639.60009765625,
-   "chg": 2.9356877480254395,
-   "m1": -10.168821948600792
+   "last": 3668.5,
+   "chg": 3.7530388975433038,
+   "m1": -9.455525926111608
   },
   {
    "sym": "^TNX",
@@ -801,9 +887,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 59390.69921875,
-   "chg": -0.7945560526044004,
-   "m1": -21.59392988018387
+   "last": 59433.87890625,
+   "chg": -0.7224292697192602,
+   "m1": -21.536925169843514
   }
  ],
  "movers": {
@@ -14134,13 +14220,7 @@
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 54,69 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
-    "source": "Boursorama",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   }
+   "ctx": null
   },
   {
    "sym": "CA.PA",
@@ -14148,13 +14228,7 @@
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 13,87 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "\"On ne voit pas le besoin\" : Carrefour Market veut changer les horaires de ce magasin de la Creuse, les salariés s'y opposent",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaWxRM2pIbDNTbjJFTTZLem9GNk9ncmhBVkJudUk5VDNhZHBhdXVjcm9QQWVVUUFZaGx3Q21iX21HLUpFQzM2QkotRUlKN3k2aUgxaDF0eHFrd2EtcC1PLVhsY3ozMmZ0UDgyeXlWcm4zeVo3djV2SmRYVFpSclBLOEdyWkNqWnBwemV2YmxFMjVjOUwwb0JvVjRhVWtXaXpFUWx5T211eXJUZWgybE5LZkNHZkRwR2RCTHlnQ3NWSTh2aVVad0JlT1BtQ190SjZnNWlRUzUzYzBIUVBPaW5wYWwzZU1NU2NlU2lZRFpVREhpZkE?oc=5",
-    "source": "melty.fr",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   }
+   "ctx": null
   },
   {
    "sym": "EDEN.PA",
@@ -14165,18 +14239,12 @@
    "ctx": null
   },
   {
-   "sym": "STMPA.PA",
-   "name": "STMicroelectronics",
+   "sym": "ML.PA",
+   "name": "Michelin",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 37,69 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "La reconquête de STMicroelectronics passe par les STM32",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXVOVlV5NTNwVUJqUUNxNm1OeFhIcGhFVXp3a1VYZWpMOVZhX0RXVnRhQmltNER1Q2h2dHV1Wk5HZHRvcjdKWkU5QTcyMU1hbHRRN2FOYWQydXN5enI1b1VSS256T1QycU5NTnFPeG9OZ2Z0QmJ2NGlfUTFHb1Q4WEMycXNkMmlOZmxjaE9feHVxMnVYaXd3dFlHeGxqblJaRC1ha2NMOVFqNnZaTUkyQlRjMXJBcGc?oc=5",
-    "source": "Zonebourse",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   }
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 31,69 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": null
   },
   {
    "sym": "TEP.PA",
@@ -14184,71 +14252,8 @@
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 69,44 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-    "source": "Boursorama",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   }
+   "ctx": null
   }
  ],
- "news": [
-  {
-   "title": "Le président de la Bundesbank prévoit que la BCE pourrait continuer à relever ses taux d'intérêt.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3E4UU15TTUzWmZJckNUMjBiWG9Sd0JJUEV0ejZESF9OOUtFUkF1clo2Q3UyMDM3RlRCeGJ0YWxpX2lyNTQ4czluR2ZKd0owdTZSbzNFNW4yMnpvT05BYTJDdDRLbVdVQWp6S1hyUXg5VW5yby1IOG12XzVBRy1HWjhXU2stSU4zeWhNRUllWQ?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1795874070000,
-   "tone": "neutre"
-  },
-  {
-   "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-   "source": "Boursorama",
-   "time": 1795865225000,
-   "tone": "neutre"
-  },
-  {
-   "title": "BIC Cours Action BB, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96VGxZdEstX3J2VnJGQ3JIUjdDaFpBc1FIc1VBbl9fb1lFX1dDbjl0NXJhTXdNbUo2Mk51bUNBZVNHOW8wSW5OSDhNSXhXeWVj?oc=5",
-   "source": "Boursorama",
-   "time": 1795864188000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Ce que dit le casting de la nouvelle BCE de sa future politique monétaire",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQelZFU0M0Wjg2UHhoTE4yeUNfSTYwYl8wUDhUTFdMb0w0YVpaSzE5Z09LdnJ6MnRZZENCUEszcjI4QzhCdS1LcDVOSjg2d1lXbUE1RHhza2xUREhaOGhxMllvLXo5SFZUejY3TEVlc2NVd19QNzBOVEdxMGR3QXAyYlI4WW92WlZwU2VQMF95T2l2ZXE5MkNib0paWUk5YTAxOHN5OU9wNS15YXpuazJOQlh1MEYyQ3JzUnc?oc=5",
-   "source": "Atlantico",
-   "time": 1795864013000,
-   "tone": "neutre"
-  },
-  {
-   "title": "TF1 Cours Action TFI, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10WnByb0Nka2lHcWUzQTdMRWNZd3pydDhyUmIyV2pzOUtrY1VuTlJHVGdBaEhzT2VEMF9seWtFbklYUGdjSmRuR1g4RHFyLWUxQWc?oc=5",
-   "source": "Boursorama",
-   "time": 1795863421000,
-   "tone": "neutre"
-  },
-  {
-   "title": "MICHELIN Cours Action ML, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hR2Q5ajlWM0tXT20zbkNzRS1wMzRscGs2OWRHQ1NFS2FZaTd2RDdoTDBZUXdkYlFpVFR2QVI5X0t2TVNYYWZLRVRRZG1VOUFW?oc=5",
-   "source": "Boursorama",
-   "time": 1795863300000,
-   "tone": "neutre"
-  },
-  {
-   "title": "2027, une année moins favorable pour les actions américaines ?",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzhpZ0FWRXdMZE52SU9DX0g2eGdMVHpRaGJwXy0wUm5ua0VxUXA4NGdjSEhpbjFLUG9jcmQ5WWxyNEZWZkdvVDV0VmZGY1ppc1VZNVVnQWNucWxWQkNROWNORHdGTUhnTWtwUWwtTVVFX2lCU3ZUVDNmRTAwYzNLeXY1UTd5SWpfQW16NEVQcTN2Q0VZcndFWlpXU19xX2dRWVZGWHhCVUt6QWNLa2c?oc=5",
-   "source": "Le Figaro Bourse",
-   "time": 1795856400000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Wall Street : quand la croissance devient l’ennemie des investisseurs",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNODhZU2haN1hZbWpwajFQNVZUcWJOSjNnNi1lb29mUEJPNlhuNlQ1Q0JtUjViUHRCQkp3eGNfTHlxN0RyNG5KZ0FFRjlzZWxwTXVFcHZQMEQtaUlSRWJMT0dabi0xaUNoTlhFRjRBZ0hncFNVaEExNi0wN0daMExUMEVETlNwSVlvWWRmT2NUX015cXNrdEt5SVBoMVl4YjlrNWFQeERmMlZmbGpMUk4zVlZNZTY?oc=5",
-   "source": "Le Revenu",
-   "time": 1795853760000,
-   "tone": "positif"
-  }
- ]
+ "news": []
 }

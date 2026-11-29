@@ -1,9 +1,17 @@
-*Quantum Algo – samedi 28 novembre 2026*
+*Quantum Algo – dimanche 29 novembre 2026*
 
 • CAC 40 à 8 156 points : +0,6 % à la dernière séance, +2,3 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • 5 opportunité(s) retenue(s), surtout sur 3 mois.
+
+*À venir (fort impact)*
+lun. 30/11 02:05 🇯🇵 BOJ Gov Ueda Speaks
+lun. 30/11 14:30 🇨🇦 Croissance du PIB (sur un mois)
+mar. 01/12 09:15 🇦🇺 RBA Gov Bullock Speaks
+mer. 02/12 01:30 🇦🇺 Croissance du PIB (sur un trimestre)
+mer. 02/12 08:30 🇨🇭 Inflation (indice des prix à la consommation) (sur un mois)
+ven. 04/12 14:30 🇨🇦 Employment Change
 
 *Opportunités*
 • ArcelorMittal – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,6 %
@@ -12,24 +20,19 @@
   entrée 13,87-13,95, stop 13,07, objectif 16,09, revoir le 03/03
   ⚠ résultats pendant la position
 • Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +2,3 %
-  entrée 25,32-25,56, stop 22,89, objectif 29,57, revoir le 03/03
-• STMicroelectronics – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,0 %
-  entrée 37,69-38,41, stop 30,46, objectif 48,53, revoir le 03/03
+  entrée 25,32-25,56, stop 22,89, objectif 29,53, revoir le 03/03
+• Michelin – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,0 %
+  entrée 31,69-31,88, stop 29,80, objectif 34,94, revoir le 03/03
   ⚠ résultats pendant la position
 • Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +2,4 %
-  entrée 69,44-70,22, stop 61,67, objectif 83,36, revoir le 03/03
+  entrée 69,44-70,22, stop 61,67, objectif 83,15, revoir le 03/03
 
-*À lire*
-• Le président de la Bundesbank prévoit que la BCE pourrait continuer à relever ses taux d'intérêt. (Vietnam.vn)
-• CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris (Boursorama)
-• BIC Cours Action BB, Cotation Bourse Euronext Paris (Boursorama)
-
-*🎓 Question du jour* : Ratio gain/risque de 2 : cela veut dire…
-A. on gagne 2 fois sur 3
-B. le gain visé vaut deux fois la perte acceptée
-C. on double sa mise
-D. le stop est à 2 %
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q17
+*🎓 Question du jour* : 45 % de positions gagnantes à +10 % et 55 % perdantes à −5 %. L'espérance par position est…
+A. négative
+B. nulle
+C. positive, environ +1,75 %
+D. impossible à calculer
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q18
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
