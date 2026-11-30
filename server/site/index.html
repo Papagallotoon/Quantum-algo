@@ -371,6 +371,9 @@
   @media (max-width: 400px) { .navnl span, .navnl { font-size: 0; gap: 0; } .navnl svg { width: 18px; height: 18px; } }
   .pxline .mono { white-space: nowrap; }
   @media (max-width: 560px) { .pxline > span:first-child { font-size: 28px !important; } }
+  .pcAl { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+  .pcAl div { padding: 8px 11px; border-radius: 12px; background: rgba(245,183,64,.10); border: 1px solid rgba(245,183,64,.25); font-size: 12.5px; line-height: 1.45; }
+  .pcAl b { color: var(--amber); display: block; } .pcAl span { color: var(--soft-t); }
   .catc { margin: 6px 0 12px; } .catc .chip { height: 36px; font-size: 12.5px; padding: 0 13px; }
   .cnt { font-size: 11px; opacity: .65; margin-left: 4px; }
   .erow { display: flex; align-items: center; gap: 10px; padding: 10px 6px; border-bottom: 1px solid var(--soft); border-radius: 12px; }
@@ -799,12 +802,25 @@
     if (!t) return "";
     var g = t.gain != null ? t.gain : t.g, age = t.age != null ? t.age : t.a, s = t.stage || t.st;
     var gs = (g >= 0 ? "+" : "") + f1(g) + " %";
-    if (s === "frais") return '<span class="tchip tf" title="Le signal vient d\'apparaître : le cours n\'a pas encore beaucoup bougé">⚡ ' + (age <= 0 ? "Signal tout frais" : "Signal frais · " + age + " j") + '</span>';
+    if (s === "frais") return '<span class="tchip tf" title="Le signal vient d\'apparaître : le cours n\'a pas encore beaucoup bougé">⚡ ' + (age <= 0 ? "Signal tout frais" : age <= 5 ? "Signal frais · " + age + " j" : "Pas encore parti · " + gs + " en " + age + " j") + '</span>';
     if (s === "en cours") return '<span class="tchip tc" title="Le signal existe depuis ' + age + ' séances">🏃 En route · ' + age + ' j' + (short ? '' : ' · ' + gs + ' déjà') + '</span>';
     return '<span class="tchip tlate" title="Le cours a déjà beaucoup monté depuis le début du signal : une partie du gain est faite">🐢 En retard · ' + gs + ' déjà fait</span>';
   }
   function bubble(emoji, label, val, sub, c) {
     return '<div class="bub ' + (c || '') + '"><div class="bubE">' + emoji + '</div><div class="bubL">' + label + '</div><div class="bubV">' + val + '</div>' + (sub ? '<div class="bubS">' + sub + '</div>' : '') + '</div>';
+  }
+  // Alertes d'une pepite : sa propre actualite (resultats, actu chargee) + annonces fortes du jour sur son marche
+  function pickAlerts(a) {
+    var out = [];
+    (a.day && a.day.alerts || []).forEach(function (al) { out.push({ e: al.kind === "earnings" ? "📣" : "📰", t: al.title, d: (al.rules || [])[0] || "" }); });
+    var suf = (a.sym.split(".")[1] || ""), EU = { PA: "France", DE: "Allemagne", F: "Allemagne", MI: "Italie", AS: "Pays-Bas", MC: "Espagne", BR: "Belgique", LS: "Portugal", HE: "Finlande" };
+    var zones = EU[suf] ? ["Zone euro", EU[suf]] : suf === "T" ? ["Japon"] : suf === "L" ? ["Royaume-Uni"] : suf === "SW" ? ["Suisse"] : suf === "TO" ? ["Canada"] : !suf ? ["États-Unis"] : [];
+    var ag = (D.today.agenda && D.today.agenda.today) || [];
+    ag.filter(function (e) { return e.impact === "fort" && zones.map(norm).indexOf(norm(e.country)) >= 0; }).slice(0, 2).forEach(function (e) {
+      out.push({ e: "🌍", t: "Marché · " + e.time + " " + e.title + " (" + e.country + ")", d: "Annonce à fort impact : le cours peut bouger fortement autour de cette heure." });
+    });
+    if (!out.length) return "";
+    return '<div class="pcAl">' + out.map(function (x) { return '<div><b>' + x.e + ' ' + esc(x.t) + '</b>' + (x.d ? '<span>' + esc(x.d) + '</span>' : '') + '</div>'; }).join("") + '</div>';
   }
   function pickCard(a, x) {
     var p = a.plan, L = lightOf(p.action), e = a.ev[p.h] || {};
@@ -815,7 +831,7 @@
       '<div class="pcTop"><span class="light">' + L.e + ' ' + L.t + '</span><span class="hzc">⏳ ' + esc(HL[p.h]) + '</span>' + heart(a.sym) + '</div>' +
       '<a class="pcName" href="#/v/' + encodeURIComponent(a.sym) + '">' + flagSym(a.sym) + esc(a.name) + ' <span class="pcArrow">›</span></a>' +
       '<div class="pcSub">' + esc(L.s) + ' · cours ' + f2(a.price) + ' ' + esc(a.cur) + ' <span class="' + cls(a.chg) + '">' + sp(a.chg, 1) + '</span> ' + eligHtml(a, true) + '</div>' +
-      gauge(e.p) + (p.timing ? '<div style="margin-top:8px">' + timingChip(p.timing) + '</div>' : '') +
+      gauge(e.p) + (p.timing ? '<div style="margin-top:8px">' + timingChip(p.timing) + '</div>' : '') + pickAlerts(a) +
       '<div class="bubs">' + bubble("🚪", "Entrée", entry, esc(a.cur), "bi") + bubble("🎯", "Objectif", f2(p.target), "+" + f1(p.gainPct) + " %", "bt") + bubble("🛑", "Stop", f2(p.stop), "−" + f1(p.riskPct) + " %", "bs") + '</div>' +
       (why ? '<div class="pcWhy">💡 ' + esc(why) + '</div>' : '') +
       (c ? '<div class="pcNews">' + (c.tone === "positif" ? "👍" : c.tone === "négatif" ? "⚠️" : "📰") + ' <b>' + esc(c.verdict) + '</b> · <a href="' + esc(c.link) + '" target="_blank" rel="noopener">' + esc(c.title) + '</a></div>' : '') +

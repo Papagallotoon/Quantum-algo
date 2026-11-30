@@ -472,7 +472,7 @@ try {
   const doy = Math.floor((Date.now() - Date.UTC(new Date().getUTCFullYear(), 0, 1)) / 86400000);
   quizOfDay = L.quiz[doy % L.quiz.length];
 } catch (e) { /* facultatif */ }
-const letterArgs = { quizOfDay, siteUrl: SITE_URL, dateLabel, brief, indices, picks, avoid, watch, track, modelInfo: model, news: marketNews, agenda, earnings, context, movers, etfs, summary, radar: radarOut, etfUniverse, failed: Object.keys(failed) };
+const letterArgs = { quizOfDay, siteUrl: SITE_URL, dateLabel, brief, indices, picks: picks.slice(0, config.letterPicks || 5), avoid, watch, track, modelInfo: model, news: marketNews, agenda, earnings, context, movers, etfs, summary, radar: radarOut, etfUniverse, failed: Object.keys(failed) };
 let letter = buildLetter(letterArgs);
 // Gmail coupe les messages au-dela d'environ 102 Ko : on retire d'abord les blocs secondaires
 const kb = (l) => Buffer.byteLength(l.html.replace(/\s+/g, " ")) / 1024;
