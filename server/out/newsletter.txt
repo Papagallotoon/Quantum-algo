@@ -1,6 +1,6 @@
 *Quantum Algo – lundi 30 novembre 2026*
 
-• CAC 40 à 8 156 points : +0,6 % à la dernière séance, +2,3 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• CAC 40 à 8 150 points : −0,1 % à la dernière séance, +2,3 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • 2 annonce(s) à fort impact aujourd'hui, la première à 02:05 (BOJ Gov Ueda Speaks, Japon) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • 5 opportunité(s) retenue(s), surtout sur 3 mois.
@@ -18,24 +18,24 @@ ven. 04/12 14:30 🇨🇦 Taux de chômage
 ven. 04/12 14:30 🇺🇸 Salaire horaire moyen (sur un mois)
 
 *Opportunités*
-• ArcelorMittal – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,6 %
-  entrée 54,69-55,40, stop 47,67, objectif 65,23, revoir le 03/03
-• Carrefour – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,7 %
-  entrée 13,87-13,95, stop 13,07, objectif 16,05, revoir le 03/03
+• LVMH – Entrer (3 mois) : 56 % de chances de hausse, variation attendue +0,3 %
+  entrée 390,62-397,80, stop 364,96, objectif 441,94, revoir le 25/02
   ⚠ résultats pendant la position
-• Credit Agricole – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,5 %
-  entrée 15,65-15,73, stop 14,80, objectif 16,92, revoir le 03/03
+• ArcelorMittal – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +1,4 %
+  entrée 55,58-56,26, stop 48,82, objectif 65,73, revoir le 04/03
+• Carrefour – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +1,4 %
+  entrée 13,84-13,91, stop 13,07, objectif 15,99, revoir le 04/03
   ⚠ résultats pendant la position
-• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +2,3 %
-  entrée 25,32-25,56, stop 22,89, objectif 29,77, revoir le 03/03
-• Michelin – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,0 %
-  entrée 31,69-31,88, stop 29,80, objectif 35,08, revoir le 03/03
+• Edenred – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +2,0 %
+  entrée 25,34-25,57, stop 23,02, objectif 29,35, revoir le 04/03
+• Kering – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +1,2 %
+  entrée 178,00-179,86, stop 159,36, objectif 211,70, revoir le 04/03
   ⚠ résultats pendant la position
 
 *À lire*
-• Marchés en Asie: la tech conforte les Bourses, le pétrole digère l'Opep (Prix du baril)
-• Fonds en euros de l'assurance-vie : quel poids pour la dette française dans vos placements ? (Les Echos)
-• Les Bourses asiatiques portées par les semi-conducteurs (agefi.com)
+• Wall Street progresse, Alphabet et les autres valeurs liées à l’IA rebondissent (Zonebourse Suisse)
+• L’or se replie après avoir atteint 3 700 dollars, le dollar américain au plus haut depuis 20 mois (www.tmgm.com)
+• Wall Street progresse en séance, portée par les valeurs technologiques (Zonebourse Suisse)
 
 *🎓 Question du jour* : Acheter trois banques européennes en même temps, c'est…
 A. une bonne diversification
