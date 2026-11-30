@@ -14,19 +14,19 @@
    "zoneLo": 226.3000030517578,
    "zoneHi": 228.79737628406775,
    "stop": 201.32627072865847,
-   "target": 263.76060153640685,
-   "rr": 1.500000000000001,
-   "pTarget": 0.3595,
+   "target": 263.97063338841326,
+   "rr": 1.5084101106430203,
+   "pTarget": 0.359,
    "holdDays": 63,
    "reviewDate": "2027-03-04T08:00:00.000Z",
    "validUntil": "2026-12-07T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.024861926014665692,
+   "expectancy": 0.0824168171432394,
    "price": 225.35000610351562,
    "chg": 2.3387871147354966,
    "sizePct": 9.061521126437421,
    "riskPct": 11.035674761960793,
-   "gainPct": 16.5535121429412,
+   "gainPct": 16.646323388709668,
    "perf": {
     "w1": -4.451982076859262,
     "m1": -5.115786903782893,
@@ -108,17 +108,17 @@
    "earningsWarning": "Résultats prévus le 18/02/2027 (date estimée) : risque de forte variation pendant la position.",
    "news": [
     {
-     "title": "Les fonds négociés en bourse et les actions américaines progressent après la mi-séance",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVmJEbi1hZ3MzcE85dDlWRTYxQmttbGdlRlFNYWtFanlTM09HWlA4RWsyZmUtSG5ld1dFbHRxUFdEeVFJbW84bFp5ZWFXdTRmeTVZQ1M0TTVwWS00QURBMl9RYTRwYVZHcnNiTWJZMjBybGg3QkE3bl91QUp4SjM3bzctLV9mRU03WlZtS2FneHJQaG1GR1BneFlXSjFYZWJ6TDBIOTJEZ2xLbE8weG5UeWQ0QlFrVkNlR1djcXgtS21tRjhSM0FjalU2R0djZ2VpMGwwV3Mza21sUG12TTVncw?oc=5",
+     "title": "Les marchés actions américains terminent en hausse, portés par les valeurs technologiques et des services de communication",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNWtDa19ITl8xak9lMjBtR0NGcEMtWmlDaUJ5RTl6VnFpQzY5b3AwaWRTejRxbzE4NkpLNnIwZ1cxTk9XbW9Eb0ZKQkZtaHRtSC1aY3FnWHRoSDlXaVptWHFfejJ4S2JEYlp3MzUtUU1tRE9pcUZ2RVhvd0R0VFRBMlRZZF9hQWJ6M3YyVnNGbXpDVmsyVDQ4WDB6NW5Mc1lWeHFvUjdveGZWNk5wd2JxWi1UeW9sWlVUQmhBM0tHeGZWZGxtUEpCd2dHQWloMmpCSFdGa19VeEhXYTJQNGJ0eVNfMDJzUjRPdlF0aHUxV2Zndw?oc=5",
      "source": "Zonebourse",
-     "time": 1796063295000,
+     "time": 1796073617000,
      "tone": "positif"
     },
     {
-     "title": "Renault, Stellantis, Tesla, Nvidia, Uber… En Bourse, «qui seront les gagnants des mobilités du futur, en quête de rentabilité ?»",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmFyazRGcS1IZHlRTWJleV9nakhvazA3WC03Y1VZenVicHVOYnZHQ2RsLUl1dW1FSURuY08xNjVPZlpNREUwOW8wZmtPM2lBUjg2TXpFX2pPQjJQUEhFTDBjUnFwM3RvLUNwSnVHek9BRmRXdl9LeV9MUDVienlTVjh1R3JDY1ZMWjg0SjVsZzRQcW96a0E?oc=5",
-     "source": "Yahoo Finance France",
-     "time": 1796061600000,
+     "title": "(RBRK) Rubrik, Inc. prévoit un bénéfice par action ajusté (BPA ajusté) compris entre 0,07 et 0,09 dollar au T4",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVS0zWG0tYUxjQ0tVbHcxcGRMN1g2aFZjSURTU3BxWWx2SU1GazJWYVBiZ0pXcDFDMFcxT0lBc0N6eDdQbVZRaTMyVjVkUHZHMTBwbEhuNzRqazNjalB0YWx6WW42cTAybjBJQWhKdkFtc01YdFEyVW81UzFGN2VtbnJKRzFEM0s4QjZnMWlyMG5NeDNQVDdlQ2NDR042ZVcwc2lnVHl5NEhxUDZ4dF9ZN3pLeUV4ZTE1WV9sY3FJMDc1N2lxSzhwLWFINDRDay1NMG16Q1BwN2NWUzY4enhqbUdvejNldV9SamN3?oc=5",
+     "source": "Zonebourse",
+     "time": 1796072912000,
      "tone": "neutre"
     }
    ],
@@ -139,12 +139,12 @@
    "stop": 48.815825686789374,
    "target": 65.72626604745265,
    "rr": 1.4999999999999996,
-   "pTarget": 0.334,
+   "pTarget": 0.33275,
    "holdDays": 63,
    "reviewDate": "2027-03-04T08:00:00.000Z",
    "validUntil": "2026-12-07T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.4617554507938069,
+   "expectancy": 0.39317407595409753,
    "price": 54.900001525878906,
    "chg": 0.807936923986663,
    "sizePct": 8.21681763538573,
@@ -230,18 +230,18 @@
    },
    "news": [
     {
+     "title": "L'IDC privilégie la stabilisation financière d'AMSA dans le cadre d'une transaction proposée de 8,5 milliards de rands",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDVOQ0RnWEJ2YkZwUk9vc2tMWE9xeWtyVWtkaWtoZ0NEMXRqV1IzbDF1R3Y1RHBONUU5bFV0UGdFVGlSeTBlb3ljREgwOW01NlJ1OWJqTTRidWxnN1VPcWNyREViMk13N3FaSDRib09lOW5sc1VfMU1Wb1JTVHc3Y1hqWEJJbjZ6VnM5eS1yRTNpMXVVSUh4WEZwQ2NZZkdDemtRaHZMTGJUYmdjMGtz?oc=5",
+     "source": "IndexBox",
+     "time": 1796049058000,
+     "tone": "neutre"
+    },
+    {
      "title": "Afrique du Sud : l’IDC veut prendre près de 78 % d’ArcelorMittal South Africa",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxNndmXzd6dmxxaGJkZmwyOFB6YzJ5LWNYV2JlRzBHd2FYRlhxNWZSc2FrWm04d25HMm52a3hYRUdVRjBQOVIwN25adUw4TUd4alVVb2NBMFB1MXFtcXdXaXBiTWpnZ1lmaUxJM19pcDdPMVNXaFAw?oc=5",
      "source": "Bénin Web TV",
      "time": 1796048174000,
      "tone": "neutre"
-    },
-    {
-     "title": "Pourquoi l’action ArcelorMittal progresse-t-elle aujourd’hui ?",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYmZCcjhmc1FxbXhWYkEwZkoyS1QyeW9fZHhuSlEyeWxLMEVTN3htR3hkZlBoZ1ppZVdQM3dfZkh6SEpUTjl2aWJpRmRPTUhJbk1rLVVGenNqM0ZrX0NSLWxwWFJtYV9wTHdqUVZwcVZ4dkpYRjBlZXpJclNySDBWbV9DZlR5a0M0VTc1aGlQNXJ0NXpKczBaQW12d1VDZGJUR0xXOF9LRzltenVIb0hxMFBKOWNEX1BZalE?oc=5",
-     "source": "Investing.com France",
-     "time": 1796045940000,
-     "tone": "positif"
     }
    ],
    "ctx": {
@@ -260,24 +260,24 @@
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
    "pUp": 0.5555694934589508,
-   "expPct": 1.349504876805252,
+   "expPct": 1.3493813536721966,
    "start": "Acheter si le cours depasse 13,84 en seance (plus haut d'hier)",
    "zoneLo": 13.835000038146973,
    "zoneHi": 13.911131308256724,
    "stop": 13.073687337049451,
-   "target": 16.022515690839864,
-   "rr": 2.873347114187548,
-   "pTarget": 0.27925,
+   "target": 15.890258598191487,
+   "rr": 2.6996246838935143,
+   "pTarget": 0.29725,
    "holdDays": 63,
    "reviewDate": "2027-03-04T08:00:00.000Z",
    "validUntil": "2026-12-07T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.5243695755775732,
+   "expectancy": 0.5913125155878609,
    "price": 13.755000114440918,
    "chg": -0.6141621185681734,
    "sizePct": 18.172559078815045,
    "riskPct": 5.502802305734508,
-   "gainPct": 15.811461125126833,
+   "gainPct": 14.85550093514702,
    "perf": {
     "w1": 2.115811742852869,
     "m1": 5.442698612453234,
@@ -394,19 +394,19 @@
    "zoneLo": 25.34000015258789,
    "zoneHi": 25.572200331376997,
    "stop": 23.017998364696812,
-   "target": 29.51756027013821,
-   "rr": 1.7991201123684406,
-   "pTarget": 0.334,
+   "target": 29.55988856963124,
+   "rr": 1.8173493401467173,
+   "pTarget": 0.3245,
    "holdDays": 63,
    "reviewDate": "2027-03-04T08:00:00.000Z",
    "validUntil": "2026-12-07T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.6279432000506722,
+   "expectancy": 0.611581734703887,
    "price": 25.139999389648438,
    "chg": -0.27766639177441155,
    "sizePct": 10.912997692220792,
    "riskPct": 9.16338505883529,
-   "gainPct": 16.48603035672704,
+   "gainPct": 16.653071790184608,
    "perf": {
     "w1": 1.3709683993852861,
     "m1": 4.445366466100542,
@@ -490,256 +490,127 @@
    "summary": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 25,34 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
-   "sym": "KER.PA",
-   "name": "Kering",
+   "sym": "STMPA.PA",
+   "name": "STMicroelectronics",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
    "pUp": 0.5555694934589508,
-   "expPct": 1.1510412794201619,
-   "start": "Acheter si le cours depasse 178,00 en seance (plus haut d'hier)",
-   "zoneLo": 178,
-   "zoneHi": 179.86423591208242,
-   "stop": 159.3576408791757,
-   "target": 210.4284489208718,
-   "rr": 1.739503499031293,
-   "pTarget": 0.349,
+   "expPct": 0.7182185970503241,
+   "start": "Acheter si le cours depasse 38,76 en seance (plus haut d'hier)",
+   "zoneLo": 38.76499938964844,
+   "zoneHi": 39.47092038700254,
+   "stop": 31.705789416107386,
+   "target": 49.35381434996002,
+   "rr": 1.5000000000000004,
+   "pTarget": 0.3395,
    "holdDays": 63,
    "reviewDate": "2027-03-04T08:00:00.000Z",
    "validUntil": "2026-12-07T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.30370721261922845,
-   "price": 173,
-   "chg": -3.297928506301817,
-   "sizePct": 9.548147787860527,
-   "riskPct": 10.473235461137245,
-   "gainPct": 18.218229730826856,
+   "expectancy": 0.14934330736472484,
+   "price": 38.43000030517578,
+   "chg": 3.445487824287752,
+   "sizePct": 5.491407612883781,
+   "riskPct": 18.21026721188624,
+   "gainPct": 27.31540081782937,
    "perf": {
-    "w1": -3.037775038991497,
-    "m1": -2.513246109056233,
-    "m3": -30.702982483655404,
-    "ytd": -42.524916943521596
+    "w1": -3.9490079546118717,
+    "m1": -8.237823961198664,
+    "m3": -12.099727282309225,
+    "ytd": 71.25668177614273
    },
-   "support": 171.6999969482422,
-   "resistance": 196.89999389648438,
-   "sma50": 197.80760009765626,
-   "sma200": 240.4331499481201,
-   "rsi": 34.68038072034577,
-   "vol": 60.89296078364561,
-   "rs63": -29.12677365197992,
+   "support": 34.15999984741211,
+   "resistance": 44.04999923706055,
+   "sma50": 42.56419982910156,
+   "sma200": 45.35337496757507,
+   "rsi": 46.734152323878774,
+   "vol": 78.92149463766476,
+   "rs63": -10.52351845063374,
    "pros": [
     "Negative Volume Index",
-    "ADX (14) directionnel",
-    "Force relative 3 mois vs indice (%)"
+    "Force relative 3 mois vs indice (%)",
+    "Momentum 6 mois (%)"
    ],
    "cons": [
-    "Position dans le range 52 sem. (%)",
-    "Croisement SMA 50 / 200"
+    "Croisement SMA 50 / 200",
+    "SMA 200"
    ],
    "why": [
     "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 56 % sur 3 mois, rendement median attendu +1,15 %."
+    "Probabilite de hausse 56 % sur 3 mois, rendement median attendu +0,72 %."
    ],
    "day": {
     "ref": {
-     "high": 178,
-     "low": 172.46,
-     "close": 173
+     "high": 38.76,
+     "low": 37.94,
+     "close": 38.43
     },
-    "pivot": 174.49,
-    "r1": 176.51,
-    "r2": 180.03,
-    "s1": 170.97,
-    "s2": 168.95,
-    "atr": 6.21,
+    "pivot": 38.38,
+    "r1": 38.82,
+    "r2": 39.21,
+    "s1": 37.99,
+    "s2": 37.55,
+    "atr": 2.35,
     "range": {
-     "lo": 168.34,
-     "hi": 177.66
+     "lo": 36.67,
+     "hi": 40.19
     },
     "up": {
-     "trigger": 176.51,
-     "stop": 174.49,
-     "target": 180.03,
-     "text": "Si le cours dépasse 176,51 en séance : achat possible, stop 174,49, objectif 180,03. Contre la tendance de fond : taille réduite."
+     "trigger": 38.76,
+     "stop": 38.38,
+     "target": 39.35,
+     "text": "Si le cours dépasse 38,76 en séance : achat possible, stop 38,38, objectif 39,35. Contre la tendance de fond : taille réduite."
     },
     "down": {
-     "trigger": 172.46,
-     "stop": 174.49,
-     "target": 168.95,
-     "text": "S'il passe sous 172,46 : pas d'achat, et sortie si tu détiens (objectif bas 168,95, invalidé au-dessus de 174,49)."
+     "trigger": 37.99,
+     "stop": 38.38,
+     "target": 37.41,
+     "text": "S'il passe sous 37,99 : pas d'achat, et sortie si tu détiens (objectif bas 37,41, invalidé au-dessus de 38,38)."
     },
     "trendUp": false,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 172,46 et 176,51 : rien à faire, c'est du bruit."
+    "flat": "Entre 37,99 et 38,76 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
     "since": 1788764400,
-    "gainPct": -28.33,
+    "gainPct": -17.59,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": null,
-    "fpe": 19.520342,
-    "eps": -2.98,
-    "epsFwd": 8.86255,
-    "yield": 1.68,
-    "rating": "2.8 - Hold",
+    "pe": 78.42857,
+    "fpe": 15.668574,
+    "eps": 0.49,
+    "epsFwd": 2.45268,
+    "yield": 0.88,
+    "rating": "1.9 - Buy",
     "target": null,
-    "hi52": 320.5,
-    "lo52": 171.7
+    "hi52": 70.85,
+    "lo52": 19.51
    },
-   "earningsWarning": "Résultats prévus le 10/02/2027 (date estimée) : risque de forte variation pendant la position.",
+   "earningsWarning": "Résultats prévus le 28/01/2027 : risque de forte variation pendant la position.",
    "news": [
     {
-     "title": "BALENCIAGA - Stage Stockiste - Décembre 2026",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjJxdHZIa3lwLWdEMnNWQTBuZ2Z6enN0ZlJfTHdMQ0VxYzV5aHpUUnhXM1FocW1NRFQ1Vk5qSDdlem91LUYyU3dGRkU4dzMzMlBCSGMzMW1nWktidkllTnk5cU1RcDJwNWpYa3JZeU9LVnhvRS11WVJQSHU4YjN1VzRnOU1nS0VfVkpocEp4bW9VaTFRa3BPUHhIVXItdw?oc=5",
-     "source": "Kering",
-     "time": 1796041059000,
+     "title": "\"Plus de 16 ans que les salariés attendent\" : la colère gronde au CEA Le Ripault à Monts avant une action à Paris",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdEJqZjRYazlNdU5ncEVDV05nSVlOUVBTQ2o4STNnWmlmMjFYaml5RWxGV05OaldpcHFrcEs1T0NqV1pGb28wRFFFbi1vSW4tVy0wdU9xQnBPSEw2YWh3dHY1QVJMLUhGSG51WXBNVjh4Q0pDVWRHTVU5eHBpWWIyTThxTWJJZ1hkeVlEeVkzUzM4OTVvTFQwOWREVWlfRTQxZkdqRUJUTlZoR0FqeGJiR25tdE1hcG1fVUVSRExXcHpYMXZYWVd4UHZlbmR0dEYzZ1E3VnZSZ1pkQV9Qcm4wYl80eTRRTGM1YTc3cTY2d3BvOVQ3MTdHZWV3RWZZZG96WUpVREJEYzBuVi1FaFdKX3plaw?oc=5",
+     "source": "lanouvellerepublique.fr",
+     "time": 1796060608000,
      "tone": "neutre"
     },
     {
-     "title": "LVMH, Hermès, Kering : les objectifs de cours revus à la baisse",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmZaUlFDWk41eE9DYkQ4bjVla2NfeWpYYVB4Wk80WWc0SVo5M3d2MWhEVHloZ3pfUlRvWi1qcTMySmhweXJ0UlNhbWxHYXRoaS1mRWJRajNibnVhM2ZBZkV3azg2cGE5NWpxM0ltZTN5bXNrUTFtdVBOZ0h1VDBtQnhXRkxhVF9waUtKeElwQ2t1cTNCb3E0UXVGdXhURGdNSEt3X1lfZHAyVGoxbkdvTFBISE1KT2kwRUZhcWJkT0xyejF4RnlVa3Z3?oc=5",
-     "source": "Le Revenu",
-     "time": 1796038800000,
+     "title": "Les actions européennes accusent une légère baisse en novembre sur fond d’inquiétudes liées à l’IA ; les élections espagnoles au centre de l’attention",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNjYyNGZPeTlFTWU0MXVXVTQ5b2pjak54d0E5MG5wZHZkWTRzeS1EMDMtbTJhZGhFRWdDUHoxMTVZejlwWEV3RnlOcERRX3otTkR3UjdPcFN2eTNzcFdHTktaMGJoMHM3YkFES0JzMnU1M29vYXN1aVRwQnJBbU5CVjkwZEVSUHlSVkJSNmJFdnB1UWZvcndxV1dJT1hHd0syZmNuZFZwZXlQYVNaZHEyUFM4SnBGVWNDQlFHQzNJbXJqUHNUdExHVC0tbEJnVWZETjg0N1VJMzBJX05ZTnF5c091QXpxQWY3VTc0NFNFOA?oc=5",
+     "source": "Zonebourse Suisse",
+     "time": 1796060539000,
      "tone": "négatif"
     }
    ],
-   "ctx": {
-    "title": "LVMH, Hermès, Kering : les objectifs de cours revus à la baisse",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmZaUlFDWk41eE9DYkQ4bjVla2NfeWpYYVB4Wk80WWc0SVo5M3d2MWhEVHloZ3pfUlRvWi1qcTMySmhweXJ0UlNhbWxHYXRoaS1mRWJRajNibnVhM2ZBZkV3azg2cGE5NWpxM0ltZTN5bXNrUTFtdVBOZ0h1VDBtQnhXRkxhVF9waUtKeElwQ2t1cTNCb3E0UXVGdXhURGdNSEt3X1lfZHAyVGoxbkdvTFBISE1KT2kwRUZhcWJkT0xyejF4RnlVa3Z3?oc=5",
-    "source": "Le Revenu",
-    "tone": "négatif",
-    "verdict": "Attention, l'actu va contre le signal"
-   },
-   "summary": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 178,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
-  },
-  {
-   "sym": "ML.PA",
-   "name": "Michelin",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5555694934589508,
-   "expPct": 1.0044947403619942,
-   "start": "Acheter si le cours depasse 31,39 en seance (plus haut d'hier)",
-   "zoneLo": 31.389999389648438,
-   "zoneHi": 31.573359465221642,
-   "stop": 29.5563986339164,
-   "target": 34.54393007432701,
-   "rr": 1.720074926245007,
-   "pTarget": 0.347,
-   "holdDays": 63,
-   "reviewDate": "2027-03-04T08:00:00.000Z",
-   "validUntil": "2026-12-07T08:00:00.000Z",
-   "cur": "EUR",
-   "expectancy": 0.34934627553836245,
-   "price": 31.149999618530273,
-   "chg": -0.1282491658942564,
-   "sizePct": 17.11932070900379,
-   "riskPct": 5.841353269782818,
-   "gainPct": 10.047565294692712,
-   "perf": {
-    "w1": -1.0797083361675064,
-    "m1": -2.289835512714533,
-    "m3": -9.526577570643912,
-    "ytd": 10.031791614847885
-   },
-   "support": 30.969999313354492,
-   "resistance": 34.29999923706055,
-   "sma50": 32.78500019073486,
-   "sma200": 32.70225008010864,
-   "rsi": 37.22508646958638,
-   "vol": 29.131054793460407,
-   "rs63": -7.950368738968427,
-   "pros": [
-    "Croisement SMA 50 / 200",
-    "Negative Volume Index",
-    "ADX (14) directionnel"
-   ],
-   "cons": [
-    "SMA 200",
-    "Chaikin Money Flow"
-   ],
-   "why": [
-    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 56 % sur 3 mois, rendement median attendu +1,00 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 31.39,
-     "low": 31.02,
-     "close": 31.15
-    },
-    "pivot": 31.19,
-    "r1": 31.35,
-    "r2": 31.56,
-    "s1": 30.98,
-    "s2": 30.82,
-    "atr": 0.61,
-    "range": {
-     "lo": 30.69,
-     "hi": 31.61
-    },
-    "up": {
-     "trigger": 31.35,
-     "stop": 31.19,
-     "target": 31.6,
-     "text": "Si le cours dépasse 31,35 en séance : achat possible, stop 31,19, objectif 31,60. Contre la tendance de fond : taille réduite."
-    },
-    "down": {
-     "trigger": 31.02,
-     "stop": 31.19,
-     "target": 30.77,
-     "text": "S'il passe sous 31,02 : pas d'achat, et sortie si tu détiens (objectif bas 30,77, invalidé au-dessus de 31,19)."
-    },
-    "trendUp": false,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 31,02 et 31,35 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1788764400,
-    "gainPct": -9.63,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": 3.0419922,
-    "fpe": 8.951149,
-    "eps": 10.24,
-    "epsFwd": 3.48,
-    "yield": 14.427699999999998,
-    "rating": "2.4 - Buy",
-    "target": null,
-    "hi52": 35.72,
-    "lo52": 27.46
-   },
-   "earningsWarning": "Résultats prévus le 11/02/2027 : risque de forte variation pendant la position.",
-   "news": [
-    {
-     "title": "Le triplé de Lagivala et l’incroyable relance du Racing 92… Le top essai de la 10e journée",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZG54RkIxU1dJVTN6c2pvMURLUkJPb3FSX2hvaXB5ZnJBbEU2QTZMazNBR1FLSkRjaVhneHIyNC1lVE5sMXBDd3VxX1c3T1VFLWEtWS0wOUl5ei12TUkza2ZqWW1xWGozMkhvUy04WXM3ZFVHbHhiRGtJR1BhczVkTXJwYl82TWJodXRZM0hzYjRFZDlUdVo4Z3o1OUt4VGU4bG9EdjhUVEprZEdhSlM2RmM0M0NTZ1NnVTZZ?oc=5",
-     "source": "Top 14",
-     "time": 1796059147000,
-     "tone": "neutre"
-    },
-    {
-     "title": "« L’indiscipline vient quand tu subis sur chaque plaquage » : comment Toulon s’est sabordé avec ses quatorze fautes à Clermont",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObHJqOTRrTEgtOVhqUVpqQnI1Vk8xQWVQLXJqalZMTVRRcDYtLUFCZTBTVFU5d280Z0ZnZU5ZMFAyVVAwZUxwSXI3ZzUwajY3V3hEU2pjNi1UQ1pXRHhINEI4TDRPRGF5c1V6VnlrWEtRRXZXZWE1S0pnNEJlUThMQ3M2T0cyYV9QaS1ZRlVXTHB1eFVpa2lmQk9rZnRuaVNtaHgxeTMtQnpPbDZRbkxfdDlpakVhYTZ0cmRCMkpCZVFZM3dxOUUzVkYtUDJ4LUE1MFFhTG5qLUFFdUVzM0xLUVlILWxNNlBNRWtOLUpVb3JOMEwxNzkzMmVjSEE?oc=5",
-     "source": "Nice-Matin",
-     "time": 1796015823000,
-     "tone": "neutre"
-    }
-   ],
    "ctx": null,
-   "summary": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 31,39 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+   "summary": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 38,76 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
    "sym": "TEP.PA",
@@ -748,24 +619,24 @@
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
    "pUp": 0.5555694934589508,
-   "expPct": 2.3485155619725084,
+   "expPct": 2.34859614127505,
    "start": "Acheter si le cours depasse 67,76 en seance (plus haut d'hier)",
    "zoneLo": 67.76000213623047,
    "zoneHi": 68.5817072878952,
    "stop": 59.54295061958311,
-   "target": 82.53305629214977,
-   "rr": 1.7978534181013452,
-   "pTarget": 0.337,
+   "target": 82.22770669423744,
+   "rr": 1.7606929357441758,
+   "pTarget": 0.32875,
    "holdDays": 63,
    "reviewDate": "2027-03-04T08:00:00.000Z",
    "validUntil": "2026-12-07T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 1.1604699135338465,
+   "expectancy": 0.8265134036173454,
    "price": 64.05999755859375,
    "chg": -6.808263675612425,
    "sizePct": 8.246267167602868,
    "riskPct": 12.12669902242196,
-   "gainPct": 21.80202728774756,
+   "gainPct": 21.351393302674147,
    "perf": {
     "w1": -2.436804773495538,
     "m1": -20.224165474435264,
@@ -870,30 +741,159 @@
    "summary": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 67,76 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
+   "sym": "BB.PA",
+   "name": "Bic",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
+   "pUp": 0.5555694934589508,
+   "expPct": 0.6208866029247639,
+   "start": "Acheter si le cours depasse 64,00 en seance (plus haut d'hier)",
+   "zoneLo": 64,
+   "zoneHi": 64.28053531655469,
+   "stop": 61.194646834453046,
+   "target": 68.20802974832043,
+   "rr": 1.4999999999999987,
+   "pTarget": 0.30175,
+   "holdDays": 63,
+   "reviewDate": "2027-03-04T08:00:00.000Z",
+   "validUntil": "2026-12-07T08:00:00.000Z",
+   "cur": "EUR",
+   "expectancy": 0.1558879841164637,
+   "price": 63.29999923706055,
+   "chg": -1.0937511920928955,
+   "sizePct": 22.81352693343408,
+   "riskPct": 4.383364321167116,
+   "gainPct": 6.575046481750668,
+   "perf": {
+    "w1": -0.7836990689328416,
+    "m1": -1.4018656603787982,
+    "m3": -6.6371734692430735,
+    "ytd": 22.912619877787478
+   },
+   "support": 62.70000076293945,
+   "resistance": 65.5999984741211,
+   "sma50": 65.28399993896484,
+   "sma200": 60.921999816894534,
+   "rsi": 38.996772103796665,
+   "vol": 13.285183616944007,
+   "rs63": null,
+   "pros": [
+    "Croisement SMA 50 / 200",
+    "SMA 200",
+    "Chaikin Money Flow"
+   ],
+   "cons": [
+    "Negative Volume Index",
+    "Momentum 6 mois (%)"
+   ],
+   "why": [
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 56 % sur 3 mois, rendement median attendu +0,62 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 64,
+     "low": 62.7,
+     "close": 63.3
+    },
+    "pivot": 63.33,
+    "r1": 63.97,
+    "r2": 64.63,
+    "s1": 62.67,
+    "s2": 62.03,
+    "atr": 0.94,
+    "range": {
+     "lo": 62.6,
+     "hi": 64
+    },
+    "up": {
+     "trigger": 63.97,
+     "stop": 63.41,
+     "target": 64.81,
+     "text": "Si le cours dépasse 63,97 en séance : achat possible, stop 63,41, objectif 64,81. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 62.7,
+     "stop": 63.26,
+     "target": 61.86,
+     "text": "S'il passe sous 62,70 : pas d'achat, et sortie si tu détiens (objectif bas 61,86, invalidé au-dessus de 63,26)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [],
+    "flat": "Entre 62,70 et 63,97 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1788764400,
+    "gainPct": -5.38,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 21.903112,
+    "fpe": 12.539271,
+    "eps": 2.89,
+    "epsFwd": 5.04814,
+    "yield": 3.75,
+    "rating": null,
+    "target": null,
+    "hi52": 69.5,
+    "lo52": 46.6
+   },
+   "earningsWarning": "Résultats prévus le 23/02/2027 (date estimée) : risque de forte variation pendant la position.",
+   "news": [
+    {
+     "title": "L'action BIC enfonce son support à 63,60 € et passe sous ses MM20 et MM50",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZTWFhjSVcyZmplX2VKaC1JNWpONF9XZmhZUENseFBJbmFjMlZNWlp3a1BuWFNFRUMtclVHdTgwMzQ1LXpEZjM2X18xZHptRVRKN042UW41VjdnTW5OODVUalh5dFhmbllQYTVvUG1YWWtnaVdhamtweGhqTFJaWEczV1dVWGdaR3VmQUtpa182WlpRdWRSOVk2SXdLdjl5bWZscE9ONEFqSUhZeGFndTZiZmxld1NNSjEzMC1hc2RKQQ?oc=5",
+     "source": "Idéal Investisseur",
+     "time": 1796040900000,
+     "tone": "neutre"
+    },
+    {
+     "title": "Opération Nez rouge de Rimouski : déjà de l’action",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUYwZHdFQjN2SXdKQmdiN3d2aUkzeWtleEV1Yk1JdHFnVldjWE9sRFlXbnhGOUgxR1ZiYS01OTU2eWc0UE5RemhqcjdJNHhJaVJtcE5faXVQX2VHRmVKRi1wWTViSkVPYjRfT3djWDRibUt0Wl9tX3ZEVXp3TDh2eXk5d3A4YnNOcWkwbQ?oc=5",
+     "source": "Journal Le Soir",
+     "time": 1796025600000,
+     "tone": "neutre"
+    }
+   ],
+   "ctx": {
+    "title": "L'action BIC enfonce son support à 63,60 € et passe sous ses MM20 et MM50",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZTWFhjSVcyZmplX2VKaC1JNWpONF9XZmhZUENseFBJbmFjMlZNWlp3a1BuWFNFRUMtclVHdTgwMzQ1LXpEZjM2X18xZHptRVRKN042UW41VjdnTW5OODVUalh5dFhmbllQYTVvUG1YWWtnaVdhamtweGhqTFJaWEczV1dVWGdaR3VmQUtpa182WlpRdWRSOVk2SXdLdjl5bWZscE9ONEFqSUhZeGFndTZiZmxld1NNSjEzMC1hc2RKQQ?oc=5",
+    "source": "Idéal Investisseur",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   },
+   "summary": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 64,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+  },
+  {
    "sym": "COFA.PA",
    "name": "Coface",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
    "pUp": 0.5555694934589508,
-   "expPct": 1.2036209549529442,
+   "expPct": 1.2035402056964628,
    "start": "Acheter si le cours depasse 15,90 en seance (plus haut d'hier)",
    "zoneLo": 15.899999618530273,
    "zoneHi": 15.970954320867914,
    "stop": 15.190452595153861,
-   "target": 17.614344640299986,
-   "rr": 2.416111921112603,
-   "pTarget": 0.28025,
+   "target": 17.63275913648335,
+   "rr": 2.442064388780973,
+   "pTarget": 0.3055,
    "holdDays": 63,
    "reviewDate": "2027-03-04T08:00:00.000Z",
    "validUntil": "2026-12-07T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.022529763757717536,
+   "expectancy": 0.47399358148072174,
    "price": 15.859999656677246,
    "chg": 0.06308690830827413,
    "sizePct": 22.40866227987172,
    "riskPct": 4.462560002514012,
-   "gainPct": 10.782044420754392,
+   "gainPct": 10.897858864937799,
    "perf": {
     "w1": 0.6984105185856793,
     "m1": 1.666661979805828,
@@ -1005,19 +1005,19 @@
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
    "pUp": 0.5555694934589508,
-   "expPct": 2.433542730993099,
+   "expPct": 2.4337104133244303,
    "start": "Acheter si le cours depasse 18,07 en seance (plus haut d'hier)",
    "zoneLo": 18.07362793845369,
    "zoneHi": 18.654514271514955,
    "stop": 12.26476460784105,
    "target": 26.78692293437265,
    "rr": 1.5000000000000002,
-   "pTarget": 0.3005,
+   "pTarget": 0.3045,
    "holdDays": 63,
    "reviewDate": "2027-03-04T08:00:00.000Z",
    "validUntil": "2026-12-07T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.28805698487459436,
+   "expectancy": 0.566281440649453,
    "price": 17.8799991607666,
    "chg": 4.6838363034779285,
    "sizePct": 3.1113880478485156,
@@ -1128,125 +1128,112 @@
    "summary": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 18,07 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
-   "sym": "GTT.PA",
-   "name": "GTT",
+   "sym": "MMT.PA",
+   "name": "M6 Metropole",
    "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "actionLabel": "Attendre la confirmation",
+   "action": "ENTRER",
+   "actionLabel": "Entrer",
    "pUp": 0.5555694934589508,
-   "expPct": 0.6533135291052927,
-   "start": "Acheter si le cours depasse 189,40 en seance (plus haut d'hier)",
-   "zoneLo": 189.39999389648438,
-   "zoneHi": 190.67198432820376,
-   "stop": 176.68008957929044,
-   "target": 216.7196904829751,
-   "rr": 2.147791045060122,
-   "pTarget": 0.314,
+   "expPct": 1.2148658395460643,
+   "start": "Des la prochaine seance",
+   "zoneLo": 10.985377320276125,
+   "zoneHi": 11.145849605947166,
+   "stop": 10.412262014308121,
+   "target": 12.587964110846839,
+   "rr": 2.1635607382472366,
+   "pTarget": 0.30525,
    "holdDays": 63,
-   "reviewDate": "2027-03-04T08:00:00.000Z",
-   "validUntil": "2026-12-07T08:00:00.000Z",
+   "reviewDate": "2027-02-25T08:00:00.000Z",
+   "validUntil": "2026-12-02T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.22641360454657472,
-   "price": 189.10000610351562,
-   "chg": 1.1771066232617144,
-   "sizePct": 14.890048633500003,
-   "riskPct": 6.715894787275409,
-   "gainPct": 14.424338683676075,
+   "expectancy": 0.1839460637781381,
+   "price": 11.100000381469727,
+   "chg": 0.5434820636233795,
+   "sizePct": 16.139859154987985,
+   "riskPct": 6.195840932669802,
+   "gainPct": 13.405078182349522,
    "perf": {
-    "w1": 2.493228240387868,
-    "m1": 1.8309150302361576,
-    "m3": -9.434864300916178,
-    "ytd": 20.753511323950313
+    "w1": 2.0220612565693408,
+    "m1": 10.557773143866234,
+    "m3": -8.112579043259394,
+    "ytd": -8.866994225337733
    },
-   "support": 179,
-   "resistance": 190.1999969482422,
-   "sma50": 198.67,
-   "sma200": 199.99550010681153,
-   "rsi": 50.18509038572107,
-   "vol": 46.041347318459984,
+   "support": 9.869999885559082,
+   "resistance": 11.720000267028809,
+   "sma50": 10.708400077819825,
+   "sma200": 11.59920000076294,
+   "rsi": 53.620757317441836,
+   "vol": 38.61194901871428,
    "rs63": null,
    "pros": [
     "Negative Volume Index",
-    "ADX (14) directionnel",
-    "Momentum 6 mois (%)"
+    "Chaikin Money Flow",
+    "ADX (14) directionnel"
    ],
    "cons": [
     "Croisement SMA 50 / 200",
     "SMA 200"
    ],
    "why": [
-    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 56 % sur 3 mois, rendement median attendu +0,65 %."
+    "Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
+    "Probabilite de hausse 56 % sur 3 mois, rendement median attendu +1,21 %."
    ],
    "day": {
     "ref": {
-     "high": 189.9,
-     "low": 187.4,
-     "close": 189.1
+     "high": 11.12,
+     "low": 10.94,
+     "close": 11.1
     },
-    "pivot": 188.8,
-    "r1": 190.2,
-    "r2": 191.3,
-    "s1": 187.7,
-    "s2": 186.3,
-    "atr": 4.24,
+    "pivot": 11.05,
+    "r1": 11.17,
+    "r2": 11.23,
+    "s1": 10.99,
+    "s2": 10.87,
+    "atr": 0.23,
     "range": {
-     "lo": 185.92,
-     "hi": 192.28
+     "lo": 10.93,
+     "hi": 11.27
     },
     "up": {
-     "trigger": 189.9,
-     "stop": 188.8,
-     "target": 191.55,
-     "text": "Si le cours dépasse 189,90 en séance : achat possible, stop 188,80, objectif 191,55. Contre la tendance de fond : taille réduite."
+     "trigger": 11.12,
+     "stop": 11.05,
+     "target": 11.23,
+     "text": "Si le cours dépasse 11,12 en séance : achat possible, stop 11,05, objectif 11,23."
     },
     "down": {
-     "trigger": 187.7,
-     "stop": 188.8,
-     "target": 186.05,
-     "text": "S'il passe sous 187,70 : pas d'achat, et sortie si tu détiens (objectif bas 186,05, invalidé au-dessus de 188,80)."
+     "trigger": 10.99,
+     "stop": 11.05,
+     "target": 10.87,
+     "text": "S'il passe sous 10,99 : pas d'achat, et sortie si tu détiens (objectif bas 10,87, invalidé au-dessus de 11,05). Contre la tendance de fond : souvent un simple repli."
     },
-    "trendUp": false,
+    "trendUp": true,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 187,70 et 189,90 : rien à faire, c'est du bruit."
+    "flat": "Entre 10,99 et 11,12 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
     "since": 1788764400,
-    "gainPct": -14.05,
+    "gainPct": -6.41,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 16.162394,
-    "fpe": 15.426685,
-    "eps": 11.7,
-    "epsFwd": 12.25798,
-    "yield": 4.6,
-    "rating": "1.4 - Strong Buy",
+    "pe": 13.875,
+    "fpe": 8.982763,
+    "eps": 0.8,
+    "epsFwd": 1.2357,
+    "yield": 11.32,
+    "rating": "3.0 - Hold",
     "target": null,
-    "hi52": 227,
-    "lo52": 153.8
+    "hi52": 13.04,
+    "lo52": 9.76
    },
-   "news": [
-    {
-     "title": "L'action GTT prolonge son rebond, +4,5 % en une semaine malgré les vendeurs à découvert",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbGhVc0ZGNHBMaWxLbTh6QVNBa0JQLS1KalZjd092TndQR1RaZlUwMzhoeUNlZXNwa2VOZkZKT1hfeUJNRldaVkxVblVsS0NSai13cEFaazRPRTZlTWRHLWt5MldTcDBxeHZKN3NKMUJWcjRkUGV1cTVUc2JoTnp1cTk2RlNjS1hFVk41OFd4VGhadjZabGlwcjIxVmlUSDF5enVuNm9wMjVBNzd0S1h1SzZxeTdKN0Q1dmc3eENXczdRNmxGZkxuYzdLYzV3dWI4anc?oc=5",
-     "source": "Idéal Investisseur",
-     "time": 1796056800000,
-     "tone": "positif"
-    }
-   ],
-   "ctx": {
-    "title": "L'action GTT prolonge son rebond, +4,5 % en une semaine malgré les vendeurs à découvert",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbGhVc0ZGNHBMaWxLbTh6QVNBa0JQLS1KalZjd092TndQR1RaZlUwMzhoeUNlZXNwa2VOZkZKT1hfeUJNRldaVkxVblVsS0NSai13cEFaazRPRTZlTWRHLWt5MldTcDBxeHZKN3NKMUJWcjRkUGV1cTVUc2JoTnp1cTk2RlNjS1hFVk41OFd4VGhadjZabGlwcjIxVmlUSDF5enVuNm9wMjVBNzd0S1h1SzZxeTdKN0Q1dmc3eENXczdRNmxGZkxuYzdLYzV3dWI4anc?oc=5",
-    "source": "Idéal Investisseur",
-    "tone": "positif",
-    "verdict": "L'actu va dans le même sens"
-   },
-   "summary": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 189,40 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+   "earningsWarning": "Résultats prévus le 23/02/2027 : risque de forte variation pendant la position.",
+   "news": [],
+   "ctx": null,
+   "summary": "3 mois · 56 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies."
   }
  ],
  "avoid": [],
@@ -1257,7 +1244,7 @@
    "price": 8150.10986328125,
    "chg": -0.0733192078963274,
    "p1S": 0.5,
-   "p1M": 0.5084912360555517,
+   "p1M": 0.5084920683154316,
    "trend": "sous SMA 200",
    "w1": 1.3085408979649715,
    "m1": 2.2672910096038557
@@ -1268,7 +1255,7 @@
    "price": 7344.72998046875,
    "chg": 0.6473423680819268,
    "p1S": 0.5,
-   "p1M": 0.5239648360632064,
+   "p1M": 0.5239664972380143,
    "trend": "sous SMA 200",
    "w1": 6.2853158093363115,
    "m1": -4.865818301892966
@@ -1279,7 +1266,7 @@
    "price": 27065.431640625,
    "chg": 1.2685626741826495,
    "p1S": 0.5,
-   "p1M": 0.5226473605432383,
+   "p1M": 0.5226490221270541,
    "trend": "sous SMA 200",
    "w1": 8.136372851533501,
    "m1": -7.948566784364508
@@ -1290,7 +1277,7 @@
    "price": 50823.73046875,
    "chg": 0.09608886026994945,
    "p1S": 0.5,
-   "p1M": 0.5224122413971756,
+   "p1M": 0.5224139030515526,
    "trend": "au-dessus SMA 200",
    "w1": 5.5587764637770265,
    "m1": -2.9017078373798855
@@ -1301,7 +1288,7 @@
    "price": 25373.6796875,
    "chg": -0.2655552412249018,
    "p1S": 0.5,
-   "p1M": 0.5221663110996734,
+   "p1M": 0.522167141963432,
    "trend": "au-dessus SMA 200",
    "w1": 0.14370197311550648,
    "m1": -1.7217740263882342
@@ -1312,7 +1299,7 @@
    "price": 49294.359375,
    "chg": 0.037258249452065684,
    "p1S": 0.5,
-   "p1M": 0.5219868416608707,
+   "p1M": 0.5219876725510172,
    "trend": "sous SMA 200",
    "w1": 0.555586012402598,
    "m1": -0.41744737480050587
@@ -1323,7 +1310,7 @@
    "price": 58711.109375,
    "chg": 2.1077685577608696,
    "p1S": 0.5,
-   "p1M": 0.5223939631662978,
+   "p1M": 0.5223956248261294,
    "trend": "sous SMA 200",
    "w1": -1.2332598093879765,
    "m1": -7.203064722493213
@@ -1604,16 +1591,16 @@
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 88.19000244140625,
-   "chg": -7.596395446920711,
-   "m1": -23.232934758115707
+   "last": 88.13999938964844,
+   "chg": -7.648787578604188,
+   "m1": -23.276461092510992
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3650.60009765625,
-   "chg": 0.3022310062878564,
-   "m1": -9.445845460930657
+   "last": 3653.39990234375,
+   "chg": 0.3791571688435358,
+   "m1": -9.376395524052095
   },
   {
    "sym": "^TNX",
@@ -1625,9 +1612,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 58736.76953125,
-   "chg": -2.0392350876516363,
-   "m1": -21.916629719304947
+   "last": 58696.828125,
+   "chg": -2.1058490798604335,
+   "m1": -21.96972694679362
   }
  ],
  "movers": {
@@ -1761,11 +1748,11 @@
    "sym": "SPY",
    "label": "S&P 500",
    "issuer": "SPDR",
-   "last": 731.67,
-   "chg": 0.46,
-   "w1": 6.07,
-   "m1": -4.9,
-   "ytd": 7.3
+   "last": 732.92,
+   "chg": 0.63,
+   "w1": 6.25,
+   "m1": -4.74,
+   "ytd": 7.48
   },
   {
    "sym": "QQQ",
@@ -1791,11 +1778,11 @@
    "sym": "GLD",
    "label": "Or",
    "issuer": "SPDR",
-   "last": 332.17,
+   "last": 332.15,
    "chg": -0.67,
-   "w1": 2.88,
+   "w1": 2.87,
    "m1": -9.88,
-   "ytd": -16.18
+   "ytd": -16.19
   },
   {
    "sym": "TLT",
@@ -2139,13 +2126,13 @@
    "k": "monde",
    "e": "🌍",
    "cur": "USD",
-   "p": 150.93,
-   "d": 0.5,
-   "w": 6.23,
+   "p": 150.92,
+   "d": 0.49,
+   "w": 6.22,
    "m": -4.46,
-   "q": -5.99,
-   "y": 7,
-   "a": 7.64,
+   "q": -6,
+   "y": 6.99,
+   "a": 7.63,
    "h": [
     160.9,
     158.5,
@@ -2193,13 +2180,13 @@
    "k": "monde",
    "e": "🌍",
    "cur": "USD",
-   "p": 198.21,
-   "d": 0.28,
-   "w": 5.75,
-   "m": -4.69,
-   "q": -5.08,
-   "y": 6.7,
-   "a": 7.3,
+   "p": 198.25,
+   "d": 0.3,
+   "w": 5.77,
+   "m": -4.67,
+   "q": -5.06,
+   "y": 6.72,
+   "a": 7.32,
    "h": [
     208.6,
     205.9,
@@ -2230,14 +2217,14 @@
     193.9,
     195.3,
     194.6,
-    198.2
+    198.3
    ],
    "p1": 0.519,
    "p3": 0.556,
-   "x3": 0.39,
+   "x3": 0.37,
    "t": {
     "st": "frais",
-    "g": -5.76,
+    "g": -5.75,
     "a": 60
    }
   },
@@ -2247,13 +2234,13 @@
    "k": "monde",
    "e": "🌍",
    "cur": "USD",
-   "p": 100.42,
-   "d": -0.1,
-   "w": 4.45,
-   "m": -3.77,
-   "q": -6.54,
-   "y": 4.57,
-   "a": 5.85,
+   "p": 100.43,
+   "d": -0.09,
+   "w": 4.46,
+   "m": -3.76,
+   "q": -6.53,
+   "y": 4.58,
+   "a": 5.86,
    "h": [
     107.8,
     105.7,
@@ -2291,7 +2278,7 @@
    "x3": 0.41,
    "t": {
     "st": "frais",
-    "g": -7.2,
+    "g": -7.19,
     "a": 60
    }
   },
@@ -2342,7 +2329,7 @@
    ],
    "p1": 0.518,
    "p3": 0.556,
-   "x3": 0.42,
+   "x3": 0.44,
    "t": {
     "st": "frais",
     "g": -8.73,
@@ -2463,13 +2450,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 731.67,
-   "d": 0.46,
-   "w": 6.07,
-   "m": -4.9,
-   "q": -4.61,
-   "y": 7.3,
-   "a": 7.65,
+   "p": 732.92,
+   "d": 0.63,
+   "w": 6.25,
+   "m": -4.74,
+   "q": -4.45,
+   "y": 7.48,
+   "a": 7.83,
    "h": [
     766,
     757.8,
@@ -2500,14 +2487,14 @@
     715.9,
     722.3,
     716.7,
-    731.7
+    732.9
    ],
    "p1": 0.523,
    "p3": 0.556,
-   "x3": 0.91,
+   "x3": 0.89,
    "t": {
     "st": "frais",
-    "g": -5.37,
+    "g": -5.21,
     "a": 60
    }
   },
@@ -2517,13 +2504,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 672.55,
-   "d": 0.41,
-   "w": 5.82,
-   "m": -4.92,
-   "q": -4.59,
-   "y": 7.24,
-   "a": 7.62,
+   "p": 672.84,
+   "d": 0.46,
+   "w": 5.87,
+   "m": -4.87,
+   "q": -4.55,
+   "y": 7.29,
+   "a": 7.66,
    "h": [
     704.1,
     696.7,
@@ -2554,14 +2541,14 @@
     658,
     663.9,
     658.9,
-    672.5
+    672.8
    ],
    "p1": 0.523,
    "p3": 0.556,
    "x3": 0.86,
    "t": {
     "st": "frais",
-    "g": -5.37,
+    "g": -5.33,
     "a": 60
    }
   },
@@ -2949,13 +2936,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 507.12,
-   "d": -0.09,
-   "w": 5.41,
-   "m": -2.99,
-   "q": -4.6,
-   "y": 5.52,
-   "a": 6.91,
+   "p": 507.43,
+   "d": -0.03,
+   "w": 5.48,
+   "m": -2.93,
+   "q": -4.54,
+   "y": 5.59,
+   "a": 6.97,
    "h": [
     528,
     520.8,
@@ -2986,14 +2973,14 @@
     490.8,
     495.8,
     501.3,
-    507.1
+    507.4
    ],
    "p1": 0.524,
    "p3": 0.556,
    "x3": 0.77,
    "t": {
     "st": "frais",
-    "g": -5.55,
+    "g": -5.49,
     "a": 60
    }
   },
@@ -3003,13 +2990,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 273.4,
-   "d": -0.14,
-   "w": 6.54,
-   "m": -3.74,
-   "q": -6.98,
-   "y": 11.07,
-   "a": 10.55,
+   "p": 273.6,
+   "d": -0.07,
+   "w": 6.62,
+   "m": -3.67,
+   "q": -6.92,
+   "y": 11.15,
+   "a": 10.63,
    "h": [
     294.7,
     287.7,
@@ -3040,14 +3027,14 @@
     264.2,
     265.7,
     268.9,
-    273.4
+    273.6
    ],
    "p1": 0.518,
    "p3": 0.556,
-   "x3": 0.35,
+   "x3": 0.38,
    "t": {
     "st": "frais",
-    "g": -7.38,
+    "g": -7.31,
     "a": 60
    }
   },
@@ -3057,13 +3044,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 660.83,
-   "d": -0.3,
-   "w": 5.56,
-   "m": -2.37,
-   "q": -3.83,
-   "y": 9.54,
-   "a": 9.68,
+   "p": 661.19,
+   "d": -0.24,
+   "w": 5.62,
+   "m": -2.31,
+   "q": -3.78,
+   "y": 9.6,
+   "a": 9.74,
    "h": [
     687,
     673.3,
@@ -3094,14 +3081,14 @@
     643,
     647.5,
     653.7,
-    660.8
+    661.2
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.33,
    "t": {
     "st": "frais",
-    "g": -4.32,
+    "g": -4.26,
     "a": 60
    }
   },
@@ -3111,13 +3098,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 360.81,
-   "d": 0.39,
-   "w": 6.11,
-   "m": -4.61,
-   "q": -4.59,
-   "y": 7.62,
-   "a": 7.88,
+   "p": 361.08,
+   "d": 0.47,
+   "w": 6.19,
+   "m": -4.54,
+   "q": -4.51,
+   "y": 7.7,
+   "a": 7.97,
    "h": [
     377.6,
     373.2,
@@ -3148,14 +3135,14 @@
     352.4,
     355.3,
     353.2,
-    360.8
+    361.1
    ],
-   "p1": 0.524,
+   "p1": 0.523,
    "p3": 0.556,
-   "x3": 0.89,
+   "x3": 0.87,
    "t": {
     "st": "frais",
-    "g": -5.28,
+    "g": -5.21,
     "a": 60
    }
   },
@@ -3165,13 +3152,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 217.51,
-   "d": -0.4,
-   "w": 4.85,
-   "m": -1.15,
-   "q": -0.86,
-   "y": 13.55,
-   "a": 14.18,
+   "p": 217.7,
+   "d": -0.31,
+   "w": 4.95,
+   "m": -1.06,
+   "q": -0.77,
+   "y": 13.65,
+   "a": 14.28,
    "h": [
     216.7,
     213.2,
@@ -3202,14 +3189,14 @@
     211.6,
     212.8,
     215.7,
-    217.5
+    217.7
    ],
    "p1": 0.519,
    "p3": 0.556,
-   "x3": 0.64,
+   "x3": 0.61,
    "t": {
     "st": "frais",
-    "g": -1.15,
+    "g": -1.07,
     "a": 60
    }
   },
@@ -3273,13 +3260,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 83.13,
-   "d": 1.29,
-   "w": 8.24,
-   "m": -7.25,
-   "q": -7.53,
-   "y": 0.7,
-   "a": 0.71,
+   "p": 83.21,
+   "d": 1.39,
+   "w": 8.35,
+   "m": -7.16,
+   "q": -7.44,
+   "y": 0.79,
+   "a": 0.81,
    "h": [
     89.94,
     89.09,
@@ -3310,14 +3297,14 @@
     81.34,
     82.18,
     80.31,
-    83.13
+    83.21
    ],
    "p1": 0.522,
    "p3": 0.556,
    "x3": 1.16,
    "t": {
     "st": "frais",
-    "g": -8.32,
+    "g": -8.23,
     "a": 60
    }
   },
@@ -3327,13 +3314,13 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 58.75,
-   "d": 0.67,
-   "w": 6.64,
-   "m": -6.64,
-   "q": -5.98,
-   "y": -0.89,
-   "a": -0.93,
+   "p": 58.78,
+   "d": 0.72,
+   "w": 6.7,
+   "m": -6.59,
+   "q": -5.94,
+   "y": -0.84,
+   "a": -0.88,
    "h": [
     62.87,
     62.39,
@@ -3364,14 +3351,14 @@
     57.66,
     58.4,
     57.3,
-    58.75
+    58.78
    ],
-   "p1": 0.522,
+   "p1": 0.523,
    "p3": 0.556,
-   "x3": 0.9,
+   "x3": 0.91,
    "t": {
     "st": "frais",
-    "g": -7.17,
+    "g": -7.13,
     "a": 60
    }
   },
@@ -3651,13 +3638,13 @@
    "k": "europe",
    "e": "🇪🇺",
    "cur": "USD",
-   "p": 63.28,
-   "d": -0.53,
-   "w": 3.06,
-   "m": -4.19,
-   "q": -10.67,
-   "y": -1.72,
-   "a": 0.88,
+   "p": 63.3,
+   "d": -0.5,
+   "w": 3.09,
+   "m": -4.16,
+   "q": -10.64,
+   "y": -1.69,
+   "a": 0.91,
    "h": [
     70.46,
     69.04,
@@ -3688,14 +3675,14 @@
     63.21,
     63.09,
     62.79,
-    63.28
+    63.3
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.44,
    "t": {
     "st": "frais",
-    "g": -10.36,
+    "g": -10.33,
     "a": 60
    }
   },
@@ -3705,13 +3692,13 @@
    "k": "europe",
    "e": "🇪🇺",
    "cur": "USD",
-   "p": 85.45,
-   "d": -0.54,
-   "w": 3.44,
-   "m": -3.05,
-   "q": -6.78,
-   "y": 2.2,
-   "a": 5.49,
+   "p": 85.46,
+   "d": -0.52,
+   "w": 3.45,
+   "m": -3.04,
+   "q": -6.76,
+   "y": 2.21,
+   "a": 5.51,
    "h": [
     91.19,
     89.42,
@@ -3742,14 +3729,14 @@
     84.57,
     84.55,
     84.95,
-    85.45
+    85.46
    ],
    "p1": 0.522,
    "p3": 0.556,
    "x3": 0.56,
    "t": {
     "st": "frais",
-    "g": -6.86,
+    "g": -6.85,
     "a": 60
    }
   },
@@ -3759,13 +3746,13 @@
    "k": "europe",
    "e": "🇪🇺",
    "cur": "USD",
-   "p": 63.63,
-   "d": -0.47,
-   "w": 3.03,
-   "m": -3.93,
-   "q": -9.69,
-   "y": -0.73,
-   "a": 1.94,
+   "p": 63.75,
+   "d": -0.28,
+   "w": 3.22,
+   "m": -3.74,
+   "q": -9.52,
+   "y": -0.55,
+   "a": 2.13,
    "h": [
     70.37,
     68.98,
@@ -3796,14 +3783,14 @@
     63.56,
     63.41,
     63.27,
-    63.63
+    63.75
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.42,
    "t": {
     "st": "frais",
-    "g": -9.46,
+    "g": -9.29,
     "a": 60
    }
   },
@@ -3921,13 +3908,13 @@
    "k": "europe",
    "e": "🇩🇪",
    "cur": "USD",
-   "p": 40.21,
-   "d": -0.78,
-   "w": 2.64,
-   "m": -5.2,
-   "q": -9.1,
-   "y": -5.4,
-   "a": -0.97,
+   "p": 40.22,
+   "d": -0.74,
+   "w": 2.68,
+   "m": -5.16,
+   "q": -9.07,
+   "y": -5.36,
+   "a": -0.94,
    "h": [
     43.57,
     42.62,
@@ -3958,14 +3945,14 @@
     40.19,
     40.09,
     40.08,
-    40.21
+    40.22
    ],
    "p1": 0.515,
    "p3": 0.556,
-   "x3": 0.16,
+   "x3": 0.21,
    "t": {
     "st": "frais",
-    "g": -8.46,
+    "g": -8.42,
     "a": 60
    }
   },
@@ -3975,13 +3962,13 @@
    "k": "europe",
    "e": "🇫🇷",
    "cur": "USD",
-   "p": 42.28,
-   "d": -0.21,
-   "w": 3.42,
-   "m": -0.26,
-   "q": -7.81,
-   "y": -6.02,
-   "a": -4.84,
+   "p": 42.27,
+   "d": -0.24,
+   "w": 3.4,
+   "m": -0.28,
+   "q": -7.83,
+   "y": -6.05,
+   "a": -4.86,
    "h": [
     45.62,
     44.62,
@@ -4012,14 +3999,14 @@
     41.88,
     41.65,
     42.16,
-    42.28
+    42.27
    ],
    "p1": 0.521,
    "p3": 0.556,
    "x3": 0.64,
    "t": {
     "st": "frais",
-    "g": -7.56,
+    "g": -7.59,
     "a": 60
    }
   },
@@ -4029,13 +4016,13 @@
    "k": "europe",
    "e": "🇮🇹",
    "cur": "USD",
-   "p": 55.42,
-   "d": -0.67,
-   "w": 2.83,
-   "m": -1.71,
-   "q": -11.01,
+   "p": 55.43,
+   "d": -0.66,
+   "w": 2.84,
+   "m": -1.7,
+   "q": -11,
    "y": 2.02,
-   "a": 5.49,
+   "a": 5.5,
    "h": [
     61.43,
     61.01,
@@ -4066,7 +4053,7 @@
     55.39,
     55.05,
     54.54,
-    55.42
+    55.43
    ],
    "p1": 0.517,
    "p3": 0.556,
@@ -4083,13 +4070,13 @@
    "k": "europe",
    "e": "🇪🇸",
    "cur": "USD",
-   "p": 57.29,
-   "d": -0.46,
-   "w": 3.4,
-   "m": 0.45,
-   "q": -8.18,
-   "y": 6.28,
-   "a": 11.06,
+   "p": 57.27,
+   "d": -0.5,
+   "w": 3.36,
+   "m": 0.4,
+   "q": -8.22,
+   "y": 6.23,
+   "a": 11.01,
    "h": [
     62.22,
     61.42,
@@ -4120,14 +4107,14 @@
     56.41,
     56.45,
     56.23,
-    57.29
+    57.27
    ],
    "p1": 0.523,
    "p3": 0.556,
    "x3": 0.86,
    "t": {
     "st": "frais",
-    "g": -8.46,
+    "g": -8.5,
     "a": 60
    }
   },
@@ -4137,13 +4124,13 @@
    "k": "europe",
    "e": "🇨🇭",
    "cur": "USD",
-   "p": 63.49,
-   "d": -0.84,
-   "w": 2.73,
-   "m": -1.01,
-   "q": 1.11,
-   "y": 5.9,
-   "a": 10.33,
+   "p": 63.48,
+   "d": -0.86,
+   "w": 2.7,
+   "m": -1.03,
+   "q": 1.08,
+   "y": 5.87,
+   "a": 10.3,
    "h": [
     61.6,
     60.3,
@@ -4174,14 +4161,14 @@
     62.48,
     62.87,
     64.06,
-    63.49
+    63.48
    ],
    "p1": 0.522,
    "p3": 0.556,
    "x3": 0.94,
    "t": {
     "st": "frais",
-    "g": 0.01,
+    "g": -0.02,
     "a": 60
    }
   },
@@ -4191,13 +4178,13 @@
    "k": "europe",
    "e": "🇳🇱",
    "cur": "USD",
-   "p": 60.77,
-   "d": -0.31,
-   "w": 4.17,
-   "m": -7.45,
-   "q": -11.05,
-   "y": 6.56,
-   "a": 5.16,
+   "p": 60.79,
+   "d": -0.28,
+   "w": 4.2,
+   "m": -7.42,
+   "q": -11.02,
+   "y": 6.59,
+   "a": 5.19,
    "h": [
     69.29,
     67.53,
@@ -4228,14 +4215,14 @@
     60.8,
     60.82,
     59.85,
-    60.77
+    60.79
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 0.23,
    "t": {
     "st": "frais",
-    "g": -10.76,
+    "g": -10.73,
     "a": 60
    }
   },
@@ -4245,13 +4232,13 @@
    "k": "europe",
    "e": "🇸🇪",
    "cur": "USD",
-   "p": 51.17,
-   "d": -0.09,
-   "w": 5.52,
-   "m": -1.66,
-   "q": -4.2,
-   "y": 3.93,
-   "a": 7.87,
+   "p": 51.14,
+   "d": -0.14,
+   "w": 5.47,
+   "m": -1.71,
+   "q": -4.25,
+   "y": 3.88,
+   "a": 7.82,
    "h": [
     53.01,
     51.58,
@@ -4282,14 +4269,14 @@
     49.98,
     49.96,
     50.34,
-    51.17
+    51.14
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 0.17,
    "t": {
     "st": "frais",
-    "g": -4.19,
+    "g": -4.23,
     "a": 60
    }
   },
@@ -4354,50 +4341,50 @@
    "e": "🇩🇰",
    "cur": "USD",
    "p": 114.78,
-   "d": 0,
-   "w": 3.64,
-   "m": -1.24,
-   "q": -2.17,
+   "d": 0.42,
+   "w": 0.98,
+   "m": -0.85,
+   "q": -2.8,
    "y": 0.27,
-   "a": 4.05,
+   "a": 5.51,
    "h": [
-    118,
-    116.3,
-    114.6,
-    112.1,
-    114.4,
-    112.4,
+    118.9,
+    116.4,
+    115.2,
+    114.9,
+    114.7,
+    112.9,
+    111.1,
+    110.9,
+    110.1,
+    107.2,
+    108.6,
+    107.7,
+    109.1,
+    109.5,
     110.7,
-    110.5,
-    109.3,
-    108.7,
-    108.2,
-    108.2,
-    109.7,
-    108.8,
-    110.7,
-    111.4,
-    113.1,
+    110.4,
     113.4,
-    115.8,
-    116.2,
-    117.4,
-    119.2,
-    120.9,
-    118.6,
-    119.1,
-    117,
-    113.7,
     113,
-    114.3,
+    113.6,
+    116.2,
+    117.1,
+    121,
+    117.8,
+    119.5,
+    118.1,
+    118.1,
+    114.7,
+    110.8,
+    114.4,
     114.8
    ],
    "p1": 0.523,
    "p3": 0.556,
-   "x3": 0.93,
+   "x3": 0.97,
    "t": {
     "st": "frais",
-    "g": -4.2,
+    "g": -2.46,
     "a": 60
    }
   },
@@ -4408,12 +4395,12 @@
    "e": "🇬🇷",
    "cur": "USD",
    "p": 76.76,
-   "d": 0.14,
-   "w": 0.93,
-   "m": -4.72,
-   "q": -9.89,
-   "y": 16.47,
-   "a": 16.05,
+   "d": 0.13,
+   "w": 0.92,
+   "m": -4.73,
+   "q": -9.9,
+   "y": 16.46,
+   "a": 16.04,
    "h": [
     86.9,
     86.38,
@@ -4451,7 +4438,7 @@
    "x3": 1.29,
    "t": {
     "st": "frais",
-    "g": -11.21,
+    "g": -11.22,
     "a": 60
    }
   },
@@ -4462,12 +4449,12 @@
    "e": "🇵🇱",
    "cur": "USD",
    "p": 40.96,
-   "d": -0.18,
-   "w": 2.82,
-   "m": -8.42,
-   "q": -7.13,
-   "y": 16.38,
-   "a": 20.21,
+   "d": -0.17,
+   "w": 2.84,
+   "m": -8.41,
+   "q": -7.12,
+   "y": 16.4,
+   "a": 20.22,
    "h": [
     45.76,
     45.15,
@@ -4505,7 +4492,7 @@
    "x3": 1.35,
    "t": {
     "st": "frais",
-    "g": -8.07,
+    "g": -8.06,
     "a": 60
    }
   },
@@ -4515,13 +4502,13 @@
    "k": "europe",
    "e": "🇦🇹",
    "cur": "USD",
-   "p": 38.31,
-   "d": 1.27,
-   "w": 2.52,
-   "m": -4.46,
-   "q": -13.01,
-   "y": 8.01,
-   "a": 16.73,
+   "p": 38.3,
+   "d": 1.24,
+   "w": 2.49,
+   "m": -4.49,
+   "q": -13.03,
+   "y": 7.98,
+   "a": 16.7,
    "h": [
     44.73,
     44.46,
@@ -4552,14 +4539,14 @@
     38.51,
     38.39,
     37.6,
-    38.31
+    38.3
    ],
    "p1": 0.522,
    "p3": 0.556,
    "x3": 0.97,
    "t": {
     "st": "frais",
-    "g": -13.99,
+    "g": -14.01,
     "a": 60
    }
   },
@@ -4623,13 +4610,13 @@
    "k": "europe",
    "e": "🇮🇪",
    "cur": "USD",
-   "p": 79.25,
-   "d": -1.05,
-   "w": 1.37,
-   "m": -3.66,
-   "q": -4.51,
-   "y": 7.81,
-   "a": 10.15,
+   "p": 79.5,
+   "d": -0.73,
+   "w": 1.69,
+   "m": -3.35,
+   "q": -4.2,
+   "y": 8.15,
+   "a": 10.5,
    "h": [
     84.55,
     83.95,
@@ -4660,14 +4647,14 @@
     80.07,
     79.84,
     78.75,
-    79.25
+    79.5
    ],
-   "p1": 0.522,
+   "p1": 0.524,
    "p3": 0.556,
-   "x3": 0.73,
+   "x3": 0.92,
    "t": {
     "st": "frais",
-    "g": -6.09,
+    "g": -5.79,
     "a": 60
    }
   },
@@ -4731,13 +4718,13 @@
    "k": "europe",
    "e": "🇪🇺",
    "cur": "USD",
-   "p": 71.81,
-   "d": -1.18,
-   "w": 2.59,
-   "m": -4.13,
-   "q": -7.75,
-   "y": -0.04,
-   "a": 3.79,
+   "p": 72,
+   "d": -0.92,
+   "w": 2.86,
+   "m": -3.87,
+   "q": -7.5,
+   "y": 0.23,
+   "a": 4.06,
    "h": [
     77.23,
     76.06,
@@ -4768,14 +4755,14 @@
     71.71,
     71.14,
     71.65,
-    71.81
+    72
    ],
    "p1": 0.516,
    "p3": 0.556,
    "x3": 0.12,
    "t": {
     "st": "frais",
-    "g": -7.81,
+    "g": -7.56,
     "a": 60
    }
   },
@@ -4839,13 +4826,13 @@
    "k": "asie",
    "e": "🌏",
    "cur": "USD",
-   "p": 59.74,
-   "d": 2.82,
-   "w": 10.96,
-   "m": -4.75,
-   "q": -10.86,
-   "y": 9.19,
-   "a": 10.14,
+   "p": 59.76,
+   "d": 2.86,
+   "w": 11,
+   "m": -4.72,
+   "q": -10.83,
+   "y": 9.23,
+   "a": 10.18,
    "h": [
     68.83,
     67,
@@ -4876,14 +4863,14 @@
     56.75,
     57.83,
     56.4,
-    59.74
+    59.76
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 0.66,
    "t": {
     "st": "frais",
-    "g": -11.46,
+    "g": -11.43,
     "a": 60
    }
   },
@@ -4893,13 +4880,13 @@
    "k": "asie",
    "e": "🌏",
    "cur": "USD",
-   "p": 55.03,
-   "d": 1.77,
-   "w": 8.72,
-   "m": -2.77,
-   "q": -9.06,
-   "y": 2.37,
-   "a": 1.71,
+   "p": 55.04,
+   "d": 1.78,
+   "w": 8.73,
+   "m": -2.76,
+   "q": -9.05,
+   "y": 2.38,
+   "a": 1.72,
    "h": [
     61.23,
     59.94,
@@ -4930,7 +4917,7 @@
     52.66,
     53.55,
     52.78,
-    55.03
+    55.04
    ],
    "p1": 0.517,
    "p3": 0.556,
@@ -4947,13 +4934,13 @@
    "k": "asie",
    "e": "🌏",
    "cur": "USD",
-   "p": 72.73,
-   "d": 2.67,
-   "w": 10.72,
-   "m": -4.75,
-   "q": -11.01,
-   "y": 8.2,
-   "a": 8.67,
+   "p": 72.75,
+   "d": 2.7,
+   "w": 10.75,
+   "m": -4.73,
+   "q": -10.99,
+   "y": 8.23,
+   "a": 8.7,
    "h": [
     83.7,
     81.58,
@@ -4984,14 +4971,14 @@
     69.17,
     70.43,
     68.78,
-    72.73
+    72.75
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 0.64,
    "t": {
     "st": "frais",
-    "g": -11.62,
+    "g": -11.59,
     "a": 60
    }
   },
@@ -5096,7 +5083,7 @@
    ],
    "p1": 0.518,
    "p3": 0.556,
-   "x3": 0.58,
+   "x3": 0.55,
    "t": {
     "st": "frais",
     "g": -11.94,
@@ -5109,13 +5096,13 @@
    "k": "asie",
    "e": "🌏",
    "cur": "USD",
-   "p": 53.17,
-   "d": -0.13,
-   "w": 3.56,
-   "m": -4.76,
-   "q": -7.99,
-   "y": 5.35,
-   "a": 5.41,
+   "p": 53.16,
+   "d": -0.15,
+   "w": 3.54,
+   "m": -4.78,
+   "q": -8.01,
+   "y": 5.33,
+   "a": 5.39,
    "h": [
     57.84,
     56.22,
@@ -5146,14 +5133,14 @@
     52.31,
     52.27,
     52.36,
-    53.17
+    53.16
    ],
-   "p1": 0.519,
+   "p1": 0.52,
    "p3": 0.556,
-   "x3": 0.37,
+   "x3": 0.35,
    "t": {
     "st": "frais",
-    "g": -8.8,
+    "g": -8.82,
     "a": 60
    }
   },
@@ -5163,13 +5150,13 @@
    "k": "asie",
    "e": "🌏",
    "cur": "USD",
-   "p": 104.14,
-   "d": 1.6,
-   "w": 8.24,
-   "m": -6.4,
-   "q": -9.8,
-   "y": 15.19,
-   "a": 14.65,
+   "p": 104.09,
+   "d": 1.55,
+   "w": 8.19,
+   "m": -6.44,
+   "q": -9.84,
+   "y": 15.14,
+   "a": 14.6,
    "h": [
     118.3,
     115.8,
@@ -5207,7 +5194,7 @@
    "x3": 1.04,
    "t": {
     "st": "frais",
-    "g": -10.95,
+    "g": -10.99,
     "a": 60
    }
   },
@@ -5325,13 +5312,13 @@
    "k": "asie",
    "e": "🌎",
    "cur": "USD",
-   "p": 31.76,
-   "d": 0.4,
-   "w": 9.61,
-   "m": -2.8,
-   "q": -8.98,
-   "y": 4.32,
-   "a": 2.67,
+   "p": 31.75,
+   "d": 0.35,
+   "w": 9.56,
+   "m": -2.85,
+   "q": -9.03,
+   "y": 4.27,
+   "a": 2.62,
    "h": [
     36.52,
     36.22,
@@ -5362,14 +5349,14 @@
     29.66,
     29.58,
     30.03,
-    31.76
+    31.75
    ],
    "p1": 0.516,
    "p3": 0.556,
    "x3": 0.68,
    "t": {
     "st": "frais",
-    "g": -12.61,
+    "g": -12.65,
     "a": 60
    }
   },
@@ -5379,13 +5366,13 @@
    "k": "asie",
    "e": "🌍",
    "cur": "USD",
-   "p": 24.25,
-   "d": -0.49,
-   "w": 4.35,
-   "m": -6.84,
-   "q": -16.72,
-   "y": -9.35,
-   "a": -1.62,
+   "p": 24.34,
+   "d": -0.12,
+   "w": 4.73,
+   "m": -6.49,
+   "q": -16.41,
+   "y": -9.01,
+   "a": -1.26,
    "h": [
     29.94,
     29.14,
@@ -5416,14 +5403,14 @@
     23.92,
     23.76,
     23.95,
-    24.25
+    24.34
    ],
    "p1": 0.515,
    "p3": 0.556,
-   "x3": 0,
+   "x3": 0.02,
    "t": {
     "st": "frais",
-    "g": -18.81,
+    "g": -18.51,
     "a": 60
    }
   },
@@ -5541,13 +5528,13 @@
    "k": "pays",
    "e": "🇰🇷",
    "cur": "USD",
-   "p": 144.58,
-   "d": 6.42,
-   "w": 17.3,
-   "m": -10.66,
-   "q": -20.06,
-   "y": 48.71,
-   "a": 57.92,
+   "p": 144.75,
+   "d": 6.54,
+   "w": 17.43,
+   "m": -10.55,
+   "q": -19.97,
+   "y": 48.89,
+   "a": 58.11,
    "h": [
     189.9,
     182.8,
@@ -5578,14 +5565,14 @@
     134.6,
     135.7,
     129.2,
-    144.6
+    144.8
    ],
-   "p1": 0.517,
+   "p1": 0.518,
    "p3": 0.556,
-   "x3": 1.3,
+   "x3": 1.57,
    "t": {
     "st": "frais",
-    "g": -19.93,
+    "g": -19.83,
     "a": 60
    }
   },
@@ -5595,13 +5582,13 @@
    "k": "pays",
    "e": "🇹🇼",
    "cur": "USD",
-   "p": 90.88,
-   "d": 4.83,
-   "w": 21.55,
-   "m": -14.26,
-   "q": -15.88,
-   "y": 43.05,
-   "a": 42.76,
+   "p": 90.91,
+   "d": 4.87,
+   "w": 21.59,
+   "m": -14.23,
+   "q": -15.85,
+   "y": 43.1,
+   "a": 42.81,
    "h": [
     111.5,
     108.9,
@@ -5632,14 +5619,14 @@
     83.96,
     88.21,
     83.48,
-    90.88
+    90.91
    ],
    "p1": 0.523,
    "p3": 0.556,
    "x3": 2.22,
    "t": {
     "st": "frais",
-    "g": -17.48,
+    "g": -17.45,
     "a": 60
    }
   },
@@ -5703,13 +5690,13 @@
    "k": "pays",
    "e": "🇨🇳",
    "cur": "USD",
-   "p": 31.76,
-   "d": -0.72,
-   "w": 1.7,
-   "m": -2.84,
-   "q": -10.21,
-   "y": -17.05,
-   "a": -19.33,
+   "p": 31.78,
+   "d": -0.66,
+   "w": 1.76,
+   "m": -2.78,
+   "q": -10.15,
+   "y": -17,
+   "a": -19.28,
    "h": [
     35,
     34.35,
@@ -5740,14 +5727,14 @@
     31.79,
     31.63,
     31.3,
-    31.76
+    31.78
    ],
    "p1": 0.515,
    "p3": 0.556,
    "x3": 0.16,
    "t": {
     "st": "frais",
-    "g": -10.13,
+    "g": -10.07,
     "a": 60
    }
   },
@@ -5757,13 +5744,13 @@
    "k": "pays",
    "e": "🇨🇳",
    "cur": "USD",
-   "p": 21.8,
-   "d": -1.4,
-   "w": 5.21,
-   "m": -4.34,
-   "q": -15.54,
-   "y": -35.98,
-   "a": -41.87,
+   "p": 21.83,
+   "d": -1.27,
+   "w": 5.36,
+   "m": -4.21,
+   "q": -15.42,
+   "y": -35.89,
+   "a": -41.79,
    "h": [
     25.36,
     24.44,
@@ -5794,14 +5781,14 @@
     21.31,
     21.41,
     21.17,
-    21.8
+    21.83
    ],
    "p1": 0.513,
    "p3": 0.556,
    "x3": -0.1,
    "t": {
     "st": "frais",
-    "g": -14.64,
+    "g": -14.53,
     "a": 60
    }
   },
@@ -5812,12 +5799,12 @@
    "e": "🇨🇳",
    "cur": "USD",
    "p": 30.85,
-   "d": 0.34,
-   "w": 5.6,
-   "m": 1.53,
-   "q": -10.12,
-   "y": -6.07,
-   "a": -4.47,
+   "d": 0.33,
+   "w": 5.58,
+   "m": 1.51,
+   "q": -10.14,
+   "y": -6.09,
+   "a": -4.49,
    "h": [
     34.09,
     33.62,
@@ -5850,12 +5837,12 @@
     29.5,
     30.85
    ],
-   "p1": 0.513,
+   "p1": 0.514,
    "p3": 0.556,
    "x3": 0.26,
    "t": {
     "st": "frais",
-    "g": -9.44,
+    "g": -9.45,
     "a": 60
    }
   },
@@ -5866,12 +5853,12 @@
    "e": "🇭🇰",
    "cur": "USD",
    "p": 22.36,
-   "d": -0.25,
-   "w": 1.57,
-   "m": 1.57,
-   "q": -2.38,
-   "y": 5.25,
-   "a": 0.93,
+   "d": -0.27,
+   "w": 1.54,
+   "m": 1.54,
+   "q": -2.4,
+   "y": 5.22,
+   "a": 0.9,
    "h": [
     22.93,
     22.47,
@@ -5904,12 +5891,12 @@
     22.15,
     22.36
    ],
-   "p1": 0.515,
+   "p1": 0.516,
    "p3": 0.556,
-   "x3": 0.25,
+   "x3": 0.23,
    "t": {
     "st": "frais",
-    "g": -2.68,
+    "g": -2.7,
     "a": 60
    }
   },
@@ -5919,13 +5906,13 @@
    "k": "pays",
    "e": "🇮🇳",
    "cur": "USD",
-   "p": 53.39,
-   "d": 1.17,
-   "w": 0.93,
-   "m": 12.61,
-   "q": 7.42,
-   "y": -1.22,
-   "a": -2.34,
+   "p": 53.43,
+   "d": 1.25,
+   "w": 1,
+   "m": 12.7,
+   "q": 7.51,
+   "y": -1.15,
+   "a": -2.27,
    "h": [
     49.09,
     48.11,
@@ -5956,14 +5943,14 @@
     52.01,
     52.14,
     53.2,
-    53.39
+    53.43
    ],
    "p1": 0.508,
    "p3": 0.556,
    "x3": 0.23,
    "t": {
     "st": "tardif",
-    "g": 6.95,
+    "g": 7.03,
     "a": 60
    }
   },
@@ -5973,13 +5960,13 @@
    "k": "pays",
    "e": "🇮🇳",
    "cur": "USD",
-   "p": 72.43,
-   "d": 0.32,
-   "w": 0.95,
-   "m": 7.35,
-   "q": 0.77,
-   "y": 3.6,
-   "a": -0.71,
+   "p": 72.41,
+   "d": 0.29,
+   "w": 0.92,
+   "m": 7.32,
+   "q": 0.74,
+   "y": 3.58,
+   "a": -0.74,
    "h": [
     72,
     71,
@@ -6010,14 +5997,14 @@
     70.57,
     71.36,
     71.41,
-    72.43
+    72.41
    ],
    "p1": 0.515,
    "p3": 0.556,
    "x3": 0.84,
    "t": {
     "st": "frais",
-    "g": -0.1,
+    "g": -0.12,
     "a": 60
    }
   },
@@ -6135,13 +6122,13 @@
    "k": "pays",
    "e": "🇹🇭",
    "cur": "USD",
-   "p": 66.49,
-   "d": 2.39,
-   "w": 3.23,
-   "m": -4.93,
-   "q": -8.12,
-   "y": 11.43,
-   "a": 13.02,
+   "p": 66.43,
+   "d": 2.29,
+   "w": 3.14,
+   "m": -5.02,
+   "q": -8.21,
+   "y": 11.33,
+   "a": 12.92,
    "h": [
     75.06,
     74.17,
@@ -6172,14 +6159,14 @@
     65.38,
     66.01,
     64.5,
-    66.49
+    66.43
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.53,
    "t": {
     "st": "frais",
-    "g": -9.09,
+    "g": -9.17,
     "a": 60
    }
   },
@@ -6189,13 +6176,13 @@
    "k": "pays",
    "e": "🇮🇩",
    "cur": "USD",
-   "p": 10.81,
-   "d": 0.28,
-   "w": 6.92,
-   "m": 7.24,
-   "q": -15.08,
-   "y": -42.19,
-   "a": -42.71,
+   "p": 10.84,
+   "d": 0.56,
+   "w": 7.22,
+   "m": 7.54,
+   "q": -14.85,
+   "y": -42.03,
+   "a": -42.55,
    "h": [
     13.22,
     12.85,
@@ -6226,14 +6213,14 @@
     10.28,
     10.62,
     10.5,
-    10.81
+    10.84
    ],
-   "p1": 0.514,
+   "p1": 0.515,
    "p3": 0.556,
-   "x3": 0.67,
+   "x3": 1,
    "t": {
     "st": "frais",
-    "g": -18.23,
+    "g": -18,
     "a": 60
    }
   },
@@ -6243,13 +6230,13 @@
    "k": "pays",
    "e": "🇵🇭",
    "cur": "USD",
-   "p": 21.74,
-   "d": 0.49,
-   "w": 5.87,
-   "m": -3.18,
-   "q": -8.48,
-   "y": -12.78,
-   "a": -13.13,
+   "p": 21.72,
+   "d": 0.42,
+   "w": 5.8,
+   "m": -3.25,
+   "q": -8.55,
+   "y": -12.84,
+   "a": -13.19,
    "h": [
     24.36,
     24.18,
@@ -6280,14 +6267,14 @@
     21.21,
     21.24,
     21.53,
-    21.74
+    21.72
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.53,
    "t": {
     "st": "frais",
-    "g": -10.92,
+    "g": -10.98,
     "a": 60
    }
   },
@@ -6298,12 +6285,12 @@
    "e": "🇻🇳",
    "cur": "USD",
    "p": 16.2,
-   "d": 0.27,
-   "w": -0.1,
-   "m": -4.35,
-   "q": -10.28,
-   "y": -15.08,
-   "a": -11.17,
+   "d": 0.25,
+   "w": -0.12,
+   "m": -4.37,
+   "q": -10.3,
+   "y": -15.09,
+   "a": -11.18,
    "h": [
     17.91,
     18,
@@ -6341,7 +6328,7 @@
    "x3": 0.06,
    "t": {
     "st": "frais",
-    "g": -9.48,
+    "g": -9.5,
     "a": 60
    }
   },
@@ -6351,13 +6338,13 @@
    "k": "pays",
    "e": "🇦🇺",
    "cur": "USD",
-   "p": 27.92,
-   "d": 0.14,
-   "w": 4.45,
-   "m": -5.77,
-   "q": -7,
-   "y": 6.61,
-   "a": 8.13,
+   "p": 27.93,
+   "d": 0.18,
+   "w": 4.49,
+   "m": -5.74,
+   "q": -6.96,
+   "y": 6.64,
+   "a": 8.17,
    "h": [
     30,
     29.08,
@@ -6388,14 +6375,14 @@
     27.19,
     27.22,
     27.37,
-    27.92
+    27.93
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.45,
    "t": {
     "st": "frais",
-    "g": -8.07,
+    "g": -8.03,
     "a": 60
    }
   },
@@ -6459,13 +6446,13 @@
    "k": "pays",
    "e": "🇨🇦",
    "cur": "USD",
-   "p": 57.62,
-   "d": -0.26,
-   "w": 4.97,
-   "m": -6.35,
-   "q": -6.2,
-   "y": 6.84,
-   "a": 10.28,
+   "p": 57.63,
+   "d": -0.24,
+   "w": 4.99,
+   "m": -6.34,
+   "q": -6.19,
+   "y": 6.86,
+   "a": 10.3,
    "h": [
     61.49,
     60.29,
@@ -6496,14 +6483,14 @@
     56.25,
     56.21,
     56.89,
-    57.62
+    57.63
    ],
    "p1": 0.522,
    "p3": 0.556,
    "x3": 0.68,
    "t": {
     "st": "frais",
-    "g": -7.76,
+    "g": -7.75,
     "a": 60
    }
   },
@@ -6513,13 +6500,13 @@
    "k": "pays",
    "e": "🇧🇷",
    "cur": "USD",
-   "p": 33.28,
-   "d": 0.48,
-   "w": 16.61,
-   "m": 0.42,
-   "q": -7.63,
-   "y": 4.75,
-   "a": -0.57,
+   "p": 33.27,
+   "d": 0.45,
+   "w": 16.57,
+   "m": 0.39,
+   "q": -7.66,
+   "y": 4.72,
+   "a": -0.6,
    "h": [
     38.61,
     38.56,
@@ -6550,14 +6537,14 @@
     29.51,
     29.24,
     30.16,
-    33.28
+    33.27
    ],
    "p1": 0.509,
    "p3": 0.556,
-   "x3": -0.42,
+   "x3": -0.45,
    "t": {
     "st": "frais",
-    "g": -12.72,
+    "g": -12.75,
     "a": 60
    }
   },
@@ -6567,13 +6554,13 @@
    "k": "pays",
    "e": "🇲🇽",
    "cur": "USD",
-   "p": 73.46,
-   "d": -0.41,
-   "w": 1.77,
-   "m": -1.36,
-   "q": -4.25,
-   "y": 5.96,
-   "a": 8.22,
+   "p": 73.5,
+   "d": -0.35,
+   "w": 1.83,
+   "m": -1.3,
+   "q": -4.2,
+   "y": 6.01,
+   "a": 8.28,
    "h": [
     76.67,
     75.25,
@@ -6604,14 +6591,14 @@
     72.52,
     72.74,
     73.34,
-    73.46
+    73.5
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 0.32,
    "t": {
     "st": "frais",
-    "g": -4.56,
+    "g": -4.51,
     "a": 60
    }
   },
@@ -6621,13 +6608,13 @@
    "k": "pays",
    "e": "🇨🇱",
    "cur": "USD",
-   "p": 35.08,
-   "d": 1.5,
-   "w": 4.78,
-   "m": -1.21,
-   "q": -13.38,
-   "y": -13.17,
-   "a": -6.73,
+   "p": 35.05,
+   "d": 1.42,
+   "w": 4.69,
+   "m": -1.3,
+   "q": -13.46,
+   "y": -13.24,
+   "a": -6.81,
    "h": [
     41.08,
     39.69,
@@ -6658,14 +6645,14 @@
     33.8,
     34.25,
     33.3,
-    35.08
+    35.05
    ],
    "p1": 0.513,
    "p3": 0.556,
    "x3": 0.09,
    "t": {
     "st": "frais",
-    "g": -14.54,
+    "g": -14.62,
     "a": 60
    }
   },
@@ -6675,13 +6662,13 @@
    "k": "pays",
    "e": "🇦🇷",
    "cur": "USD",
-   "p": 71.39,
-   "d": 2.23,
-   "w": 10.58,
-   "m": -12.38,
-   "q": -24.49,
-   "y": -21.9,
-   "a": -21.11,
+   "p": 71.06,
+   "d": 1.76,
+   "w": 10.07,
+   "m": -12.79,
+   "q": -24.84,
+   "y": -22.26,
+   "a": -21.47,
    "h": [
     95.96,
     96.88,
@@ -6712,14 +6699,14 @@
     66.56,
     67.36,
     67.46,
-    71.39
+    71.06
    ],
    "p1": 0.515,
    "p3": 0.556,
-   "x3": 0.46,
+   "x3": 0.5,
    "t": {
     "st": "frais",
-    "g": -26.25,
+    "g": -26.59,
     "a": 60
    }
   },
@@ -6729,13 +6716,13 @@
    "k": "pays",
    "e": "🇵🇪",
    "cur": "USD",
-   "p": 76.36,
-   "d": -0.13,
-   "w": 6.92,
-   "m": -8.8,
-   "q": -16.6,
-   "y": 5.54,
-   "a": 21.01,
+   "p": 76.29,
+   "d": -0.22,
+   "w": 6.82,
+   "m": -8.89,
+   "q": -16.68,
+   "y": 5.45,
+   "a": 20.9,
    "h": [
     93.3,
     90.78,
@@ -6766,14 +6753,14 @@
     73.2,
     74.2,
     73.11,
-    76.36
+    76.29
    ],
-   "p1": 0.519,
+   "p1": 0.518,
    "p3": 0.556,
-   "x3": 0.87,
+   "x3": 0.73,
    "t": {
     "st": "frais",
-    "g": -17.43,
+    "g": -17.51,
     "a": 60
    }
   },
@@ -6891,13 +6878,13 @@
    "k": "pays",
    "e": "🇸🇦",
    "cur": "USD",
-   "p": 35.46,
-   "d": 1.59,
-   "w": 1.42,
-   "m": 2.92,
-   "q": -8.62,
-   "y": -2.62,
-   "a": -5.15,
+   "p": 35.44,
+   "d": 1.55,
+   "w": 1.37,
+   "m": 2.87,
+   "q": -8.66,
+   "y": -2.66,
+   "a": -5.19,
    "h": [
     38.44,
     38.23,
@@ -6928,14 +6915,14 @@
     35.15,
     34.95,
     34.92,
-    35.46
+    35.44
    ],
    "p1": 0.514,
    "p3": 0.556,
    "x3": -0.04,
    "t": {
     "st": "frais",
-    "g": -7.98,
+    "g": -8.02,
     "a": 60
    }
   },
@@ -7053,13 +7040,13 @@
    "k": "pays",
    "e": "🇮🇱",
    "cur": "USD",
-   "p": 109.64,
-   "d": 1.28,
-   "w": 8.01,
-   "m": -7.57,
-   "q": -10.71,
-   "y": -0.35,
-   "a": 6.95,
+   "p": 109.91,
+   "d": 1.52,
+   "w": 8.28,
+   "m": -7.35,
+   "q": -10.5,
+   "y": -0.11,
+   "a": 7.21,
    "h": [
     125.3,
     122.2,
@@ -7090,14 +7077,14 @@
     103.8,
     105.3,
     104,
-    109.6
+    109.9
    ],
    "p1": 0.517,
    "p3": 0.556,
-   "x3": 0.57,
+   "x3": 0.6,
    "t": {
     "st": "frais",
-    "g": -12.97,
+    "g": -12.76,
     "a": 60
    }
   },
@@ -7107,13 +7094,13 @@
    "k": "secteur",
    "e": "💻",
    "cur": "USD",
-   "p": 161.76,
-   "d": 1,
-   "w": 8.55,
-   "m": -14.3,
-   "q": -13.27,
-   "y": 12.35,
-   "a": 14,
+   "p": 161.85,
+   "d": 1.06,
+   "w": 8.62,
+   "m": -14.25,
+   "q": -13.22,
+   "y": 12.42,
+   "a": 14.07,
    "h": [
     187.9,
     185.2,
@@ -7144,14 +7131,14 @@
     160.7,
     162.4,
     155.8,
-    161.8
+    161.9
    ],
    "p1": 0.523,
    "p3": 0.556,
    "x3": 1.55,
    "t": {
     "st": "frais",
-    "g": -13.02,
+    "g": -12.97,
     "a": 60
    }
   },
@@ -7161,13 +7148,13 @@
    "k": "secteur",
    "e": "🏦",
    "cur": "USD",
-   "p": 56.82,
-   "d": -0.59,
-   "w": 4.12,
-   "m": -0.21,
-   "q": -1.54,
-   "y": 3.74,
-   "a": 7.31,
+   "p": 56.87,
+   "d": -0.51,
+   "w": 4.21,
+   "m": -0.12,
+   "q": -1.46,
+   "y": 3.83,
+   "a": 7.4,
    "h": [
     57.3,
     56.87,
@@ -7198,14 +7185,14 @@
     55.58,
     55.65,
     56.51,
-    56.82
+    56.87
    ],
-   "p1": 0.515,
+   "p1": 0.514,
    "p3": 0.556,
-   "x3": 0.48,
+   "x3": 0.5,
    "t": {
     "st": "frais",
-    "g": -2.97,
+    "g": -2.89,
     "a": 60
    }
   },
@@ -7215,13 +7202,13 @@
    "k": "secteur",
    "e": "🛢️",
    "cur": "USD",
-   "p": 62.19,
-   "d": 0.84,
-   "w": 2.78,
-   "m": -9.49,
-   "q": -2.77,
-   "y": 39.1,
-   "a": 39.31,
+   "p": 62.22,
+   "d": 0.89,
+   "w": 2.83,
+   "m": -9.45,
+   "q": -2.72,
+   "y": 39.16,
+   "a": 39.38,
    "h": [
     64.77,
     64.93,
@@ -7252,14 +7239,14 @@
     60.89,
     59.87,
     60.9,
-    62.19
+    62.22
    ],
    "p1": 0.524,
    "p3": 0.556,
    "x3": 1.02,
    "t": {
     "st": "frais",
-    "g": -3.76,
+    "g": -3.71,
     "a": 60
    }
   },
@@ -7269,13 +7256,13 @@
    "k": "secteur",
    "e": "💊",
    "cur": "USD",
-   "p": 183.29,
+   "p": 183.3,
    "d": -0.49,
    "w": 3.42,
    "m": -0.4,
    "q": 7.48,
    "y": 18.41,
-   "a": 15.7,
+   "a": 15.71,
    "h": [
     167.1,
     165.7,
@@ -7323,13 +7310,13 @@
    "k": "secteur",
    "e": "🏭",
    "cur": "USD",
-   "p": 166.89,
-   "d": 0.8,
-   "w": 6.73,
-   "m": -1.9,
-   "q": -4.71,
-   "y": 7.59,
-   "a": 9.22,
+   "p": 166.95,
+   "d": 0.84,
+   "w": 6.77,
+   "m": -1.87,
+   "q": -4.67,
+   "y": 7.63,
+   "a": 9.26,
    "h": [
     174.4,
     170.6,
@@ -7362,12 +7349,12 @@
     162.9,
     166.9
    ],
-   "p1": 0.518,
+   "p1": 0.519,
    "p3": 0.556,
-   "x3": 0.31,
+   "x3": 0.45,
    "t": {
     "st": "frais",
-    "g": -4.39,
+    "g": -4.36,
     "a": 60
    }
   },
@@ -7377,13 +7364,13 @@
    "k": "secteur",
    "e": "🛍️",
    "cur": "USD",
-   "p": 120.24,
-   "d": 0.23,
-   "w": 6.92,
-   "m": 3.48,
-   "q": 3.13,
-   "y": 0.7,
-   "a": 2.33,
+   "p": 120.29,
+   "d": 0.27,
+   "w": 6.96,
+   "m": 3.52,
+   "q": 3.17,
+   "y": 0.74,
+   "a": 2.37,
    "h": [
     114,
     112,
@@ -7414,14 +7401,14 @@
     115.9,
     116.9,
     117.5,
-    120.2
+    120.3
    ],
    "p1": 0.509,
    "p3": 0.556,
    "x3": 0.38,
    "t": {
     "st": "en cours",
-    "g": 3.25,
+    "g": 3.29,
     "a": 60
    }
   },
@@ -7431,13 +7418,13 @@
    "k": "secteur",
    "e": "🛒",
    "cur": "USD",
-   "p": 91.16,
-   "d": -1.64,
-   "w": 0.77,
-   "m": 3.38,
-   "q": 7.27,
-   "y": 17.35,
-   "a": 15.52,
+   "p": 91.21,
+   "d": -1.59,
+   "w": 0.83,
+   "m": 3.44,
+   "q": 7.33,
+   "y": 17.42,
+   "a": 15.59,
    "h": [
     84.02,
     83.09,
@@ -7468,14 +7455,14 @@
     89.86,
     90.38,
     92.3,
-    91.16
+    91.21
    ],
    "p1": 0.51,
    "p3": 0.556,
    "x3": 0.27,
    "t": {
     "st": "tardif",
-    "g": 6.92,
+    "g": 6.98,
     "a": 60
    }
   },
@@ -7485,13 +7472,13 @@
    "k": "secteur",
    "e": "💡",
    "cur": "USD",
-   "p": 43.55,
-   "d": -0.41,
-   "w": 2.01,
-   "m": 0.95,
-   "q": 3.13,
-   "y": 2.01,
-   "a": -3.21,
+   "p": 43.56,
+   "d": -0.39,
+   "w": 2.04,
+   "m": 0.97,
+   "q": 3.15,
+   "y": 2.04,
+   "a": -3.19,
    "h": [
     43.45,
     42.52,
@@ -7522,14 +7509,14 @@
     43.01,
     43.32,
     43.61,
-    43.55
+    43.56
    ],
    "p1": 0.511,
    "p3": 0.556,
    "x3": 0.1,
    "t": {
     "st": "en cours",
-    "g": 1.21,
+    "g": 1.23,
     "a": 60
    }
   },
@@ -7539,13 +7526,13 @@
    "k": "secteur",
    "e": "🧱",
    "cur": "USD",
-   "p": 51.81,
-   "d": -0.65,
-   "w": 7.18,
-   "m": -1.37,
-   "q": -1.67,
-   "y": 14.24,
-   "a": 16.57,
+   "p": 51.84,
+   "d": -0.59,
+   "w": 7.24,
+   "m": -1.31,
+   "q": -1.61,
+   "y": 14.31,
+   "a": 16.64,
    "h": [
     51.94,
     50.76,
@@ -7576,14 +7563,14 @@
     49.42,
     49.9,
     51.21,
-    51.81
+    51.84
    ],
-   "p1": 0.517,
+   "p1": 0.516,
    "p3": 0.556,
-   "x3": 0.46,
+   "x3": 0.44,
    "t": {
     "st": "frais",
-    "g": -1.54,
+    "g": -1.48,
     "a": 60
    }
   },
@@ -7593,13 +7580,13 @@
    "k": "secteur",
    "e": "🏢",
    "cur": "USD",
-   "p": 43.67,
-   "d": -1.06,
-   "w": 2.85,
-   "m": 1.42,
-   "q": -1,
-   "y": 8.23,
-   "a": 5.31,
+   "p": 43.69,
+   "d": -1.02,
+   "w": 2.9,
+   "m": 1.46,
+   "q": -0.95,
+   "y": 8.28,
+   "a": 5.35,
    "h": [
     43.9,
     43.05,
@@ -7630,14 +7617,14 @@
     42.88,
     42.9,
     43.86,
-    43.67
+    43.69
    ],
    "p1": 0.507,
    "p3": 0.556,
    "x3": 0.04,
    "t": {
     "st": "frais",
-    "g": -1.31,
+    "g": -1.27,
     "a": 60
    }
   },
@@ -7647,13 +7634,13 @@
    "k": "secteur",
    "e": "📱",
    "cur": "USD",
-   "p": 109.22,
-   "d": 1.62,
-   "w": 9.19,
-   "m": 7.91,
-   "q": -2.01,
-   "y": -7.22,
-   "a": -4.58,
+   "p": 109.26,
+   "d": 1.66,
+   "w": 9.23,
+   "m": 7.95,
+   "q": -1.97,
+   "y": -7.19,
+   "a": -4.54,
    "h": [
     111.5,
     111.5,
@@ -7684,14 +7671,14 @@
     102.8,
     103.6,
     105.4,
-    109.2
+    109.3
    ],
-   "p1": 0.513,
+   "p1": 0.511,
    "p3": 0.556,
-   "x3": -0.06,
+   "x3": -0.16,
    "t": {
     "st": "frais",
-    "g": -3.67,
+    "g": -3.63,
     "a": 60
    }
   },
@@ -7809,13 +7796,13 @@
    "k": "secteur",
    "e": "🖥️",
    "cur": "USD",
-   "p": 98.89,
-   "d": 1.39,
-   "w": 7.88,
-   "m": -8.41,
-   "q": -10.09,
-   "y": -6.44,
-   "a": -3.97,
+   "p": 98.75,
+   "d": 1.25,
+   "w": 7.74,
+   "m": -8.54,
+   "q": -10.21,
+   "y": -6.57,
+   "a": -4.1,
    "h": [
     102.7,
     101.2,
@@ -7846,14 +7833,14 @@
     96.1,
     95.26,
     95.02,
-    98.89
+    98.75
    ],
-   "p1": 0.524,
+   "p1": 0.523,
    "p3": 0.556,
-   "x3": 1.76,
+   "x3": 1.68,
    "t": {
     "st": "frais",
-    "g": -7.54,
+    "g": -7.67,
     "a": 60
    }
   },
@@ -7902,9 +7889,9 @@
     218.3,
     220.5
    ],
-   "p1": 0.511,
+   "p1": 0.51,
    "p3": 0.556,
-   "x3": 0.92,
+   "x3": 0.88,
    "t": {
     "st": "en cours",
     "g": 3.12,
@@ -7917,13 +7904,13 @@
    "k": "secteur",
    "e": "🧬",
    "cur": "USD",
-   "p": 160.21,
-   "d": 1.08,
-   "w": 14.29,
-   "m": 1.53,
-   "q": -1.41,
-   "y": 31.4,
-   "a": 30.41,
+   "p": 160.26,
+   "d": 1.11,
+   "w": 14.32,
+   "m": 1.57,
+   "q": -1.38,
+   "y": 31.44,
+   "a": 30.45,
    "h": [
     161.9,
     156.8,
@@ -7954,14 +7941,14 @@
     144.1,
     147.2,
     156.6,
-    160.2
+    160.3
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 1.57,
    "t": {
     "st": "frais",
-    "g": -2.54,
+    "g": -2.51,
     "a": 60
    }
   },
@@ -7971,13 +7958,13 @@
    "k": "secteur",
    "e": "🩺",
    "cur": "USD",
-   "p": 57.17,
-   "d": -1.28,
-   "w": 3.23,
-   "m": 2.66,
-   "q": 4,
-   "y": -8.01,
-   "a": -11.13,
+   "p": 57.23,
+   "d": -1.17,
+   "w": 3.34,
+   "m": 2.77,
+   "q": 4.11,
+   "y": -7.92,
+   "a": -11.04,
    "h": [
     51.74,
     50.9,
@@ -8008,14 +7995,14 @@
     56.03,
     56.51,
     57.82,
-    57.17
+    57.23
    ],
    "p1": 0.514,
    "p3": 0.556,
    "x3": 1.01,
    "t": {
     "st": "tardif",
-    "g": 6.05,
+    "g": 6.16,
     "a": 60
    }
   },
@@ -8025,13 +8012,13 @@
    "k": "secteur",
    "e": "✈️",
    "cur": "USD",
-   "p": 71.18,
-   "d": 1.17,
-   "w": 7.57,
-   "m": -0.35,
-   "q": -6.49,
-   "y": -0.54,
-   "a": 4.83,
+   "p": 71.19,
+   "d": 1.18,
+   "w": 7.59,
+   "m": -0.34,
+   "q": -6.47,
+   "y": -0.52,
+   "a": 4.85,
    "h": [
     74.51,
     72.77,
@@ -8062,14 +8049,14 @@
     68.2,
     68.48,
     68.77,
-    71.18
+    71.19
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.47,
    "t": {
     "st": "frais",
-    "g": -5.5,
+    "g": -5.49,
     "a": 60
    }
   },
@@ -8079,13 +8066,13 @@
    "k": "secteur",
    "e": "🏦",
    "cur": "USD",
-   "p": 69.39,
-   "d": -1.36,
-   "w": 1.57,
-   "m": -4.76,
-   "q": -5.67,
-   "y": 7.07,
-   "a": 9.85,
+   "p": 69.42,
+   "d": -1.32,
+   "w": 1.61,
+   "m": -4.72,
+   "q": -5.63,
+   "y": 7.11,
+   "a": 9.89,
    "h": [
     74.31,
     73.81,
@@ -8116,14 +8103,14 @@
     69.26,
     69.54,
     69.83,
-    69.39
+    69.42
    ],
    "p1": 0.52,
    "p3": 0.556,
    "x3": 0.38,
    "t": {
     "st": "frais",
-    "g": -7.32,
+    "g": -7.28,
     "a": 60
    }
   },
@@ -8133,13 +8120,13 @@
    "k": "secteur",
    "e": "🏦",
    "cur": "USD",
-   "p": 63.71,
-   "d": -1.33,
-   "w": 2.21,
-   "m": -4.14,
-   "q": -6.05,
-   "y": 4.98,
-   "a": 7.69,
+   "p": 63.74,
+   "d": -1.29,
+   "w": 2.26,
+   "m": -4.09,
+   "q": -6,
+   "y": 5.03,
+   "a": 7.74,
    "h": [
     68.4,
     67.96,
@@ -8170,14 +8157,14 @@
     63.25,
     63.56,
     64.11,
-    63.71
+    63.74
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.27,
    "t": {
     "st": "frais",
-    "g": -7.81,
+    "g": -7.77,
     "a": 60
    }
   },
@@ -8187,13 +8174,13 @@
    "k": "secteur",
    "e": "📈",
    "cur": "USD",
-   "p": 173.6,
-   "d": 0.6,
-   "w": 4.74,
-   "m": -3.72,
-   "q": -10.73,
-   "y": -3.22,
-   "a": -0.5,
+   "p": 173.56,
+   "d": 0.57,
+   "w": 4.71,
+   "m": -3.74,
+   "q": -10.75,
+   "y": -3.24,
+   "a": -0.52,
    "h": [
     193.3,
     189.8,
@@ -8231,7 +8218,7 @@
    "x3": 0.14,
    "t": {
     "st": "frais",
-    "g": -12.35,
+    "g": -12.37,
     "a": 60
    }
   },
@@ -8241,13 +8228,13 @@
    "k": "secteur",
    "e": "🏠",
    "cur": "USD",
-   "p": 96.18,
-   "d": -2.56,
-   "w": 5.52,
-   "m": 4.43,
-   "q": 1.57,
-   "y": -0.12,
-   "a": -7.42,
+   "p": 96.26,
+   "d": -2.48,
+   "w": 5.61,
+   "m": 4.52,
+   "q": 1.66,
+   "y": -0.04,
+   "a": -7.34,
    "h": [
     91.05,
     88.22,
@@ -8278,14 +8265,14 @@
     90.78,
     93.3,
     98.34,
-    96.18
+    96.26
    ],
    "p1": 0.502,
    "p3": 0.556,
    "x3": -0.23,
    "t": {
     "st": "en cours",
-    "g": 2.73,
+    "g": 2.82,
     "a": 60
    }
   },
@@ -8295,13 +8282,13 @@
    "k": "secteur",
    "e": "🛍️",
    "cur": "USD",
-   "p": 89.22,
-   "d": -1.62,
-   "w": 3.16,
-   "m": 0.24,
-   "q": 3.62,
-   "y": 4.61,
-   "a": 5.69,
+   "p": 89.24,
+   "d": -1.6,
+   "w": 3.18,
+   "m": 0.26,
+   "q": 3.65,
+   "y": 4.63,
+   "a": 5.71,
    "h": [
     85.7,
     83.63,
@@ -8332,14 +8319,14 @@
     87.74,
     87.66,
     89.66,
-    89.22
+    89.24
    ],
-   "p1": 0.511,
+   "p1": 0.512,
    "p3": 0.556,
-   "x3": 0.67,
+   "x3": 0.71,
    "t": {
     "st": "en cours",
-    "g": 2.87,
+    "g": 2.89,
     "a": 60
    }
   },
@@ -8349,13 +8336,13 @@
    "k": "secteur",
    "e": "🛢️",
    "cur": "USD",
-   "p": 172.01,
-   "d": 1.25,
-   "w": 2.35,
-   "m": -13.79,
-   "q": -8.97,
-   "y": 36.23,
-   "a": 30.63,
+   "p": 171.99,
+   "d": 1.24,
+   "w": 2.34,
+   "m": -13.8,
+   "q": -8.98,
+   "y": 36.22,
+   "a": 30.61,
    "h": [
     193.9,
     195.5,
@@ -8393,7 +8380,7 @@
    "x3": 0.89,
    "t": {
     "st": "frais",
-    "g": -10.57,
+    "g": -10.58,
     "a": 60
    }
   },
@@ -8403,13 +8390,13 @@
    "k": "secteur",
    "e": "🛢️",
    "cur": "USD",
-   "p": 358.99,
-   "d": 0.77,
-   "w": 8.87,
-   "m": -11.99,
-   "q": -16.35,
-   "y": 26.06,
-   "a": 25.59,
+   "p": 359.17,
+   "d": 0.82,
+   "w": 8.93,
+   "m": -11.95,
+   "q": -16.31,
+   "y": 26.13,
+   "a": 25.65,
    "h": [
     428.6,
     420.2,
@@ -8440,14 +8427,14 @@
     345.7,
     336.7,
     346.8,
-    359
+    359.2
    ],
    "p1": 0.516,
    "p3": 0.556,
    "x3": 0.45,
    "t": {
     "st": "frais",
-    "g": -16.48,
+    "g": -16.44,
     "a": 60
    }
   },
@@ -8457,13 +8444,13 @@
    "k": "secteur",
    "e": "⛏️",
    "cur": "USD",
-   "p": 89.03,
-   "d": 0.6,
-   "w": 10.87,
-   "m": -11.9,
-   "q": -24.63,
-   "y": -14.07,
-   "a": -6.62,
+   "p": 89.05,
+   "d": 0.62,
+   "w": 10.9,
+   "m": -11.88,
+   "q": -24.62,
+   "y": -14.05,
+   "a": -6.6,
    "h": [
     119.9,
     114.8,
@@ -8494,14 +8481,14 @@
     85.38,
     85.06,
     84.89,
-    89.03
+    89.05
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.82,
    "t": {
     "st": "frais",
-    "g": -24.79,
+    "g": -24.78,
     "a": 60
    }
   },
@@ -8511,13 +8498,13 @@
    "k": "secteur",
    "e": "🚚",
    "cur": "USD",
-   "p": 82.47,
-   "d": -0.12,
-   "w": 4.9,
-   "m": 1.05,
-   "q": -3.14,
-   "y": 10.68,
-   "a": 13.85,
+   "p": 82.49,
+   "d": -0.1,
+   "w": 4.92,
+   "m": 1.08,
+   "q": -3.11,
+   "y": 10.71,
+   "a": 13.87,
    "h": [
     82.97,
     82.03,
@@ -8548,14 +8535,14 @@
     80.85,
     80.33,
     81.77,
-    82.47
+    82.49
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.68,
    "t": {
     "st": "frais",
-    "g": -1.35,
+    "g": -1.33,
     "a": 60
    }
   },
@@ -8565,13 +8552,13 @@
    "k": "secteur",
    "e": "🍔",
    "cur": "USD",
-   "p": 46.31,
-   "d": -1.51,
-   "w": -0.26,
-   "m": -1.97,
-   "q": -2.91,
-   "y": 3.37,
-   "a": 1.62,
+   "p": 46.26,
+   "d": -1.61,
+   "w": -0.36,
+   "m": -2.07,
+   "q": -3.01,
+   "y": 3.26,
+   "a": 1.52,
    "h": [
     47.38,
     46.9,
@@ -8602,14 +8589,14 @@
     46.49,
     46.62,
     46.93,
-    46.31
+    46.26
    ],
-   "p1": 0.52,
+   "p1": 0.519,
    "p3": 0.556,
    "x3": 0.47,
    "t": {
     "st": "frais",
-    "g": -3.76,
+    "g": -3.86,
     "a": 60
    }
   },
@@ -8619,13 +8606,13 @@
    "k": "secteur",
    "e": "🏢",
    "cur": "USD",
-   "p": 95.07,
-   "d": -1.22,
-   "w": 2.71,
-   "m": 1.28,
-   "q": -1.42,
-   "y": 7.44,
-   "a": 4.43,
+   "p": 95.15,
+   "d": -1.13,
+   "w": 2.8,
+   "m": 1.36,
+   "q": -1.34,
+   "y": 7.53,
+   "a": 4.51,
    "h": [
     95.93,
     94.12,
@@ -8656,14 +8643,14 @@
     93.47,
     93.67,
     95.66,
-    95.07
+    95.15
    ],
    "p1": 0.51,
    "p3": 0.556,
-   "x3": 0.31,
+   "x3": 0.3,
    "t": {
     "st": "frais",
-    "g": -1.64,
+    "g": -1.56,
     "a": 60
    }
   },
@@ -9267,13 +9254,13 @@
    "k": "secteur",
    "e": "🛡️",
    "cur": "USD",
-   "p": 38.81,
-   "d": -0.94,
-   "w": 5.38,
-   "m": -3.63,
-   "q": -12.53,
-   "y": -7.88,
-   "a": -4.22,
+   "p": 38.75,
+   "d": -1.1,
+   "w": 5.21,
+   "m": -3.77,
+   "q": -12.67,
+   "y": -8.02,
+   "a": -4.37,
    "h": [
     43.52,
     42.45,
@@ -9304,14 +9291,14 @@
     38.04,
     38.1,
     38.01,
-    38.81
+    38.75
    ],
    "p1": 0.517,
    "p3": 0.556,
-   "x3": 0.35,
+   "x3": 0.39,
    "t": {
     "st": "frais",
-    "g": -11.33,
+    "g": -11.47,
     "a": 60
    }
   },
@@ -9321,13 +9308,13 @@
    "k": "theme",
    "e": "🚀",
    "cur": "USD",
-   "p": 71.43,
-   "d": 2.78,
-   "w": 11.23,
-   "m": -16.91,
-   "q": -16.52,
-   "y": -7.14,
-   "a": -8.97,
+   "p": 71.47,
+   "d": 2.83,
+   "w": 11.29,
+   "m": -16.87,
+   "q": -16.48,
+   "y": -7.09,
+   "a": -8.92,
    "h": [
     86.08,
     83.06,
@@ -9358,14 +9345,14 @@
     68.93,
     69.36,
     67.36,
-    71.43
+    71.47
    ],
    "p1": 0.522,
    "p3": 0.556,
    "x3": 1.97,
    "t": {
     "st": "frais",
-    "g": -18.03,
+    "g": -17.98,
     "a": 60
    }
   },
@@ -9416,7 +9403,7 @@
    ],
    "p1": 0.516,
    "p3": 0.556,
-   "x3": 0.67,
+   "x3": 0.41,
    "t": {
     "st": "frais",
     "g": -12.87,
@@ -9483,13 +9470,13 @@
    "k": "theme",
    "e": "🤖",
    "cur": "USD",
-   "p": 68.88,
-   "d": 1.98,
-   "w": 10.09,
-   "m": -11.57,
-   "q": -14.38,
-   "y": -0.63,
-   "a": 2.31,
+   "p": 68.85,
+   "d": 1.94,
+   "w": 10.05,
+   "m": -11.61,
+   "q": -14.41,
+   "y": -0.66,
+   "a": 2.27,
    "h": [
     79.65,
     77.82,
@@ -9520,14 +9507,14 @@
     67.09,
     66.71,
     65.34,
-    68.88
+    68.85
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.83,
    "t": {
     "st": "frais",
-    "g": -13.66,
+    "g": -13.69,
     "a": 60
    }
   },
@@ -9645,13 +9632,13 @@
    "k": "theme",
    "e": "🔐",
    "cur": "USD",
-   "p": 128.42,
-   "d": 3.56,
-   "w": 11.38,
-   "m": -0.89,
-   "q": 9.79,
-   "y": 59.79,
-   "a": 54.74,
+   "p": 128.47,
+   "d": 3.6,
+   "w": 11.42,
+   "m": -0.85,
+   "q": 9.83,
+   "y": 59.85,
+   "a": 54.8,
    "h": [
     110.2,
     110.5,
@@ -9682,14 +9669,14 @@
     121.2,
     120.7,
     120.4,
-    128.4
+    128.5
    ],
    "p1": 0.513,
    "p3": 0.556,
    "x3": 1.13,
    "t": {
     "st": "tardif",
-    "g": 15.14,
+    "g": 15.19,
     "a": 60
    }
   },
@@ -9861,13 +9848,13 @@
    "k": "theme",
    "e": "⛓️",
    "cur": "USD",
-   "p": 45.68,
-   "d": 1.29,
-   "w": 8.71,
-   "m": -16.47,
-   "q": -26.92,
-   "y": -19.7,
-   "a": -25.3,
+   "p": 45.67,
+   "d": 1.26,
+   "w": 8.69,
+   "m": -16.49,
+   "q": -26.94,
+   "y": -19.72,
+   "a": -25.31,
    "h": [
     65.53,
     62.84,
@@ -9898,14 +9885,14 @@
     45.59,
     45.32,
     43.86,
-    45.68
+    45.67
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.94,
    "t": {
     "st": "frais",
-    "g": -30.06,
+    "g": -30.07,
     "a": 60
    }
   },
@@ -9954,9 +9941,9 @@
     102.5,
     103
    ],
-   "p1": 0.512,
+   "p1": 0.511,
    "p3": 0.556,
-   "x3": 0.39,
+   "x3": 0.37,
    "t": {
     "st": "tardif",
     "g": 6.33,
@@ -10023,13 +10010,13 @@
    "k": "theme",
    "e": "☀️",
    "cur": "USD",
-   "p": 37.17,
-   "d": 0.32,
-   "w": 9.42,
-   "m": -9.74,
-   "q": -21.86,
-   "y": -24.33,
-   "a": -22.4,
+   "p": 37.22,
+   "d": 0.46,
+   "w": 9.57,
+   "m": -9.62,
+   "q": -21.76,
+   "y": -24.23,
+   "a": -22.3,
    "h": [
     49.13,
     47.04,
@@ -10060,14 +10047,14 @@
     36.63,
     35.38,
     35.16,
-    37.17
+    37.22
    ],
    "p1": 0.514,
    "p3": 0.556,
    "x3": -0.05,
    "t": {
     "st": "frais",
-    "g": -22.11,
+    "g": -22,
     "a": 60
    }
   },
@@ -10077,13 +10064,13 @@
    "k": "theme",
    "e": "🌬️",
    "cur": "USD",
-   "p": 21.01,
-   "d": 0.1,
-   "w": 2.84,
-   "m": -5.06,
-   "q": -11.09,
-   "y": 2.64,
-   "a": 6.11,
+   "p": 21.05,
+   "d": 0.29,
+   "w": 3.03,
+   "m": -4.88,
+   "q": -10.92,
+   "y": 2.83,
+   "a": 6.31,
    "h": [
     24.04,
     23.5,
@@ -10114,14 +10101,14 @@
     21.16,
     20.95,
     20.75,
-    21.01
+    21.05
    ],
    "p1": 0.515,
    "p3": 0.556,
-   "x3": 0.14,
+   "x3": 0.13,
    "t": {
     "st": "frais",
-    "g": -11.01,
+    "g": -10.84,
     "a": 60
    }
   },
@@ -10131,13 +10118,13 @@
    "k": "theme",
    "e": "🔋",
    "cur": "USD",
-   "p": 56.31,
-   "d": 1.88,
-   "w": 8.33,
-   "m": -7.6,
-   "q": -26.27,
-   "y": -13.18,
-   "a": -10.35,
+   "p": 56.16,
+   "d": 1.61,
+   "w": 8.04,
+   "m": -7.84,
+   "q": -26.46,
+   "y": -13.41,
+   "a": -10.59,
    "h": [
     73.79,
     71.81,
@@ -10168,14 +10155,14 @@
     54.33,
     54.7,
     52.86,
-    56.31
+    56.16
    ],
    "p1": 0.514,
    "p3": 0.556,
-   "x3": 0.14,
+   "x3": 0.15,
    "t": {
     "st": "frais",
-    "g": -24.38,
+    "g": -24.58,
     "a": 60
    }
   },
@@ -10239,13 +10226,13 @@
    "k": "theme",
    "e": "☢️",
    "cur": "USD",
-   "p": 81.96,
-   "d": 1.69,
-   "w": 7.22,
-   "m": -14.12,
-   "q": -30.68,
-   "y": -34.01,
-   "a": -36.14,
+   "p": 81.99,
+   "d": 1.72,
+   "w": 7.26,
+   "m": -14.08,
+   "q": -30.65,
+   "y": -33.99,
+   "a": -36.12,
    "h": [
     123.6,
     117.8,
@@ -10276,14 +10263,14 @@
     80.79,
     80.02,
     77.68,
-    81.96
+    81.99
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.51,
    "t": {
     "st": "frais",
-    "g": -31.24,
+    "g": -31.21,
     "a": 60
    }
   },
@@ -10293,13 +10280,13 @@
    "k": "theme",
    "e": "☢️",
    "cur": "USD",
-   "p": 29.8,
-   "d": 2.16,
-   "w": 11.24,
-   "m": -16.57,
-   "q": -34.52,
-   "y": -30.26,
-   "a": -33.47,
+   "p": 29.84,
+   "d": 2.3,
+   "w": 11.38,
+   "m": -16.46,
+   "q": -34.43,
+   "y": -30.17,
+   "a": -33.38,
    "h": [
     47.5,
     45,
@@ -10330,14 +10317,14 @@
     28.67,
     28.37,
     27.71,
-    29.8
+    29.84
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.98,
    "t": {
     "st": "frais",
-    "g": -34.79,
+    "g": -34.7,
     "a": 60
    }
   },
@@ -10347,13 +10334,13 @@
    "k": "theme",
    "e": "☢️",
    "cur": "USD",
-   "p": 37.71,
-   "d": 1.18,
-   "w": 12.2,
-   "m": -15.79,
-   "q": -33.62,
-   "y": -31.3,
-   "a": -31.46,
+   "p": 37.75,
+   "d": 1.29,
+   "w": 12.32,
+   "m": -15.7,
+   "q": -33.55,
+   "y": -31.23,
+   "a": -31.39,
    "h": [
     57.38,
     54.63,
@@ -10384,14 +10371,14 @@
     35.96,
     35.78,
     35.28,
-    37.71
+    37.75
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 0.49,
    "t": {
     "st": "frais",
-    "g": -34.07,
+    "g": -34,
     "a": 60
    }
   },
@@ -10455,13 +10442,13 @@
    "k": "theme",
    "e": "🛣️",
    "cur": "USD",
-   "p": 52.54,
-   "d": 0.46,
-   "w": 7.14,
-   "m": -3.58,
-   "q": -3.95,
-   "y": 9.94,
-   "a": 8.78,
+   "p": 52.52,
+   "d": 0.42,
+   "w": 7.1,
+   "m": -3.62,
+   "q": -3.99,
+   "y": 9.9,
+   "a": 8.74,
    "h": [
     54.81,
     53.36,
@@ -10492,14 +10479,14 @@
     50.96,
     51.39,
     51.38,
-    52.54
+    52.52
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 0.42,
    "t": {
     "st": "frais",
-    "g": -3.93,
+    "g": -3.97,
     "a": 60
    }
   },
@@ -10510,12 +10497,12 @@
    "e": "✈️",
    "cur": "USD",
    "p": 28.58,
-   "d": -0.44,
-   "w": 5.4,
-   "m": 3.98,
-   "q": 0.3,
-   "y": 1.83,
-   "a": 8.85,
+   "d": -0.45,
+   "w": 5.38,
+   "m": 3.97,
+   "q": 0.28,
+   "y": 1.82,
+   "a": 8.83,
    "h": [
     28.27,
     27.84,
@@ -10553,7 +10540,7 @@
    "x3": 0.02,
    "t": {
     "st": "en cours",
-    "g": 0.58,
+    "g": 0.56,
     "a": 60
    }
   },
@@ -10617,13 +10604,13 @@
    "k": "theme",
    "e": "🛰️",
    "cur": "USD",
-   "p": 27.63,
-   "d": 2.3,
-   "w": 11.1,
-   "m": -10.84,
-   "q": -14.67,
-   "y": -4.66,
-   "a": 1.88,
+   "p": 27.62,
+   "d": 2.26,
+   "w": 11.06,
+   "m": -10.87,
+   "q": -14.7,
+   "y": -4.69,
+   "a": 1.84,
    "h": [
     32.52,
     31.67,
@@ -10654,14 +10641,14 @@
     26.6,
     26.53,
     25.98,
-    27.63
+    27.62
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.73,
    "t": {
     "st": "frais",
-    "g": -14.59,
+    "g": -14.62,
     "a": 60
    }
   },
@@ -10725,13 +10712,13 @@
    "k": "theme",
    "e": "🌾",
    "cur": "USD",
-   "p": 80.38,
-   "d": -0.78,
+   "p": 80.37,
+   "d": -0.79,
    "w": 2.4,
    "m": -0.43,
    "q": -6.52,
-   "y": 10.42,
-   "a": 10.39,
+   "y": 10.41,
+   "a": 10.38,
    "h": [
     87.58,
     86.79,
@@ -10762,14 +10749,14 @@
     79.56,
     79.08,
     79.83,
-    80.38
+    80.37
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.31,
    "t": {
     "st": "frais",
-    "g": -8.85,
+    "g": -8.86,
     "a": 60
    }
   },
@@ -10833,13 +10820,13 @@
    "k": "theme",
    "e": "🧬",
    "cur": "USD",
-   "p": 40.88,
-   "d": 1.4,
-   "w": 10.5,
-   "m": -4.9,
-   "q": 4.14,
-   "y": 56.11,
-   "a": 48.67,
+   "p": 40.89,
+   "d": 1.41,
+   "w": 10.51,
+   "m": -4.88,
+   "q": 4.15,
+   "y": 56.13,
+   "a": 48.69,
    "h": [
     39.23,
     37.88,
@@ -10870,14 +10857,14 @@
     37.81,
     38.7,
     40.06,
-    40.88
+    40.89
    ],
    "p1": 0.512,
    "p3": 0.556,
    "x3": 0.33,
    "t": {
     "st": "en cours",
-    "g": 1.48,
+    "g": 1.49,
     "a": 60
    }
   },
@@ -10941,13 +10928,13 @@
    "k": "theme",
    "e": "📦",
    "cur": "USD",
-   "p": 68.43,
-   "d": -0.61,
-   "w": 6.18,
-   "m": -4.34,
-   "q": -5.41,
-   "y": -8.07,
-   "a": -6.3,
+   "p": 68.23,
+   "d": -0.9,
+   "w": 5.87,
+   "m": -4.61,
+   "q": -5.68,
+   "y": -8.34,
+   "a": -6.57,
    "h": [
     69.45,
     67.63,
@@ -10978,14 +10965,14 @@
     66.23,
     66.3,
     67.58,
-    68.43
+    68.23
    ],
-   "p1": 0.522,
+   "p1": 0.521,
    "p3": 0.556,
-   "x3": 1.06,
+   "x3": 0.8,
    "t": {
     "st": "frais",
-    "g": -5.12,
+    "g": -5.4,
     "a": 60
    }
   },
@@ -11049,13 +11036,13 @@
    "k": "theme",
    "e": "🌿",
    "cur": "USD",
-   "p": 19.19,
-   "d": -0.23,
-   "w": 7.6,
-   "m": -14.8,
-   "q": -27.15,
-   "y": -35.57,
-   "a": -28.22,
+   "p": 19.18,
+   "d": -0.3,
+   "w": 7.52,
+   "m": -14.86,
+   "q": -27.2,
+   "y": -35.61,
+   "a": -28.27,
    "h": [
     26.27,
     25.7,
@@ -11086,14 +11073,14 @@
     18.9,
     18.44,
     18.54,
-    19.19
+    19.18
    ],
    "p1": 0.514,
    "p3": 0.556,
    "x3": 0.08,
    "t": {
     "st": "frais",
-    "g": -25.57,
+    "g": -25.62,
     "a": 60
    }
   },
@@ -11103,13 +11090,13 @@
    "k": "theme",
    "e": "🧲",
    "cur": "USD",
-   "p": 45.9,
-   "d": 1.06,
-   "w": 9.13,
-   "m": -12.89,
-   "q": -40.79,
-   "y": -37.91,
-   "a": -37.58,
+   "p": 45.91,
+   "d": 1.08,
+   "w": 9.15,
+   "m": -12.87,
+   "q": -40.78,
+   "y": -37.89,
+   "a": -37.56,
    "h": [
     76.73,
     72.42,
@@ -11140,14 +11127,14 @@
     44.32,
     44.97,
     43.8,
-    45.9
+    45.91
    ],
    "p1": 0.514,
    "p3": 0.556,
    "x3": -0.17,
    "t": {
     "st": "frais",
-    "g": -39.63,
+    "g": -39.62,
     "a": 60
    }
   },
@@ -11157,13 +11144,13 @@
    "k": "theme",
    "e": "🟠",
    "cur": "USD",
-   "p": 62.31,
-   "d": 1.59,
-   "w": 10.62,
-   "m": -17.9,
-   "q": -32.89,
-   "y": -13.2,
-   "a": 0.09,
+   "p": 62.43,
+   "d": 1.78,
+   "w": 10.83,
+   "m": -17.75,
+   "q": -32.77,
+   "y": -13.04,
+   "a": 0.27,
    "h": [
     94.38,
     88.61,
@@ -11194,14 +11181,14 @@
     59.28,
     60.15,
     58.66,
-    62.31
+    62.43
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 0.82,
    "t": {
     "st": "frais",
-    "g": -31.71,
+    "g": -31.58,
     "a": 60
    }
   },
@@ -11211,13 +11198,13 @@
    "k": "theme",
    "e": "🏗️",
    "cur": "USD",
-   "p": 94.13,
-   "d": 1.09,
-   "w": 8,
-   "m": -7.08,
-   "q": -12.85,
-   "y": 10.93,
-   "a": 16.31,
+   "p": 94.12,
+   "d": 1.08,
+   "w": 7.99,
+   "m": -7.09,
+   "q": -12.86,
+   "y": 10.91,
+   "a": 16.3,
    "h": [
     111.2,
     108.6,
@@ -11248,14 +11235,14 @@
     90.72,
     90.8,
     90.42,
-    94.13
+    94.12
    ],
    "p1": 0.517,
    "p3": 0.556,
    "x3": 0.57,
    "t": {
     "st": "frais",
-    "g": -15.08,
+    "g": -15.09,
     "a": 60
    }
   },
@@ -11319,13 +11306,13 @@
    "k": "theme",
    "e": "🔌",
    "cur": "USD",
-   "p": 23.83,
-   "d": 0.58,
-   "w": 7.88,
-   "m": -6.55,
-   "q": -22.73,
-   "y": -21.97,
-   "a": -21.38,
+   "p": 23.84,
+   "d": 0.62,
+   "w": 7.92,
+   "m": -6.51,
+   "q": -22.7,
+   "y": -21.94,
+   "a": -21.35,
    "h": [
     30.13,
     29.27,
@@ -11356,14 +11343,14 @@
     23.25,
     23.18,
     22.69,
-    23.83
+    23.84
    ],
    "p1": 0.514,
    "p3": 0.556,
    "x3": 0.17,
    "t": {
     "st": "frais",
-    "g": -20.96,
+    "g": -20.93,
     "a": 60
    }
   },
@@ -11427,12 +11414,12 @@
    "k": "matiere",
    "e": "🥇",
    "cur": "USD",
-   "p": 332.17,
+   "p": 332.15,
    "d": -0.67,
-   "w": 2.88,
+   "w": 2.87,
    "m": -9.88,
    "q": -18.67,
-   "y": -16.18,
+   "y": -16.19,
    "a": -13.3,
    "h": [
     399.7,
@@ -11464,7 +11451,7 @@
     335.2,
     333,
     327.5,
-    332.2
+    332.1
    ],
    "p1": 0.519,
    "p3": 0.556,
@@ -11481,13 +11468,13 @@
    "k": "matiere",
    "e": "🥇",
    "cur": "USD",
-   "p": 68.09,
-   "d": -0.66,
-   "w": 2.81,
-   "m": -9.9,
-   "q": -18.66,
-   "y": -16.11,
-   "a": -13.19,
+   "p": 68.12,
+   "d": -0.61,
+   "w": 2.85,
+   "m": -9.86,
+   "q": -18.62,
+   "y": -16.08,
+   "a": -13.16,
    "h": [
     81.95,
     81.27,
@@ -11518,14 +11505,14 @@
     68.72,
     68.31,
     67.16,
-    68.09
+    68.12
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.36,
    "t": {
     "st": "frais",
-    "g": -19.04,
+    "g": -19,
     "a": 60
    }
   },
@@ -11697,13 +11684,13 @@
    "k": "matiere",
    "e": "⚪",
    "cur": "USD",
-   "p": 16.09,
-   "d": -0.37,
-   "w": -0.62,
-   "m": -11.69,
-   "q": -35.07,
-   "y": -44.66,
-   "a": -37.9,
+   "p": 16.07,
+   "d": -0.5,
+   "w": -0.74,
+   "m": -11.8,
+   "q": -35.15,
+   "y": -44.73,
+   "a": -37.98,
    "h": [
     24.43,
     23.23,
@@ -11734,14 +11721,14 @@
     16.59,
     16.22,
     15.7,
-    16.09
+    16.07
    ],
    "p1": 0.515,
    "p3": 0.556,
    "x3": -0.13,
    "t": {
     "st": "frais",
-    "g": -37.61,
+    "g": -37.69,
     "a": 60
    }
   },
@@ -11751,13 +11738,13 @@
    "k": "matiere",
    "e": "⛏️",
    "cur": "USD",
-   "p": 77.95,
-   "d": -1.55,
-   "w": 13.96,
-   "m": -4.16,
-   "q": -20.87,
-   "y": -9.12,
-   "a": -4.41,
+   "p": 77.99,
+   "d": -1.5,
+   "w": 14.02,
+   "m": -4.11,
+   "q": -20.83,
+   "y": -9.07,
+   "a": -4.37,
    "h": [
     98.41,
     96.03,
@@ -11788,14 +11775,14 @@
     72,
     72.8,
     73.89,
-    77.95
+    77.99
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 1.19,
    "t": {
     "st": "frais",
-    "g": -23.19,
+    "g": -23.15,
     "a": 60
    }
   },
@@ -11805,13 +11792,13 @@
    "k": "matiere",
    "e": "⛏️",
    "cur": "USD",
-   "p": 93.36,
-   "d": -1.55,
-   "w": 14.88,
-   "m": -7.51,
-   "q": -27.03,
-   "y": -17.95,
-   "a": -11.37,
+   "p": 93.4,
+   "d": -1.5,
+   "w": 14.94,
+   "m": -7.47,
+   "q": -26.99,
+   "y": -17.91,
+   "a": -11.33,
    "h": [
     127.5,
     124.1,
@@ -11842,14 +11829,14 @@
     85.83,
     86.91,
     87.66,
-    93.36
+    93.4
    ],
    "p1": 0.518,
    "p3": 0.556,
    "x3": 1.38,
    "t": {
     "st": "frais",
-    "g": -29.45,
+    "g": -29.42,
     "a": 60
    }
   },
@@ -11859,13 +11846,13 @@
    "k": "matiere",
    "e": "⛏️",
    "cur": "USD",
-   "p": 69.9,
-   "d": -0.6,
-   "w": 15.94,
-   "m": -7.37,
-   "q": -28.64,
-   "y": -16.31,
-   "a": -4.77,
+   "p": 69.85,
+   "d": -0.67,
+   "w": 15.86,
+   "m": -7.43,
+   "q": -28.69,
+   "y": -16.37,
+   "a": -4.84,
    "h": [
     98.5,
     96.2,
@@ -11896,14 +11883,14 @@
     63.86,
     64.18,
     65.45,
-    69.9
+    69.85
    ],
    "p1": 0.518,
    "p3": 0.556,
-   "x3": 1.33,
+   "x3": 1.32,
    "t": {
     "st": "frais",
-    "g": -31.04,
+    "g": -31.09,
     "a": 60
    }
   },
@@ -11913,13 +11900,13 @@
    "k": "matiere",
    "e": "🛢️",
    "cur": "USD",
-   "p": 137.45,
-   "d": -0.23,
-   "w": -1.56,
-   "m": -18.28,
-   "q": 2.8,
-   "y": 98.74,
-   "a": 96.24,
+   "p": 137.47,
+   "d": -0.22,
+   "w": -1.55,
+   "m": -18.27,
+   "q": 2.82,
+   "y": 98.77,
+   "a": 96.27,
    "h": [
     146,
     158.4,
@@ -11950,14 +11937,14 @@
     138.1,
     133.4,
     139.9,
-    137.4
+    137.5
    ],
    "p1": 0.525,
    "p3": 0.556,
    "x3": 2.45,
    "t": {
     "st": "frais",
-    "g": -3.27,
+    "g": -3.25,
     "a": 60
    }
   },
@@ -11967,13 +11954,13 @@
    "k": "matiere",
    "e": "🛢️",
    "cur": "USD",
-   "p": 59.39,
-   "d": 0.78,
-   "w": 0.63,
-   "m": -16.07,
-   "q": 12.4,
-   "y": 109.71,
-   "a": 106.07,
+   "p": 59.41,
+   "d": 0.81,
+   "w": 0.66,
+   "m": -16.04,
+   "q": 12.43,
+   "y": 109.78,
+   "a": 106.14,
    "h": [
     57.73,
     63.13,
@@ -12004,14 +11991,14 @@
     58.84,
     56.66,
     59.4,
-    59.39
+    59.41
    ],
    "p1": 0.521,
    "p3": 0.556,
    "x3": 1.32,
    "t": {
     "st": "en cours",
-    "g": 6.24,
+    "g": 6.28,
     "a": 60
    }
   },
@@ -12129,13 +12116,13 @@
    "k": "matiere",
    "e": "🔩",
    "cur": "USD",
-   "p": 22.41,
-   "d": -0.07,
-   "w": 0.2,
-   "m": -10.74,
-   "q": -12.51,
-   "y": -2.33,
-   "a": 3.06,
+   "p": 22.4,
+   "d": -0.09,
+   "w": 0.18,
+   "m": -10.76,
+   "q": -12.53,
+   "y": -2.35,
+   "a": 3.04,
    "h": [
     26.06,
     25.34,
@@ -12166,14 +12153,14 @@
     22.76,
     22.75,
     22.08,
-    22.41
+    22.4
    ],
    "p1": 0.52,
    "p3": 0.556,
    "x3": 0.51,
    "t": {
     "st": "frais",
-    "g": -13.13,
+    "g": -13.14,
     "a": 60
    }
   },
@@ -12183,13 +12170,13 @@
    "k": "matiere",
    "e": "📦",
    "cur": "USD",
-   "p": 29.38,
-   "d": -0.58,
-   "w": 0.2,
-   "m": -12.87,
-   "q": -6.13,
-   "y": 31.4,
-   "a": 29.09,
+   "p": 29.37,
+   "d": -0.61,
+   "w": 0.17,
+   "m": -12.9,
+   "q": -6.17,
+   "y": 31.35,
+   "a": 29.04,
    "h": [
     32.4,
     33.62,
@@ -12220,14 +12207,14 @@
     29.62,
     29.11,
     29.27,
-    29.38
+    29.37
    ],
-   "p1": 0.524,
+   "p1": 0.525,
    "p3": 0.556,
-   "x3": 0.62,
+   "x3": 0.6,
    "t": {
     "st": "frais",
-    "g": -8.07,
+    "g": -8.1,
     "a": 60
    }
   },
@@ -12237,13 +12224,13 @@
    "k": "matiere",
    "e": "📦",
    "cur": "USD",
-   "p": 32.36,
-   "d": -0.52,
-   "w": -0.64,
-   "m": -12.8,
-   "q": -4.91,
-   "y": 40.33,
-   "a": 40.82,
+   "p": 32.37,
+   "d": -0.49,
+   "w": -0.61,
+   "m": -12.77,
+   "q": -4.88,
+   "y": 40.37,
+   "a": 40.86,
    "h": [
     35.38,
     36.94,
@@ -12274,14 +12261,14 @@
     32.7,
     31.97,
     32.42,
-    32.36
+    32.37
    ],
    "p1": 0.525,
    "p3": 0.556,
    "x3": 0.79,
    "t": {
     "st": "frais",
-    "g": -7.44,
+    "g": -7.41,
     "a": 60
    }
   },
@@ -12291,13 +12278,13 @@
    "k": "matiere",
    "e": "🌾",
    "cur": "USD",
-   "p": 26.48,
-   "d": -1.01,
-   "w": 1.26,
-   "m": -2.54,
-   "q": -9.69,
-   "y": 3.76,
-   "a": 1.34,
+   "p": 26.47,
+   "d": -1.05,
+   "w": 1.22,
+   "m": -2.58,
+   "q": -9.72,
+   "y": 3.72,
+   "a": 1.3,
    "h": [
     29.13,
     29.32,
@@ -12328,14 +12315,14 @@
     26.21,
     26.24,
     26.34,
-    26.48
+    26.47
    ],
-   "p1": 0.512,
+   "p1": 0.513,
    "p3": 0.556,
    "x3": -0.06,
    "t": {
     "st": "frais",
-    "g": -8.97,
+    "g": -9.01,
     "a": 60
    }
   },
@@ -12345,13 +12332,13 @@
    "k": "matiere",
    "e": "🌽",
    "cur": "USD",
-   "p": 17.24,
-   "d": -1.32,
-   "w": 2.01,
-   "m": -1.15,
-   "q": -14.06,
-   "y": -2.76,
-   "a": -3.9,
+   "p": 17.26,
+   "d": -1.2,
+   "w": 2.13,
+   "m": -1.03,
+   "q": -13.96,
+   "y": -2.65,
+   "a": -3.79,
    "h": [
     19.97,
     20.01,
@@ -12382,14 +12369,14 @@
     17.07,
     16.99,
     17.22,
-    17.24
+    17.26
    ],
    "p1": 0.508,
    "p3": 0.556,
    "x3": -0.29,
    "t": {
     "st": "frais",
-    "g": -14.53,
+    "g": -14.43,
     "a": 60
    }
   },
@@ -12453,13 +12440,13 @@
    "k": "matiere",
    "e": "🫘",
    "cur": "USD",
-   "p": 26.34,
-   "d": -0.68,
-   "w": 3.01,
-   "m": 0.88,
-   "q": -3.3,
-   "y": 20.49,
-   "a": 12.23,
+   "p": 26.35,
+   "d": -0.64,
+   "w": 3.05,
+   "m": 0.92,
+   "q": -3.27,
+   "y": 20.54,
+   "a": 12.27,
    "h": [
     27.82,
     28.14,
@@ -12490,14 +12477,14 @@
     25.44,
     25.74,
     25.98,
-    26.34
+    26.35
    ],
    "p1": 0.514,
    "p3": 0.556,
    "x3": 0.03,
    "t": {
     "st": "frais",
-    "g": -5.22,
+    "g": -5.18,
     "a": 60
    }
   },
@@ -12507,13 +12494,13 @@
    "k": "matiere",
    "e": "🍬",
    "cur": "USD",
-   "p": 11.27,
-   "d": -0.7,
-   "w": 10.17,
-   "m": -3.84,
-   "q": -0.44,
-   "y": 15.47,
-   "a": 15.71,
+   "p": 11.28,
+   "d": -0.62,
+   "w": 10.26,
+   "m": -3.75,
+   "q": -0.35,
+   "y": 15.57,
+   "a": 15.81,
    "h": [
     11.5,
     11.82,
@@ -12544,14 +12531,14 @@
     10.32,
     10.54,
     11.07,
-    11.27
+    11.28
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.66,
    "t": {
     "st": "frais",
-    "g": -1.05,
+    "g": -0.97,
     "a": 60
    }
   },
@@ -12561,13 +12548,13 @@
    "k": "matiere",
    "e": "⛽",
    "cur": "USD",
-   "p": 113.98,
-   "d": -0.45,
-   "w": -2.43,
-   "m": -20.69,
-   "q": -11.79,
-   "y": 84.64,
-   "a": 73.25,
+   "p": 113.94,
+   "d": -0.49,
+   "w": -2.47,
+   "m": -20.72,
+   "q": -11.82,
+   "y": 84.58,
+   "a": 73.19,
    "h": [
     136,
     141.2,
@@ -12598,14 +12585,14 @@
     117.1,
     112.3,
     113.4,
-    114
+    113.9
    ],
    "p1": 0.524,
    "p3": 0.556,
    "x3": 1.1,
    "t": {
     "st": "frais",
-    "g": -13.13,
+    "g": -13.16,
     "a": 60
    }
   },
@@ -12831,13 +12818,13 @@
    "k": "oblig",
    "e": "📈",
    "cur": "USD",
-   "p": 105.66,
-   "d": -0.01,
-   "w": -0.08,
-   "m": -0.73,
-   "q": -1.09,
-   "y": -3.87,
-   "a": -5.25,
+   "p": 105.67,
+   "d": 0,
+   "w": -0.07,
+   "m": -0.72,
+   "q": -1.08,
+   "y": -3.86,
+   "a": -5.24,
    "h": [
     107.1,
     106.3,
@@ -12875,7 +12862,7 @@
    "x3": -0.01,
    "t": {
     "st": "frais",
-    "g": -1.25,
+    "g": -1.24,
     "a": 60
    }
   },
@@ -12978,9 +12965,9 @@
     71.6,
     71.37
    ],
-   "p1": 0.51,
+   "p1": 0.511,
    "p3": 0.556,
-   "x3": 0.03,
+   "x3": 0.04,
    "t": {
     "st": "frais",
     "g": -0.78,
@@ -13101,13 +13088,13 @@
    "k": "oblig",
    "e": "🔥",
    "cur": "USD",
-   "p": 91.96,
-   "d": 0.07,
-   "w": 0.46,
-   "m": -1.32,
-   "q": -4.27,
-   "y": -5.4,
-   "a": -5.75,
+   "p": 91.94,
+   "d": 0.04,
+   "w": 0.44,
+   "m": -1.34,
+   "q": -4.29,
+   "y": -5.42,
+   "a": -5.77,
    "h": [
     95.21,
     94.63,
@@ -13138,14 +13125,14 @@
     91.85,
     91.8,
     91.75,
-    91.96
+    91.94
    ],
    "p1": 0.515,
    "p3": 0.556,
    "x3": 0,
    "t": {
     "st": "frais",
-    "g": -3.5,
+    "g": -3.53,
     "a": 60
    }
   },
@@ -13425,13 +13412,13 @@
    "k": "oblig",
    "e": "🏛️",
    "cur": "USD",
-   "p": 103.97,
-   "d": 0.02,
-   "w": 0.45,
-   "m": 0.11,
-   "q": -1.07,
-   "y": -2.93,
-   "a": -3.19,
+   "p": 103.96,
+   "d": 0.01,
+   "w": 0.43,
+   "m": 0.1,
+   "q": -1.08,
+   "y": -2.94,
+   "a": -3.2,
    "h": [
     104,
     102.7,
@@ -13464,12 +13451,12 @@
     104.2,
     104
    ],
-   "p1": 0.505,
+   "p1": 0.506,
    "p3": 0.556,
    "x3": -0.05,
    "t": {
     "st": "frais",
-    "g": -0.02,
+    "g": -0.04,
     "a": 60
    }
   },
@@ -13479,13 +13466,13 @@
    "k": "style",
    "e": "💰",
    "cur": "USD",
-   "p": 35.42,
-   "d": -0.7,
-   "w": 4.36,
-   "m": -0.53,
-   "q": 1.52,
-   "y": 29.13,
-   "a": 29.03,
+   "p": 35.44,
+   "d": -0.64,
+   "w": 4.42,
+   "m": -0.48,
+   "q": 1.58,
+   "y": 29.2,
+   "a": 29.11,
    "h": [
     34.41,
     33.99,
@@ -13516,14 +13503,14 @@
     34.2,
     34.39,
     35.29,
-    35.42
+    35.44
    ],
-   "p1": 0.512,
+   "p1": 0.513,
    "p3": 0.556,
-   "x3": 0.3,
+   "x3": 0.37,
    "t": {
     "st": "en cours",
-    "g": 0.97,
+    "g": 1.03,
     "a": 60
    }
   },
@@ -13533,13 +13520,13 @@
    "k": "style",
    "e": "💰",
    "cur": "USD",
-   "p": 245,
-   "d": -0.33,
-   "w": 3.95,
-   "m": -1.67,
-   "q": 1.21,
-   "y": 11.48,
-   "a": 10.56,
+   "p": 245.2,
+   "d": -0.25,
+   "w": 4.03,
+   "m": -1.59,
+   "q": 1.29,
+   "y": 11.57,
+   "a": 10.65,
    "h": [
     240.1,
     237.7,
@@ -13570,14 +13557,14 @@
     240.2,
     240.8,
     243,
-    245
+    245.2
    ],
    "p1": 0.52,
    "p3": 0.556,
-   "x3": 0.56,
+   "x3": 0.6,
    "t": {
     "st": "en cours",
-    "g": 0.76,
+    "g": 0.85,
     "a": 60
    }
   },
@@ -13587,13 +13574,13 @@
    "k": "style",
    "e": "💰",
    "cur": "USD",
-   "p": 160.22,
-   "d": -0.09,
-   "w": 4.13,
-   "m": -2.79,
-   "q": -2.23,
-   "y": 11.64,
-   "a": 10.96,
+   "p": 160.29,
+   "d": -0.05,
+   "w": 4.17,
+   "m": -2.75,
+   "q": -2.18,
+   "y": 11.68,
+   "a": 11.01,
    "h": [
     163.5,
     161.8,
@@ -13624,14 +13611,14 @@
     157.1,
     156.9,
     158.4,
-    160.2
+    160.3
    ],
    "p1": 0.524,
    "p3": 0.556,
-   "x3": 0.74,
+   "x3": 0.72,
    "t": {
     "st": "frais",
-    "g": -2.83,
+    "g": -2.79,
     "a": 60
    }
   },
@@ -13749,13 +13736,13 @@
    "k": "style",
    "e": "💰",
    "cur": "USD",
-   "p": 21.17,
-   "d": -0.26,
-   "w": 4.67,
-   "m": -7.62,
-   "q": -15.03,
-   "y": -11.92,
-   "a": -12.54,
+   "p": 21.15,
+   "d": -0.33,
+   "w": 4.6,
+   "m": -7.68,
+   "q": -15.09,
+   "y": -11.99,
+   "a": -12.6,
    "h": [
     25.07,
     24.81,
@@ -13786,14 +13773,14 @@
     20.58,
     20.48,
     20.74,
-    21.17
+    21.15
    ],
    "p1": 0.513,
    "p3": 0.556,
    "x3": 0.1,
    "t": {
     "st": "frais",
-    "g": -15.71,
+    "g": -15.77,
     "a": 60
    }
   },
@@ -13803,13 +13790,13 @@
    "k": "style",
    "e": "🏃",
    "cur": "USD",
-   "p": 65.03,
-   "d": 2.6,
-   "w": 7.9,
-   "m": -12.81,
-   "q": -13.4,
-   "y": 3.92,
-   "a": 5.02,
+   "p": 65.06,
+   "d": 2.65,
+   "w": 7.95,
+   "m": -12.77,
+   "q": -13.36,
+   "y": 3.97,
+   "a": 5.07,
    "h": [
     77.17,
     75.79,
@@ -13840,14 +13827,14 @@
     63.9,
     63.94,
     61.51,
-    65.03
+    65.06
    ],
    "p1": 0.519,
    "p3": 0.556,
    "x3": 0.81,
    "t": {
     "st": "frais",
-    "g": -13.13,
+    "g": -13.09,
     "a": 60
    }
   },
@@ -13857,13 +13844,13 @@
    "k": "style",
    "e": "💎",
    "cur": "USD",
-   "p": 54.53,
-   "d": -0.26,
-   "w": 5.13,
-   "m": -2.93,
-   "q": -2.02,
-   "y": 9.82,
-   "a": 10.53,
+   "p": 54.57,
+   "d": -0.18,
+   "w": 5.21,
+   "m": -2.86,
+   "q": -1.95,
+   "y": 9.9,
+   "a": 10.61,
    "h": [
     55.2,
     54.6,
@@ -13894,14 +13881,14 @@
     53.31,
     53.86,
     54.03,
-    54.53
+    54.57
    ],
-   "p1": 0.525,
+   "p1": 0.524,
    "p3": 0.556,
-   "x3": 0.81,
+   "x3": 0.75,
    "t": {
     "st": "frais",
-    "g": -2.39,
+    "g": -2.32,
     "a": 60
    }
   },
@@ -13911,13 +13898,13 @@
    "k": "style",
    "e": "🛟",
    "cur": "USD",
-   "p": 102.2,
-   "d": -0.33,
-   "w": 4.07,
-   "m": -0.9,
-   "q": 0.67,
-   "y": 8.54,
-   "a": 7.67,
+   "p": 102.23,
+   "d": -0.3,
+   "w": 4.1,
+   "m": -0.87,
+   "q": 0.7,
+   "y": 8.57,
+   "a": 7.7,
    "h": [
     99.92,
     99,
@@ -13955,7 +13942,7 @@
    "x3": 0.44,
    "t": {
     "st": "frais",
-    "g": 0.38,
+    "g": 0.41,
     "a": 60
    }
   },
@@ -13965,13 +13952,13 @@
    "k": "style",
    "e": "🏷️",
    "cur": "USD",
-   "p": 182.49,
-   "d": 0.57,
-   "w": 6.97,
-   "m": -7.72,
-   "q": -9.45,
-   "y": 33.46,
-   "a": 38.19,
+   "p": 182.44,
+   "d": 0.55,
+   "w": 6.95,
+   "m": -7.74,
+   "q": -9.48,
+   "y": 33.43,
+   "a": 38.16,
    "h": [
     203.3,
     200.9,
@@ -14002,14 +13989,14 @@
     177.7,
     179.5,
     176.9,
-    182.5
+    182.4
    ],
    "p1": 0.523,
    "p3": 0.556,
    "x3": 1.24,
    "t": {
     "st": "frais",
-    "g": -10.49,
+    "g": -10.51,
     "a": 60
    }
   },
@@ -14019,13 +14006,13 @@
    "k": "style",
    "e": "🌱",
    "cur": "USD",
-   "p": 111.12,
-   "d": 1.66,
-   "w": 9.24,
-   "m": -8.25,
-   "q": -9.45,
-   "y": -6.09,
-   "a": -6.35,
+   "p": 111.28,
+   "d": 1.8,
+   "w": 9.4,
+   "m": -8.12,
+   "q": -9.31,
+   "y": -5.95,
+   "a": -6.21,
    "h": [
     123,
     121.3,
@@ -14056,14 +14043,14 @@
     108.2,
     109.8,
     107,
-    111.1
+    111.3
    ],
    "p1": 0.523,
    "p3": 0.556,
    "x3": 1.21,
    "t": {
     "st": "frais",
-    "g": -9.97,
+    "g": -9.84,
     "a": 60
    }
   },
@@ -14073,13 +14060,13 @@
    "k": "style",
    "e": "🏷️",
    "cur": "USD",
-   "p": 256.6,
-   "d": -0.53,
-   "w": 3.71,
-   "m": -1.6,
-   "q": -0.12,
-   "y": 21.99,
-   "a": 23.08,
+   "p": 256.78,
+   "d": -0.46,
+   "w": 3.79,
+   "m": -1.53,
+   "q": -0.05,
+   "y": 22.08,
+   "a": 23.17,
    "h": [
     255.5,
     253.3,
@@ -14110,14 +14097,14 @@
     251.5,
     252.4,
     254.8,
-    256.6
+    256.8
    ],
-   "p1": 0.52,
+   "p1": 0.519,
    "p3": 0.556,
-   "x3": 0.58,
+   "x3": 0.57,
    "t": {
     "st": "frais",
-    "g": -1.07,
+    "g": -1,
     "a": 60
    }
   },
@@ -14451,13 +14438,13 @@
    "k": "crypto",
    "e": "₿",
    "cur": "USD",
-   "p": 50.63,
-   "d": -2.63,
-   "w": 0.1,
-   "m": -27.91,
-   "q": -26.21,
-   "y": -33.58,
-   "a": -35.41,
+   "p": 50.62,
+   "d": -2.65,
+   "w": 0.08,
+   "m": -27.92,
+   "q": -26.22,
+   "y": -33.6,
+   "a": -35.43,
    "h": [
     68.22,
     67.06,
@@ -14488,14 +14475,14 @@
     53.9,
     53.15,
     52.35,
-    50.63
+    50.62
    ],
    "p1": 0.523,
    "p3": 0.556,
    "x3": 1.19,
    "t": {
     "st": "frais",
-    "g": -28.9,
+    "g": -28.91,
     "a": 60
    }
   },
@@ -14613,13 +14600,13 @@
    "k": "crypto",
    "e": "💵",
    "cur": "USD",
-   "p": 29.84,
-   "d": 0.42,
-   "w": 0.76,
-   "m": 2.77,
-   "q": 6.13,
-   "y": 10.41,
-   "a": 5.72,
+   "p": 29.83,
+   "d": 0.37,
+   "w": 0.71,
+   "m": 2.72,
+   "q": 6.08,
+   "y": 10.36,
+   "a": 5.67,
    "h": [
     27.99,
     28.03,
@@ -14650,14 +14637,14 @@
     29.63,
     29.78,
     29.6,
-    29.84
+    29.83
    ],
    "p1": 0.514,
    "p3": 0.556,
    "x3": 0.2,
    "t": {
     "st": "tardif",
-    "g": 6.55,
+    "g": 6.5,
     "a": 60
    }
   },
@@ -14721,13 +14708,13 @@
    "k": "crypto",
    "e": "💴",
    "cur": "USD",
-   "p": 57.45,
-   "d": 0.02,
-   "w": -0.67,
-   "m": -0.98,
-   "q": 0.1,
-   "y": -2.08,
-   "a": -2.3,
+   "p": 57.44,
+   "d": 0,
+   "w": -0.69,
+   "m": -1,
+   "q": 0.09,
+   "y": -2.1,
+   "a": -2.31,
    "h": [
     59.56,
     59.4,
@@ -14758,14 +14745,14 @@
     57.38,
     57.67,
     57.55,
-    57.45
+    57.44
    ],
    "p1": 0.517,
    "p3": 0.556,
-   "x3": 0.12,
+   "x3": 0.16,
    "t": {
     "st": "frais",
-    "g": -2.41,
+    "g": -2.43,
     "a": 60
    }
   },
@@ -14829,13 +14816,13 @@
    "k": "crypto",
    "e": "💷",
    "cur": "USD",
-   "p": 125.62,
-   "d": -0.32,
-   "w": -0.21,
-   "m": -2.33,
-   "q": -3.64,
-   "y": -3.18,
-   "a": -1.35,
+   "p": 125.49,
+   "d": -0.42,
+   "w": -0.32,
+   "m": -2.44,
+   "q": -3.75,
+   "y": -3.29,
+   "a": -1.46,
    "h": [
     130.1,
     129.9,
@@ -14866,14 +14853,14 @@
     126,
     125.4,
     126.2,
-    125.6
+    125.5
    ],
-   "p1": 0.517,
+   "p1": 0.516,
    "p3": 0.556,
-   "x3": 0.01,
+   "x3": 0,
    "t": {
     "st": "frais",
-    "g": -3.35,
+    "g": -3.45,
     "a": 60
    }
   }
@@ -14941,7 +14928,7 @@
     "day": 0,
     "chg": 10.14286746072055,
     "gain20": 10.41080078886778,
-    "vol": 1.3379727999703137,
+    "vol": 1.5022137286552746,
     "trigger": 403.9599914550781,
     "model": {
      "h": "3M",
@@ -15011,25 +14998,11 @@
    "ctx": null
   },
   {
-   "sym": "KER.PA",
-   "name": "Kering",
+   "sym": "STMPA.PA",
+   "name": "STMicroelectronics",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 178,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "LVMH, Hermès, Kering : les objectifs de cours revus à la baisse",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmZaUlFDWk41eE9DYkQ4bjVla2NfeWpYYVB4Wk80WWc0SVo5M3d2MWhEVHloZ3pfUlRvWi1qcTMySmhweXJ0UlNhbWxHYXRoaS1mRWJRajNibnVhM2ZBZkV3azg2cGE5NWpxM0ltZTN5bXNrUTFtdVBOZ0h1VDBtQnhXRkxhVF9waUtKeElwQ2t1cTNCb3E0UXVGdXhURGdNSEt3X1lfZHAyVGoxbkdvTFBISE1KT2kwRUZhcWJkT0xyejF4RnlVa3Z3?oc=5",
-    "source": "Le Revenu",
-    "tone": "négatif",
-    "verdict": "Attention, l'actu va contre le signal"
-   }
-  },
-  {
-   "sym": "ML.PA",
-   "name": "Michelin",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 31,39 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "text": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 38,76 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": null
   },
   {
@@ -15044,6 +15017,20 @@
     "source": "Investing.com France",
     "tone": "négatif",
     "verdict": "Attention, l'actu va contre le signal"
+   }
+  },
+  {
+   "sym": "BB.PA",
+   "name": "Bic",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 64,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": {
+    "title": "L'action BIC enfonce son support à 63,60 € et passe sous ses MM20 et MM50",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZTWFhjSVcyZmplX2VKaC1JNWpONF9XZmhZUENseFBJbmFjMlZNWlp3a1BuWFNFRUMtclVHdTgwMzQ1LXpEZjM2X18xZHptRVRKN042UW41VjdnTW5OODVUalh5dFhmbllQYTVvUG1YWWtnaVdhamtweGhqTFJaWEczV1dVWGdaR3VmQUtpa182WlpRdWRSOVk2SXdLdjl5bWZscE9ONEFqSUhZeGFndTZiZmxld1NNSjEzMC1hc2RKQQ?oc=5",
+    "source": "Idéal Investisseur",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
    }
   },
   {
@@ -15075,47 +15062,48 @@
    }
   },
   {
-   "sym": "GTT.PA",
-   "name": "GTT",
+   "sym": "MMT.PA",
+   "name": "M6 Metropole",
    "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 56 % de chances de hausse. Acheter si le cours depasse 189,40 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "L'action GTT prolonge son rebond, +4,5 % en une semaine malgré les vendeurs à découvert",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbGhVc0ZGNHBMaWxLbTh6QVNBa0JQLS1KalZjd092TndQR1RaZlUwMzhoeUNlZXNwa2VOZkZKT1hfeUJNRldaVkxVblVsS0NSai13cEFaazRPRTZlTWRHLWt5MldTcDBxeHZKN3NKMUJWcjRkUGV1cTVUc2JoTnp1cTk2RlNjS1hFVk41OFd4VGhadjZabGlwcjIxVmlUSDF5enVuNm9wMjVBNzd0S1h1SzZxeTdKN0Q1dmc3eENXczdRNmxGZkxuYzdLYzV3dWI4anc?oc=5",
-    "source": "Idéal Investisseur",
-    "tone": "positif",
-    "verdict": "L'actu va dans le même sens"
-   }
+   "action": "ENTRER",
+   "text": "3 mois · 56 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
+   "ctx": null
   }
  ],
  "news": [
   {
-   "title": "Wall Street termine un mois difficile sur une note encourageante",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEFXaUVQUkpoT2hRQjNMQllsRzBGd0ZhX2E3QUoyVDctS0VqYkhLUUFyMnd0N0szT2h4ZFJ0OWFQd2x4OF85bHBKeDFHYm95UWVpTmVzV2dNLXVQSTM4UmxwcldTVXM0dEZkem1sVHJlUnd2VWtrbzFnSlFWN21XRHNIX1hGYWRteFlXQUxCRk5CWlc4bjRkSDc2d2tVbFNFU3VOWHIyVVAzc3QyWXhCeTFPRGRIeFZqNGFJNEpPYTlLcXc?oc=5",
+   "title": "Point marchés-Wall Street termine en hausse, le rebond de l'IA continue",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcncyZlh1WE1wbDNKT2J4bHVXeC14ZWVkbzVKY1paM193eHBDZmJiUHdtQjFrLUN2TTlaMUliYVlSdGJvUnROV25Sa1ZLeTF1LS1pWHVmOUY0ZklxYzJsNEtIdjRiOVBPcUthbFBTNUFpcUUtb3NZLTBYZXdiMlFmejNGRmZZQWU5VGY0d2FNdlZQZXp1TllCTElIZ0lXaHhUcjZVTV90d1ktclRlY3VBOTNmWmo0djdWdUZmdVIxWmFhcTZLMF9jZE82TQ?oc=5",
    "source": "Zonebourse",
-   "time": 1796072898000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Wall Street : l'indice Dow Jones a pris 0,1% à 50.822,90 points",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0Ewd1N0cTREcmp5VVJUa2xIU2x6a2JyVXE1b2laYVpLdUdXaG5zVl9ueDd5eENfdmFCTDVNdzJ0VjlYV0NkV1RVLUtqeDlmdHVwQjktZXRtVW9GRFU1T0VvSHZtS2ZFWFNUYk1wTTZjVWVfRFRWQ0xUUWlITC1VaExCcFVBVGl3ZGRhSjVBb1BHSG9rVFVXd2lJRXMxQjFneUw4T1BOZTRzSGxPc2FiWkRPcmhDdWdJZWkwbA?oc=5",
-   "source": "Zonebourse Suisse",
-   "time": 1796072776000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Wall Street termine en hausse, portée par le rebond d’Alphabet et des autres valeurs de l’intelligence artificielle",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHpqb3lueHR6UWFQTWI1NlRNaUlzSTdYQkNvb1FjMG03V3Y4ZnR2ZjhFVE9KV0xwVF9PU3dNYjdjeEtYZWR5YnFVeG9WcHZ2UnRGd0p3S3k5b2FpMG12bDBlRGdWSjNRbTNIamNORGk1NllvYkNTeF9hUjQxRVc5TTE3NmtScnRiTHlfQzd6Q1ZYVkRHNHJYX3F1Tmh6S0VfOUpPYWo5NUllRDQ3aFBNUEtOZUhfRUlFaFBrQXJjNEhDenpvNDJWZmhIYTBUbEwzaTRQY1Q2MHV3VkN1aHRpRWg3SEZtU2k1Zll5ZHBn?oc=5",
-   "source": "Zonebourse Suisse",
-   "time": 1796072567000,
+   "time": 1796073680000,
    "tone": "positif"
   },
   {
-   "title": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLVE3ZnVJSUVNQzFyYUFxcHpsTWZVVExGRnEyVWNIa2FzZkI3ZzZNaXIzQWR0X0xmRkhQU1VwRFJoX25kblNseHNiYWU4MHlmVHh2VldwZDh2UmpDUkkwTjgyNnRJU3lDdG81azQtMFdlcHZiLVlYaVpiWHNMbXJXWVNReV9MSXAyVmFlR1NtOC05cjVVT3JDQWRWTVZCVENVVDB2Zzg0dmZ5TkNiaHBhMGVmZF9sSDZKS2Z0QV96a19JZkN0RjRlZHZ2bGJsNmNXU0VRLXdycEVveE5zTlFqU1Y1anhic3Qxb2I3Ty1Yek5BSV8xVlFISXhnZWNvOWFV0gGGAkFVX3lxTE9yOWJhUTBieXltZEpDakx2LUZNVHVtaklkbXdMQnViaFRZTTg3cW5vZno4YThtdFNyLTJOU3A5YW9DSUFjLXBvN0dYaTBKc1lWcnZpTzYwclZEMXFrVVQ2bHl5ZHpBLUNSaHF4UkxyeVhSTzk3YnhEUWpSMXlTMjJrQWZWUF9MdjRwTUdZLW5lLXdBRTlvN1lONmQ1NW9ncXdFN0xlYTRWMndhSnJUMUlTTHdJSmpNZU9ENnVreDZPOVZPUEhsY3JDWGxFdFJQNEoxMUNENERHT0RBc1BUSVBTYnVNN1NldGw2QnI1YlBva3B2TTVqX2tBTjRJajFITDFabncwZEE?oc=5",
+   "title": "Wall Street termine en hausse, le rebond de l'IA continue",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXllNWREQlF6VjhQQTRVdGhPM2JrbC1yM3pnQ2VLbGlRc0owUElqaW85TU9OTGZTT3VOUnRtMXpuVnV6TmtuXzRjQ0s4LWd4ZzBmNW1YdDExY1JfM2xEQWNmdFU3bDdpUURwdlhYRk9DS1pjREVTQ0lSaUVGQjQtQnRYQ0lEN1RtdXNJdXdYbGkyWDNxWTRMSUo1cmYxZzBPeEJaX3d6aGtOTHZtdkQweDRseUhQRmVBRU93Vzg1YXU0X3NFakgw?oc=5",
+   "source": "Investir Les Echos",
+   "time": 1796073575000,
+   "tone": "positif"
+  },
+  {
+   "title": "Wall Street affiche une hausse sur la journée, mais une baisse sur le mois",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUpsZkpLbldkTl9HNDdzMjgxb3VVcmRXV1YxSzF5Z0F2R3Z4a2xlWEJyQWtWMk93RkFENHR6SWwtcjZ1UHdxVXgxc0dhSFBUU1p4WU5IaWppQWZCNkxPell4YjI0clE3Q1pCM0R6ay1sQ3hxYXRJT0l6RVVqX2doTkZhUFlqMkVaNjBnazg5WFNLTl9xNlBIS2pnV3BiQkJNMG1oRDFmdDV6RFc3NmFQaUhpQWl4b2NQTWd5NEVJMm82bGd3NXV0djZacjEtdlRsd1pzNldfeHVQVF9hcXVyT3RUU3Mxd9IB6wFBVV95cUxPczNXUGJoby1QN2d6ZTMzWGZPQ25xN19OY0xnOFE2TWllcmpwaW9TVjlEWlRJN2w4QTd1Q0ZBNU03dXFkLS03MVdtQk85UWNWUmp0aGVmcklFellSd3J6Qk16SXNwR0tCV1lUTjV0Nl9uVGdvMUxYSVA0VmpzUjBJQlNvbk9yVGU1OWJSaklaX1pJTGduY2plQmY4Q0hxNkhOS2NmMzVNdnowaVQ5SndpZk1rSFNWTDl4NXV4OVd1UHBTbnJsbUE1cUx4M2pFSnZTcnhPRU5Od2EwbjVxNXRPWjVJaWRKbDRNczIw?oc=5",
    "source": "Boursorama",
-   "time": 1796072478000,
+   "time": 1796073383000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Wall Street finit dans le vert, la reprise de la tech se confirme",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXZoOWtmSFlxVm5JdjlZLUl6Zk81OEc4b0NtajdudHlJcVc4c0hNZFNfd1ZNbXdqeHJNdUFtOHloek1WdGJZalBuUWdhN2UxUDkxMlc5dHkwaEMtbERGUHc0U19RWW9fLVdnUDhmeWhlRGdxQlg4eTI4X2JZeFZIYlJ1aDhNZFBrRDlvTkdLQldHMkhlZkFDQ0ZrZmYyQkdnYl8tQzJCUlBNSlZvaDktQ3VadGdWX0RaUTVaa2VKQmlKdw?oc=5",
+   "source": "Zonebourse Suisse",
+   "time": 1796073257000,
+   "tone": "neutre"
+  },
+  {
+   "title": "TITRES DU TRÉSOR-Les rendements à court terme progressent parallèlement aux actions, les investisseurs se conc",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOUHdUNElpZ0NzS0NoTy1zaDlqXy1tLVh5RzBzejExU2lkS2lqNnV3eG9ULVBieGczYWdjeGp4N1hrTW1yU0pKcXpmLTVNcHF0RkRfbjFrSG5Va3pFSGVMSmJLVFZ6dExWM1V5a3lJaVQzSWx3cmZEalZNVk4zMmhfb1gxY2YzZ1NQQnZjQzhlRGFiTm02UWhYZmQxTEd6czAxMkZjM0RZZm90NUl4WEUtYnNLZ1BBdkp3aTRfWWNQVXFFdVpUeV91R3hLS0RoSXJvc1lTMTByRlo1azRiaDZtamFVSmpOYU1nSTNVeGZ3NjdBSUNwUTAxWEVGcmJSa1h2QnVsMGVwc1N3VER5WDFjbzkweVZkSk9EeDlGbDM2R0I1MGxKODRCcG5qVzAzOVRkajhBZEZjSWlkaG5GVms4TUxWX0M2cl9hd1YzWktGONIBzwJBVV95cUxOUHdUNElpZ0NzS0NoTy1zaDlqXy1tLVh5RzBzejExU2lkS2lqNnV3eG9ULVBieGczYWdjeGp4N1hrTW1yU0pKcXpmLTVNcHF0RkRfbjFrSG5Va3pFSGVMSmJLVFZ6dExWM1V5a3lJaVQzSWx3cmZEalZNVk4zMmhfb1gxY2YzZ1NQQnZjQzhlRGFiTm02UWhYZmQxTEd6czAxMkZjM0RZZm90NUl4WEUtYnNLZ1BBdkp3aTRfWWNQVXFFdVpUeV91R3hLS0RoSXJvc1lTMTByRlo1azRiaDZtamFVSmpOYU1nSTNVeGZ3NjdBSUNwUTAxWEVGcmJSa1h2QnVsMGVwc1N3VER5WDFjbzkweVZkSk9EeDlGbDM2R0I1MGxKODRCcG5qVzAzOVRkajhBZEZjSWlkaG5GVms4TUxWX0M2cl9hd1YzWktGOA?oc=5",
+   "source": "Boursorama",
+   "time": 1796070513000,
    "tone": "positif"
   },
   {
@@ -15137,13 +15125,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0RPMzJMYkUwLXBPdGlxNlFWSTU1Sm9haEVGRkhSOEE0c3dxMm9SUk80aTF0Z1prbE9tc0Fya2tpamtsc0tGdUxaVTZibjBSU082SnJIZXk1S3ZJYWw0SlRCZFJrc1d5elBTMUxOQkZzMjBQNHk2a1dXa2xOcTdRbnN1ZFJqNWZKU19sX2Fma3VZWDdWWTFtbjhrYTNJM0laR2hNLWk3dW42Nk5FWlNkUklmVEkwLWhhcGJPcmhCLUY0S29BVlV4NDdCQlZpcXB2endJ?oc=5",
    "source": "www.tmgm.com",
    "time": 1796064559000,
-   "tone": "positif"
-  },
-  {
-   "title": "Bitcoin stagne autour de 59 000 dollars alors que les valeurs technologiques repartent à la hausse",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03T091YTA2Z3hMTGVybVVLVFJFVzR1R1lMOGFpQWJPQ1oxWFUxSFhXb1BXbHdjc1ZwS1V3aFJHZ2FnaXIyeXB6U25sMjBYVGxIYjFETV9UaUxNT3ZxOF9ldHBKaUNnR2kwemRpNmt3?oc=5",
-   "source": "TradingView",
-   "time": 1796061600000,
    "tone": "positif"
   }
  ]
