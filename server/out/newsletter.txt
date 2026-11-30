@@ -1,44 +1,48 @@
-*Quantum Algo – dimanche 29 novembre 2026*
+*Quantum Algo – lundi 30 novembre 2026*
 
 • CAC 40 à 8 156 points : +0,6 % à la dernière séance, +2,3 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• Pas d'annonce macroéconomique majeure aujourd'hui.
+• 2 annonce(s) à fort impact aujourd'hui, la première à 02:05 (BOJ Gov Ueda Speaks, Japon) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • 5 opportunité(s) retenue(s), surtout sur 3 mois.
 
+*Agenda (fort impact)*
+02:05 🇯🇵 BOJ Gov Ueda Speaks
+14:30 🇨🇦 Croissance du PIB (sur un mois) (prévu -0.1%)
+
 *À venir (fort impact)*
-lun. 30/11 02:05 🇯🇵 BOJ Gov Ueda Speaks
-lun. 30/11 14:30 🇨🇦 Croissance du PIB (sur un mois)
 mar. 01/12 09:15 🇦🇺 RBA Gov Bullock Speaks
 mer. 02/12 01:30 🇦🇺 Croissance du PIB (sur un trimestre)
 mer. 02/12 08:30 🇨🇭 Inflation (indice des prix à la consommation) (sur un mois)
 ven. 04/12 14:30 🇨🇦 Employment Change
+ven. 04/12 14:30 🇨🇦 Taux de chômage
+ven. 04/12 14:30 🇺🇸 Salaire horaire moyen (sur un mois)
 
 *Opportunités*
 • ArcelorMittal – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,6 %
   entrée 54,69-55,40, stop 47,67, objectif 65,23, revoir le 03/03
 • Carrefour – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,7 %
-  entrée 13,87-13,95, stop 13,07, objectif 16,20, revoir le 03/03
+  entrée 13,87-13,95, stop 13,07, objectif 16,05, revoir le 03/03
+  ⚠ résultats pendant la position
+• Credit Agricole – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,5 %
+  entrée 15,65-15,73, stop 14,80, objectif 16,92, revoir le 03/03
   ⚠ résultats pendant la position
 • Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +2,3 %
-  entrée 25,32-25,56, stop 22,89, objectif 29,63, revoir le 03/03
+  entrée 25,32-25,56, stop 22,89, objectif 29,77, revoir le 03/03
 • Michelin – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,0 %
-  entrée 31,69-31,88, stop 29,80, objectif 35,01, revoir le 03/03
-  ⚠ résultats pendant la position
-• Societe Generale – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
-  entrée 64,56-65,11, stop 59,00, objectif 73,37, revoir le 03/03
+  entrée 31,69-31,88, stop 29,80, objectif 35,08, revoir le 03/03
   ⚠ résultats pendant la position
 
 *À lire*
-• Algérie : nouveaux records pour le dollar sur les marchés bancaire et parallèle (Visas & Voyages Algérie)
-• La semaine à venir à Wall Street-La volatilité des marchés boursiers sera mise à l'épreuve par les chiffres de (Boursorama)
-• Pétrole : L’Algérie effecute une incroyable pércée en Corée du Sud (Just-InfoDZ)
+• Marchés en Asie: la tech conforte les Bourses, le pétrole digère l'Opep (Prix du baril)
+• Fonds en euros de l'assurance-vie : quel poids pour la dette française dans vos placements ? (Les Echos)
+• Les Bourses asiatiques portées par les semi-conducteurs (agefi.com)
 
-*🎓 Question du jour* : 45 % de positions gagnantes à +10 % et 55 % perdantes à −5 %. L'espérance par position est…
-A. négative
-B. nulle
-C. positive, environ +1,75 %
-D. impossible à calculer
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q18
+*🎓 Question du jour* : Acheter trois banques européennes en même temps, c'est…
+A. une bonne diversification
+B. presque un seul pari sur le secteur bancaire
+C. sans risque
+D. obligatoire
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q19
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
