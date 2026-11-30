@@ -159,7 +159,7 @@
     "crsi": 0.00147,
     "stochk": -0.0036,
     "stochx": -0.0022,
-    "stochrsi": -0.00061,
+    "stochrsi": -0.0006,
     "cci": -0.00296,
     "willr": -0.0036,
     "roc12": -0.00609,
@@ -325,7 +325,7 @@
    }
   }
  },
- "createdAt": "2026-11-30T21:09:03.475Z",
+ "createdAt": "2026-11-30T21:12:59.820Z",
  "universe": 261,
  "summary": "Modèle ré-entraîné le 30/11 sur 261 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
  "report": {
