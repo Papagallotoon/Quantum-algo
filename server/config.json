@@ -6,7 +6,7 @@
     "NVDA",
     "MSFT"
   ],
-  "maxPicks": 9,
+  "maxPicks": 10,
   "letterPicks": 5,
   "maxAvoid": 3,
   "extraSymbols": [],
