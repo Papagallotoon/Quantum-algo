@@ -10,6 +10,7 @@ import { dayPlan } from "../../src/quantum/core/daily.js";
 import { signalAge } from "../../src/quantum/core/timing.js";
 import { simulate } from "../../src/quantum/core/montecarlo.js";
 import { PROFILES } from "../../src/quantum/core/universe.js";
+import { ELIG } from "./eligibility.mjs";
 
 const r2 = (v) => (v == null || !Number.isFinite(v) ? null : Math.round(v * 100) / 100);
 const r4 = (v) => (v == null || !Number.isFinite(v) ? null : Math.round(v * 1e4) / 1e4);
@@ -35,6 +36,7 @@ function assetData(it, model, extra) {
   const tm = p.pUp >= 0.53 ? signalAge(it.all, c, i, p.horizon, model, p.expPct) : null;
   return {
     sym: it.sym, name: extra.name, cur, price: r2(C[i]), chg: r2(pct(C[i], C[i - 1])),
+    elig: ELIG[it.sym] ? { srd: !!ELIG[it.sym][0], pea: !!ELIG[it.sym][1], peaPme: !!ELIG[it.sym][2] } : null,
     sector: prof.sector || null, profile: prof.text || null, index: extra.index || null,
     perf: { w1: r2(pct(C[i], C[i - 5])), m1: r2(pct(C[i], C[i - 21])), m3: r2(pct(C[i], C[i - 63])), ytd: r2(pct(C[i], C[y0 - 1])), y1: r2(pct(C[i], C[Math.max(0, i - 252)])) },
     ev, mc,
