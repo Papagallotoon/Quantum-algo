@@ -930,7 +930,12 @@
     if (s200 && s200[3] != null) sum.push(s200[3] > 0 ? "📈 Le prix est au-dessus de sa moyenne 200 jours : tendance de fond haussière." : "📉 Le prix est sous sa moyenne 200 jours : tendance de fond baissière.");
     if (rsi) sum.push("🌡️ " + esc(rsi[0]) + " à " + esc(rsi[2]) + (parseFloat(String(rsi[2]).replace(",", ".")) > 70 ? " : le fonds a beaucoup monté récemment (surachat)." : parseFloat(String(rsi[2]).replace(",", ".")) < 30 ? " : le fonds a beaucoup baissé récemment (survente)." : " : ni excès d'achat ni de vente."));
     if (macd && macd[3] != null) sum.push(macd[3] > 0 ? "⚡ La dynamique de court terme (MACD) est positive." : "⚡ La dynamique de court terme (MACD) est négative.");
-    if (f.risk) sum.push("🏔️ À " + sp(f.risk.fromHi, 1) + " de son plus haut sur 1 an (" + f2(f.risk.hi52) + "), plus bas sur 1 an à " + f2(f.risk.lo52) + ".");
+    if (f.risk && ok(f.risk.fromHi)) {
+      var rg = f.risk.hi52 - f.risk.lo52, pos = rg > 0 && f.hist && f.hist.length ? (f.hist[f.hist.length - 1] - f.risk.lo52) / rg : null;
+      if (f.risk.fromHi > -0.5) sum.push("🏔️ Au plus haut de l'année : le fonds est au sommet de ses 12 derniers mois.");
+      else if (pos != null && pos < 0.1) sum.push("🕳️ Tout près de son plus bas sur 1 an (" + sp(f.risk.fromHi, 1) + " sous son plus haut).");
+      else sum.push("🏔️ À " + sp(f.risk.fromHi, 1) + " de son plus haut sur 1 an.");
+    }
     var h = '<div class="card"><div style="font-size:24px;font-weight:800" class="' + verdict[2] + '">' + verdict[0] + ' ' + verdict[1] + '</div><div class="small muted" style="margin:4px 0 10px">' + v.directional + ' indicateurs directionnels · ' + v.info + ' informatifs</div>' +
       '<div style="display:flex;height:26px;border-radius:7px;overflow:hidden;gap:2px">' +
       (v.buy ? '<div style="width:' + v.buy / v.directional * 100 + '%;background:#34D399;color:#07120c" class="mono small"><b style="padding:5px 8px;display:block">' + v.buy + '</b></div>' : '') +
@@ -1011,7 +1016,12 @@
       var arr = F.filter(function (f) { return f.k === k; }), m = avg(arr, "m"), y = avg(arr, "y");
       return '<a class="ctxT ' + cls(m) + 'b" data-pk="' + k + '" style="cursor:pointer"><div class="ctxL">' + (CE[k] || "") + ' ' + esc(C[k]) + ' · ' + arr.length + '</div><div class="ctxV ' + cls(m) + '">' + sp(m, 1) + '</div><div class="ctxM">moyenne 1 mois · ' + new Date().getFullYear() + ' ' + sp(y, 1) + '</div></a>';
     }).join("") + '</div>';
-    h += '<div class="card" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><b style="font-family:var(--fun);font-size:16px;margin-right:6px">Avis du modèle :</b><span class="light lg" style="background:rgba(52,211,153,.15);color:var(--up)">🟢 ' + nGreen + ' feu vert</span><span class="light" style="background:rgba(245,183,64,.15);color:var(--amber)">🟡 ' + nWait + ' en attente</span><span class="light" style="background:rgba(255,107,91,.15);color:var(--down)">🔴 ' + nRed + ' à éviter</span><span class="small dimmer">' + (F.length - nGreen - nWait - nRed) + ' sans signal</span></div>';
+    var pl = st.pl || "all";
+    var LF = { all: function () { return true; }, vert: function (f) { return f.plan && f.plan.action === "ENTRER"; }, presque: function (f) { return f.plan && /ATTENDRE/.test(f.plan.action); }, rouge: function (f) { return f.plan && f.plan.action === "EVITER"; }, sans: function (f) { return !f.plan || !/ENTRER|ATTENDRE|EVITER/.test(f.plan.action); } };
+    var LB = [["all", "✨ Tous", F.length, ""], ["vert", "🟢 Feu vert", nGreen, "var(--up)"], ["presque", "🟡 Presque", nWait, "var(--amber)"], ["rouge", "🔴 À éviter", nRed, "var(--down)"], ["sans", "⚪ Sans signal", F.length - nGreen - nWait - nRed, ""]];
+    h += '<div class="card" style="padding:12px 14px"><b style="font-family:var(--fun);font-size:16px;display:block;margin-bottom:8px">🚦 Avis du modèle</b><div class="chips" style="margin:0">' + LB.map(function (c) {
+      return '<a class="chip' + (pl === c[0] ? " on" : "") + '" data-pl="' + c[0] + '"' + (c[3] && pl !== c[0] ? ' style="color:' + c[3] + '"' : '') + '>' + c[1] + ' <span class="cnt">' + c[2] + '</span></a>';
+    }).join("") + '</div><div class="small dimmer" style="margin-top:6px">🟡 Presque = le modèle est positif mais attend un repli ou une confirmation avant d\'entrer.</div></div>';
     h += '<div class="chips catc">' + [["all", "✨", "Tous"]].concat(Object.keys(C).map(function (k) { return [k, CE[k] || "", C[k]]; })).map(function (c) {
       var n = c[0] === "all" ? F.length : F.filter(function (f) { return f.k === c[0]; }).length;
       return '<a class="chip' + (pk === c[0] ? " on" : "") + '" data-pk="' + c[0] + '">' + c[1] + ' ' + esc(c[2]) + ' <span class="cnt">' + n + '</span></a>';
@@ -1020,7 +1030,7 @@
     h += '<div class="ptabs">' + PS.map(function (k) { return '<a data-ps="' + k[0] + '" class="' + (ps === k[0] ? "on" : "") + '">' + k[1] + '</a>'; }).join("") + '</div>';
     var pk2 = ps === "p" || ps === "r" ? "q" : ps;
     var key = function (f) { return ps === "p" ? (pgmP(f) != null ? pgmP(f) - (f.t && f.t.st === "tardif" ? 0.02 : 0) : -1) : ps === "r" ? (ok(f.vol) ? -f.vol : -999) : (ok(f.perf[ps]) ? f.perf[ps] : -999); };
-    var list = F.filter(function (f) { return pk === "all" || f.k === pk; }).sort(function (a, b) { return key(b) - key(a); });
+    var list = F.filter(function (f) { return (pk === "all" || f.k === pk) && (LF[pl] || LF.all)(f); }).sort(function (a, b) { return key(b) - key(a); });
     // podium
     if (list.length >= 3 && ps !== "r") {
       var col = function (f, medal, cl) { var v = ps === "p" ? Math.round((pgmP(f) || 0) * 100) + "/100" : sp(f.perf[ps], 1); return '<a class="pod ' + cl + '" href="#/pgm/' + encodeURIComponent(f.isin) + '"><div class="podM">' + medal + '</div><div class="podE">' + (CE[f.k] || "") + '</div><div class="podN">' + esc(f.n.replace(/^CM-AM /, "")) + '</div><div class="podV up">' + v + '</div><div class="podB"></div></a>'; };
@@ -1033,7 +1043,7 @@
       return '<a class="erow" href="#/pgm/' + encodeURIComponent(f.isin) + '"><span class="erk">' + medal + '</span><span class="erE">' + (CE[f.k] || "") + '</span><div class="grow"><div class="name">' + esc(f.n) + '</div><div class="small dimmer">' + esc(C[f.k] || f.k) + ' · risque ' + esc(f.sri) + '/7 · vol. ' + f1(f.vol) + ' %' + (p != null ? ' · 🔮 ' + Math.round(p * 100) + '/100' : '') + (L ? ' · ' + L.e + ' ' + esc(L.t) : '') + (f.t ? ' · ' + (f.t.st === "frais" ? "⚡ frais" : f.t.st === "en cours" ? "🏃 en route" : "🐢 en retard") : '') + '</div></div>' +
         (f.hist ? spark(f.hist, 60, 24, ok(f.perf.q) && f.perf.q >= 0 ? "#34D399" : "#FF6B5B") : '') +
         '<div class="erBar"><div class="hbT"><i class="' + cls(v) + 'g" style="width:' + Math.max(2, Math.min(100, Math.abs(v || 0) / mx * 100)) + '%"></i></div><div class="hbV ' + cls(v) + '">' + sp(v, 1) + '</div></div></a>';
-    }).join("") : '<div class="empty">Aucun fonds dans cette catégorie.</div>') + '</div>';
+    }).join("") : '<div class="empty">Aucun fonds avec ces filtres.</div>') + '</div>';
     h += '<p class="note">La barre montre la performance sur ' + esc(lbl) + (ps === "p" ? " ; classement selon les chances de hausse à 3 mois (les signaux 🐢 en retard sont un peu pénalisés)." : ps === "r" ? " ; classement du fonds le plus calme (volatilité la plus faible) au plus agité." : ".") + '</p>';
     h += '<p class="note">Analyse statistique automatique (même modèle que pour les actions), pas un conseil personnalisé. Valeurs liquidatives Yahoo Finance, publiées avec un ou plusieurs jours de décalage. Les fonds monétaires et obligataires bougent peu : leurs signaux sont à lire avec prudence.</p>';
     return h;
@@ -1542,9 +1552,10 @@
     if (anchor && document.getElementById(anchor)) document.getElementById(anchor).scrollIntoView(); else window.scrollTo(0, 0);
   }
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-h],[data-tab],[data-cat],[data-ep],[data-ec],[data-pk],[data-ps],[data-pt]");
+    var t = e.target.closest("[data-h],[data-tab],[data-cat],[data-ep],[data-ec],[data-pk],[data-ps],[data-pt],[data-pl]");
     if (!t) return;
     if (t.dataset.pk) st.pk = t.dataset.pk;
+    if (t.dataset.pl) st.pl = t.dataset.pl;
     if (t.dataset.pt) st.pt = t.dataset.pt;
     if (t.dataset.ps) st.ps = t.dataset.ps;
     if (t.dataset.ep) { st.ep = t.dataset.ep; put("ep", st.ep); }
