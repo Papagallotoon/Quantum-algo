@@ -17,25 +17,25 @@ ven. 04/12 14:30 🇺🇸 Salaire horaire moyen (sur un mois)
 ven. 04/12 14:30 🇺🇸 Créations d'emplois non agricoles (NFP)
 
 *Opportunités*
+• Schneider Electric – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +0,6 %
+  entrée 225,70-228,25, stop 200,21, objectif 263,93, revoir le 03/03
+  ⚠ résultats pendant la position
 • ArcelorMittal – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +1,6 %
   entrée 54,69-55,40, stop 47,67, objectif 65,23, revoir le 03/03
 • Carrefour – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +1,7 %
-  entrée 13,87-13,95, stop 13,07, objectif 16,15, revoir le 03/03
-  ⚠ résultats pendant la position
-• Credit Agricole – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +0,5 %
-  entrée 15,65-15,73, stop 14,80, objectif 16,94, revoir le 03/03
+  entrée 13,87-13,95, stop 13,07, objectif 16,13, revoir le 03/03
   ⚠ résultats pendant la position
 • Edenred – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +2,2 %
-  entrée 25,32-25,56, stop 22,89, objectif 29,45, revoir le 03/03
+  entrée 25,32-25,56, stop 22,89, objectif 29,65, revoir le 03/03
   ⚠ résultats pendant la position
 • Michelin – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +0,9 %
   entrée 31,69-31,88, stop 29,80, objectif 34,96, revoir le 03/03
   ⚠ résultats pendant la position
 
 *À lire*
-• La Fed relève ses taux d'intérêt, les valeurs technologiques subissent des pressions. (Vietnam.vn)
-• SANOFI Cours Action SAN, Cotation Bourse Euronext Paris (Boursorama)
-• Les rendements du Trésor américain stables, les investisseurs attendent les données sur l'emploi (IDNFinancials)
+• Cours de l'or le 1er décembre : Les cours mondiaux de l'or chutent sous la pression du dollar américain, les cours nationaux de l'or baissent de 1 million de VND/once. (Vietnam.vn)
+• L'or mondial se maintient à 3 628 $ US, les marchés attendent les données américaines (IDNFinancials)
+• ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris (Boursorama)
 
 *🎓 Question du jour* : Une entreprise publie ses résultats pendant ta position. Le principal risque est…
 A. aucun
