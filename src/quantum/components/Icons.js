@@ -22,6 +22,9 @@ var P = {
   check: [["p", "M5 12.5l4.5 4.5L19 7.5"]],
   refresh: [["p", "M20 12a8 8 0 1 1-2.3-5.6"], ["p", "M20 4v4h-4"]],
   close: [["p", "M6 6l12 12M18 6L6 18"]],
+  home: [["p", "M3 11l9-7 9 7"], ["p", "M5 10v10h14V10"], ["p", "M10 20v-5h4v5"]],
+  basket: [["p", "M3 9h18l-2 11H5z"], ["p", "M8 9l4-6 4 6"], ["p", "M9 13v4M15 13v4"]],
+  lock: [["r", 5, 11, 14, 10, 2], ["p", "M8 11V8a4 4 0 0 1 8 0v3"]],
 };
 
 export default function Icon(props) {
