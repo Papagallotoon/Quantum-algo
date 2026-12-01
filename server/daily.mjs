@@ -272,7 +272,45 @@ const CONTEXT = [
 ];
 // ETF principaux (resume du tableau "Marches") : pris dans le grand univers ETF ci-dessous
 const MAIN_ETFS = ["CW8.PA", "VWCE.DE", "ESE.PA", "PUST.PA", "CAC.PA", "EXS1.DE", "PAEEM.PA", "SPY", "QQQ", "SMH", "GLD", "TLT"];
+// analyse complete d'un fonds ou d'un ETF (estimation, technique, risque) : onglets PGM et ETF
+const fR2 = (v) => (v == null || !Number.isFinite(v) ? null : Math.round(v * 100) / 100);
+const fYS = new Date(new Date().getUTCFullYear(), 0, 1).getTime() / 1000;
+function analyseFund(c) {
+    const C = c.close, i = C.length - 1;
+    let y = c.time.findIndex((t) => t >= fYS); if (y < 1) y = 1;
+    const rets = []; for (let k = Math.max(1, i - 252); k <= i; k++) rets.push(Math.log(C[k] / C[k - 1]));
+    const mu = rets.reduce((a, b) => a + b, 0) / rets.length, sd = Math.sqrt(rets.reduce((a, b) => a + (b - mu) ** 2, 0) / rets.length);
+    const o = { p: fR2(C[i]), date: new Date(c.time[i] * 1000).toISOString().slice(0, 10), len: C.length,
+      perf: { d: fR2(pct(C[i], C[i - 1])), w: fR2(pct(C[i], C[Math.max(0, i - 5)])), m: fR2(pct(C[i], C[Math.max(0, i - 21)])), q: fR2(pct(C[i], C[Math.max(0, i - 63)])), y: fR2(pct(C[i], C[y - 1])), a: fR2(pct(C[i], C[Math.max(0, i - 252)])) },
+      vol: fR2(sd * Math.sqrt(252) * 100), hist: C.slice(-130).map((v) => +v.toPrecision(5)) };
+    // risque et regularite calcules sur les cours
+    const dd = (from) => { let pk = C[from], m = 0; for (let k = from; k <= i; k++) { pk = Math.max(pk, C[k]); m = Math.min(m, C[k] / pk - 1); } return fR2(m * 100); };
+    const hi52 = Math.max(...C.slice(Math.max(0, i - 251))), lo52 = Math.min(...C.slice(Math.max(0, i - 251)));
+    const months = []; for (let k = i; k - 21 >= 0 && months.length < 36; k -= 21) months.push((C[k] / C[k - 21] - 1) * 100);
+    const yrs = {}; c.time.forEach((t, k) => { yrs[new Date(t * 1000).getUTCFullYear()] = k; });
+    const yk = Object.keys(yrs).map(Number).sort();
+    o.risk = { dd1: dd(Math.max(0, i - 251)), dd3: dd(0), sharpe: sd ? fR2((mu * 252) / (sd * Math.sqrt(252))) : null,
+      hi52: fR2(hi52), lo52: fR2(lo52), fromHi: fR2(pct(C[i], hi52)), bestM: months.length ? fR2(Math.max(...months)) : null, worstM: months.length ? fR2(Math.min(...months)) : null,
+      upM: months.length ? Math.round(months.filter((x) => x > 0).length / months.length * 100) : null };
+    o.cal = yk.slice(1).map((y) => [y, fR2(pct(C[yrs[y]], C[yrs[y - 1]]))]).filter((x) => x[1] != null);
+    if (C.length >= 260) {
+      const all = computeAll(c, null), sg = sigmaAt(C, i, 60);
+      const evals = evaluateAll(all, i, model, sg), plan = buildPlan(c, evals, sg);
+      o.tech = rowsAt(all, i, c.currency || "EUR").map((x) => [x.name, x.cat, x.val, x.sig]);
+      o.votes = votesOf(all, i);
+      o.fam = familyContrib(all, i, model.horizons[plan.horizon] || {});
+      o.ev = Object.fromEntries(HORIZON_KEYS.map((h) => [h, { p: +evals[h].pUp.toFixed(4), e: fR2(evals[h].expPct) }]));
+      o.plan = { h: plan.horizon, action: plan.action, label: plan.actionLabel, start: plan.start || null, zoneLo: fR2(plan.zoneLo), zoneHi: fR2(plan.zoneHi),
+        stop: fR2(plan.stop), target: fR2(plan.target), gainPct: fR2(plan.gainPct), riskPct: fR2(plan.riskPct), why: plan.why || [],
+        valid: plan.validUntil ? new Date(plan.validUntil).toISOString().slice(0, 10) : null };
+      const t = plan.pUp >= 0.53 ? signalAge(all, c, i, plan.horizon, model, plan.expPct) : null;
+      if (t) o.t = { st: t.stage, g: t.gainPct, a: t.age };
+    }
+    return o;
+}
+
 let etfs = [], etfUniverse = [];
+const etfDetail = {};
 function buildEtfs(er) {
   // univers ETF (~250) : performances, chances de hausse du modele, age du signal
   const y0s = new Date(new Date().getUTCFullYear(), 0, 1).getTime() / 1000;
@@ -294,6 +332,7 @@ function buildEtfs(er) {
         if (t) o.t = { st: t.stage, g: t.gainPct, a: t.age };
       } catch (e) { /* calcul facultatif */ }
     }
+    try { etfDetail[sym] = analyseFund(c); } catch (e) { /* fiche detaillee facultative */ }
     etfUniverse.push(o);
   }
   log(`ETF : ${etfUniverse.length} sur ${ETF_LIST.length} (echecs : ${Object.keys(er.failed).slice(0, 10).join(" ")})`);
@@ -408,46 +447,23 @@ try {
   log("site genere dans docs/ (" + (SITE_URL || "adresse non configuree") + ")");
 } catch (e) { log("site : echec", e.message); }
 
+// fiches detaillees des ETF (estimation, technique, fondamental), chargees a la demande par le site
+try {
+  if (!FAKE && Object.keys(etfDetail).length) {
+    const fd = await fetchFundDetails(Object.keys(etfDetail));
+    let n = 0; for (const s of Object.keys(etfDetail)) if (fd[s]) { etfDetail[s].fund = fd[s]; n++; }
+    log(`ETF : fiches fondamentales ${n} sur ${Object.keys(etfDetail).length}` + (fd.__error ? ` (${fd.__error})` : ""));
+  }
+  fs.writeFileSync(path.join(HERE, "..", "docs", "etf.json"), JSON.stringify({ date: iso, funds: etfDetail }));
+  log(`ETF : ${Object.keys(etfDetail).length} fiches detaillees ecrites (docs/etf.json)`);
+} catch (e) { log("ETF : fiches detaillees en echec", e.message); }
+
 // ---------------------------------------------------------------------------
 // 6 bis. Onglet PGM (fonds Credit Mutuel AM) : publie chiffre avec le code du secret PGM_CODE
 // ---------------------------------------------------------------------------
 if (process.env.PGM_CODE) {
   try {
-    const r2 = (v) => (v == null || !Number.isFinite(v) ? null : Math.round(v * 100) / 100);
-    const yS = new Date(new Date().getUTCFullYear(), 0, 1).getTime() / 1000;
-    const analyse = (c) => {
-      const C = c.close, i = C.length - 1;
-      let y = c.time.findIndex((t) => t >= yS); if (y < 1) y = 1;
-      const rets = []; for (let k = Math.max(1, i - 252); k <= i; k++) rets.push(Math.log(C[k] / C[k - 1]));
-      const mu = rets.reduce((a, b) => a + b, 0) / rets.length, sd = Math.sqrt(rets.reduce((a, b) => a + (b - mu) ** 2, 0) / rets.length);
-      const o = { p: r2(C[i]), date: new Date(c.time[i] * 1000).toISOString().slice(0, 10), len: C.length,
-        perf: { d: r2(pct(C[i], C[i - 1])), w: r2(pct(C[i], C[Math.max(0, i - 5)])), m: r2(pct(C[i], C[Math.max(0, i - 21)])), q: r2(pct(C[i], C[Math.max(0, i - 63)])), y: r2(pct(C[i], C[y - 1])), a: r2(pct(C[i], C[Math.max(0, i - 252)])) },
-        vol: r2(sd * Math.sqrt(252) * 100), hist: C.slice(-130).map((v) => +v.toPrecision(5)) };
-      // risque et regularite calcules sur les cours
-      const dd = (from) => { let pk = C[from], m = 0; for (let k = from; k <= i; k++) { pk = Math.max(pk, C[k]); m = Math.min(m, C[k] / pk - 1); } return r2(m * 100); };
-      const hi52 = Math.max(...C.slice(Math.max(0, i - 251))), lo52 = Math.min(...C.slice(Math.max(0, i - 251)));
-      const months = []; for (let k = i; k - 21 >= 0 && months.length < 36; k -= 21) months.push((C[k] / C[k - 21] - 1) * 100);
-      const yrs = {}; c.time.forEach((t, k) => { yrs[new Date(t * 1000).getUTCFullYear()] = k; });
-      const yk = Object.keys(yrs).map(Number).sort();
-      o.risk = { dd1: dd(Math.max(0, i - 251)), dd3: dd(0), sharpe: sd ? r2((mu * 252) / (sd * Math.sqrt(252))) : null,
-        hi52: r2(hi52), lo52: r2(lo52), fromHi: r2(pct(C[i], hi52)), bestM: months.length ? r2(Math.max(...months)) : null, worstM: months.length ? r2(Math.min(...months)) : null,
-        upM: months.length ? Math.round(months.filter((x) => x > 0).length / months.length * 100) : null };
-      o.cal = yk.slice(1).map((y) => [y, r2(pct(C[yrs[y]], C[yrs[y - 1]]))]).filter((x) => x[1] != null);
-      if (C.length >= 260) {
-        const all = computeAll(c, null), sg = sigmaAt(C, i, 60);
-        const evals = evaluateAll(all, i, model, sg), plan = buildPlan(c, evals, sg);
-        o.tech = rowsAt(all, i, c.currency || "EUR").map((x) => [x.name, x.cat, x.val, x.sig]);
-        o.votes = votesOf(all, i);
-        o.fam = familyContrib(all, i, model.horizons[plan.horizon] || {});
-        o.ev = Object.fromEntries(HORIZON_KEYS.map((h) => [h, { p: +evals[h].pUp.toFixed(4), e: r2(evals[h].expPct) }]));
-        o.plan = { h: plan.horizon, action: plan.action, label: plan.actionLabel, start: plan.start || null, zoneLo: r2(plan.zoneLo), zoneHi: r2(plan.zoneHi),
-          stop: r2(plan.stop), target: r2(plan.target), gainPct: r2(plan.gainPct), riskPct: r2(plan.riskPct), why: plan.why || [],
-          valid: plan.validUntil ? new Date(plan.validUntil).toISOString().slice(0, 10) : null };
-        const t = plan.pUp >= 0.53 ? signalAge(all, c, i, plan.horizon, model, plan.expPct) : null;
-        if (t) o.t = { st: t.stage, g: t.gainPct, a: t.age };
-      }
-      return o;
-    };
+    const analyse = analyseFund;
     let fetchFn = fetchCandles, resolveFn;
     if (FAKE) { const { fakeUniverse } = await import("./lib/fake.mjs"); fetchFn = async (s) => fakeUniverse([s])[s]; resolveFn = async (isin) => isin; }
     const pgm = await buildPgm({ fetchCandles: fetchFn, resolve: resolveFn, analyse, cache: {}, log });
