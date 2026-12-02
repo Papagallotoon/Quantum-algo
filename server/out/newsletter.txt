@@ -20,25 +20,25 @@ ven. 04/12 14:30 🇺🇸 Créations d'emplois non agricoles (NFP)
 ven. 04/12 14:30 🇺🇸 Taux de chômage
 
 *Opportunités*
+• Schneider Electric – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +0,7 %
+  entrée 226,30-228,80, stop 201,33, objectif 263,76, revoir le 04/03
+  ⚠ résultats pendant la position
+• Airbus – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +0,6 %
+  entrée 198,30-199,90, stop 182,26, objectif 222,37, revoir le 04/03
+  ⚠ résultats pendant la position
 • ArcelorMittal – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +1,4 %
   entrée 55,58-56,26, stop 48,82, objectif 65,73, revoir le 04/03
 • Carrefour – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +1,3 %
-  entrée 13,84-13,91, stop 13,07, objectif 15,98, revoir le 04/03
+  entrée 13,84-13,91, stop 13,07, objectif 15,92, revoir le 04/03
   ⚠ résultats pendant la position
 • Credit Agricole – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +0,6 %
-  entrée 15,69-15,78, stop 14,87, objectif 16,99, revoir le 04/03
-  ⚠ résultats pendant la position
-• Edenred – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +2,0 %
-  entrée 25,34-25,57, stop 23,02, objectif 29,46, revoir le 04/03
-  ⚠ résultats pendant la position
-• Michelin – Attendre la confirmation (3 mois) : 56 % de chances de hausse, variation attendue +1,0 %
-  entrée 31,39-31,57, stop 29,56, objectif 34,52, revoir le 04/03
+  entrée 15,69-15,78, stop 14,87, objectif 17,00, revoir le 04/03
   ⚠ résultats pendant la position
 
 *À lire*
-• Il avait acheté ses premières actions à 11 ans, multiplié par 61.000 la valeur de son entreprise et vivait toujours dans sa maison achetée 31.500 dollars: la légende de Wall Street Warren Buffett est mort à 96 ans (BFM)
-• CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris (Boursorama)
-• Les taux d'intérêt de la Fed en 2027 vus par les sociétés de courtage internationales. (Vietnam.vn)
+• Wall Street termine en hausse, le rebond de l'IA se confirme (Zonebourse)
+• CAC40 9800TS 0227S (C879S) - Cours Warrant | DE000FH1J295 - Cotation EURONEXT ACCESS PARIS (Bourse Direct)
+• Le Rhin et un surplus de pétrole sur le marché font baisser les prix des carburants en Suisse (Le Temps)
 
 *🎓 Question du jour* : Le modèle affiche 57 % de probabilité de hausse. Cela signifie…
 A. la hausse est garantie
