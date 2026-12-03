@@ -3,304 +3,47 @@
  "dateLabel": "jeudi 3 décembre 2026",
  "picks": [
   {
-   "sym": "AIR.PA",
-   "name": "Airbus",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5533709035387255,
-   "expPct": 0.815855384151809,
-   "start": "Acheter si le cours depasse 196,40 en seance (plus haut d'hier)",
-   "zoneLo": 196.39999389648438,
-   "zoneHi": 198.02820334217944,
-   "stop": 180.11789943953377,
-   "target": 220.82313558191026,
-   "rr": 1.4999999999999991,
-   "pTarget": 0.31575,
-   "holdDays": 63,
-   "reviewDate": "2027-03-05T08:00:00.000Z",
-   "validUntil": "2026-12-08T08:00:00.000Z",
-   "cur": "EUR",
-   "expectancy": 0.15299123514080576,
-   "price": 190.4199981689453,
-   "chg": -1.6120673893869841,
-   "sizePct": 12.06232984434284,
-   "riskPct": 8.290272384393418,
-   "gainPct": 12.435408576590119,
-   "perf": {
-    "w1": -1.6628802059763137,
-    "m1": -2.8865787480898297,
-    "m3": -3.3401024523120215,
-    "ytd": -4.022175389633653
-   },
-   "support": 189.9199981689453,
-   "resistance": 212.8000030517578,
-   "sma50": 194.7664001464844,
-   "sma200": 188.44809997558593,
-   "rsi": 42.785483385526014,
-   "vol": 31.7315966031307,
-   "rs63": -2.510912964736256,
-   "pros": [
-    "Croisement SMA 50 / 200",
-    "SMA 200",
-    "ADX (14) directionnel"
-   ],
-   "cons": [
-    "Negative Volume Index",
-    "Chaikin Money Flow"
-   ],
-   "why": [
-    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,82 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 196.4,
-     "low": 189.94,
-     "close": 190.42
-    },
-    "pivot": 192.25,
-    "r1": 194.57,
-    "r2": 198.71,
-    "s1": 188.11,
-    "s2": 185.79,
-    "atr": 5.43,
-    "range": {
-     "lo": 186.35,
-     "hi": 194.49
-    },
-    "up": {
-     "trigger": 194.57,
-     "stop": 192.25,
-     "target": 198.71,
-     "text": "Si le cours dépasse 194,57 en séance : achat possible, stop 192,25, objectif 198,71. Contre la tendance de fond : taille réduite."
-    },
-    "down": {
-     "trigger": 189.94,
-     "stop": 192.25,
-     "target": 185.79,
-     "text": "S'il passe sous 189,94 : pas d'achat, et sortie si tu détiens (objectif bas 185,79, invalidé au-dessus de 192,25)."
-    },
-    "trendUp": false,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 189,94 et 194,57 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1788850800,
-    "gainPct": -5.12,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": 25.97436,
-    "fpe": 23.460045,
-    "eps": 7.8,
-    "epsFwd": 8.63596,
-    "yield": 1.58,
-    "rating": "1.8 - Buy",
-    "target": null,
-    "hi52": 221.3,
-    "lo52": 157.42
-   },
-   "earningsWarning": "Résultats prévus le 18/02/2027 : risque de forte variation pendant la position.",
-   "news": [
-    {
-     "title": "Le gouvernement français fixe des conditions à la coentreprise de Leonardo, Airbus et Thales",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT3N0RndWcU1rQVowaTRTaTJPU3doZHpYUnNnRTFtSFBmbWtoVmJsTzdpNFB1YkZSUjk1bGNpc0U0cTYxWno3SGktRjRRMnJsMEdNeDFFMm4zVmE3emw0dEVoMDhGUE5QTXdqalRLMlRoS0d5bldqcERVeURIMjdvTGJYei1jMkhEbzc0dHBvRWh1eW13cml1a19QcEpRT2hGN2hmVGFaYTZwYlZGVHY5QTZMemlmYV9hV2hmeWh3dUFtVnNvQkhtazJ6bnF4dHpNeC0xZ1NYbUFxaGEtZDBQb0tXanY1UQ?oc=5",
-     "source": "Zonebourse Suisse",
-     "time": 1796278051000,
-     "tone": "neutre"
-    },
-    {
-     "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
-     "source": "Boursorama",
-     "time": 1796275837000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": {
-    "title": "Le gouvernement français fixe des conditions à la coentreprise de Leonardo, Airbus et Thales",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT3N0RndWcU1rQVowaTRTaTJPU3doZHpYUnNnRTFtSFBmbWtoVmJsTzdpNFB1YkZSUjk1bGNpc0U0cTYxWno3SGktRjRRMnJsMEdNeDFFMm4zVmE3emw0dEVoMDhGUE5QTXdqalRLMlRoS0d5bldqcERVeURIMjdvTGJYei1jMkhEbzc0dHBvRWh1eW13cml1a19QcEpRT2hGN2hmVGFaYTZwYlZGVHY5QTZMemlmYV9hV2hmeWh3dUFtVnNvQkhtazJ6bnF4dHpNeC0xZ1NYbUFxaGEtZDBQb0tXanY1UQ?oc=5",
-    "source": "Zonebourse Suisse",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 196,40 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
-  },
-  {
-   "sym": "MT.AS",
-   "name": "ArcelorMittal",
-   "h": "3M",
-   "action": "ENTRER",
-   "actionLabel": "Entrer",
-   "pUp": 0.5533709035387255,
-   "expPct": 1.2952251284372052,
-   "start": "Des la prochaine seance",
-   "zoneLo": 55.15387582846552,
-   "zoneHi": 56.70244731876028,
-   "stop": 49.6232633631271,
-   "target": 66.21510075914236,
-   "rr": 1.5000000000000004,
-   "pTarget": 0.3475,
-   "holdDays": 63,
-   "reviewDate": "2027-02-26T08:00:00.000Z",
-   "validUntil": "2026-12-03T08:00:00.000Z",
-   "cur": "EUR",
-   "expectancy": 0.5573161308792687,
-   "price": 56.2599983215332,
-   "chg": 2.477225424143592,
-   "sizePct": 8.47705967981653,
-   "riskPct": 11.796543114836759,
-   "gainPct": 17.694814672255145,
-   "perf": {
-    "w1": 11.937923200107603,
-    "m1": 1.369366345104872,
-    "m3": -14.316181566101038,
-    "ytd": 43.92427245311381
-   },
-   "support": 49.970001220703125,
-   "resistance": 60.02000045776367,
-   "sma50": 56.0615998840332,
-   "sma200": 56.01700004577637,
-   "rsi": 53.60627207337568,
-   "vol": 48.66896704393559,
-   "rs63": -13.486992078525272,
-   "pros": [
-    "Negative Volume Index",
-    "Croisement SMA 50 / 200",
-    "SMA 200"
-   ],
-   "cons": [
-    "Chaikin Money Flow",
-    "Ease of Movement"
-   ],
-   "why": [
-    "Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,30 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 56.56,
-     "low": 55.42,
-     "close": 56.26
-    },
-    "pivot": 56.08,
-    "r1": 56.74,
-    "r2": 57.22,
-    "s1": 55.6,
-    "s2": 54.94,
-    "atr": 2.21,
-    "range": {
-     "lo": 54.6,
-     "hi": 57.92
-    },
-    "up": {
-     "trigger": 56.56,
-     "stop": 56.08,
-     "target": 57.28,
-     "text": "Si le cours dépasse 56,56 en séance : achat possible, stop 56,08, objectif 57,28."
-    },
-    "down": {
-     "trigger": 55.6,
-     "stop": 56.08,
-     "target": 54.88,
-     "text": "S'il passe sous 55,60 : pas d'achat, et sortie si tu détiens (objectif bas 54,88, invalidé au-dessus de 56,08). Contre la tendance de fond : souvent un simple repli."
-    },
-    "trendUp": true,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 55,60 et 56,56 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1788850800,
-    "gainPct": -15.88,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": 47.322037,
-    "fpe": 8.7226925,
-    "eps": 1.18,
-    "epsFwd": 6.401693,
-    "yield": 0.99,
-    "rating": "1.6 - Buy",
-    "target": null,
-    "hi52": 68.56,
-    "lo52": 36.13
-   },
-   "news": [
-    {
-     "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
-     "source": "Boursorama",
-     "time": 1796274200000,
-     "tone": "neutre"
-    },
-    {
-     "title": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-     "source": "Boursorama",
-     "time": 1796268229000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": {
-    "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
-    "source": "Boursorama",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
-   "summary": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies."
-  },
-  {
    "sym": "CA.PA",
    "name": "Carrefour",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5533709035387255,
-   "expPct": 1.1600981411083122,
-   "start": "Acheter si le cours depasse 13,86 en seance (plus haut d'hier)",
-   "zoneLo": 13.859999656677246,
-   "zoneHi": 13.935192979739451,
-   "stop": 13.108066426055196,
-   "target": 16.08639999192817,
-   "rr": 2.9609016393770697,
-   "pTarget": 0.26575,
+   "pUp": 0.5517638666449983,
+   "expPct": 0.5298460240106717,
+   "start": "Acheter si le cours depasse 13,85 en seance (plus haut d'hier)",
+   "zoneLo": 13.845000267028809,
+   "zoneHi": 13.917277912475788,
+   "stop": 13.12222381255902,
+   "target": 15.871525882898826,
+   "rr": 2.8038069078448684,
+   "pTarget": 0.28225,
    "holdDays": 63,
-   "reviewDate": "2027-03-05T08:00:00.000Z",
-   "validUntil": "2026-12-08T08:00:00.000Z",
+   "reviewDate": "2027-03-09T08:00:00.000Z",
+   "validUntil": "2026-12-10T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.3723043507967356,
-   "price": 13.779999732971191,
-   "chg": 0.18174931532008998,
-   "sizePct": 18.43248721061484,
-   "riskPct": 5.4252038185282085,
-   "gainPct": 16.06349488023491,
+   "expectancy": 0.2985556612308547,
+   "price": 13.774999618530273,
+   "chg": -0.8992806002192988,
+   "sizePct": 19.155300620833245,
+   "riskPct": 5.220487111084037,
+   "gainPct": 14.637237824372523,
    "perf": {
-    "w1": 0.03629847244563944,
-    "m1": 5.63433999523637,
-    "m3": -15.615432961717657,
-    "ytd": -3.1623318604437345
+    "w1": -0.2895400873542231,
+    "m1": 2.378295775835859,
+    "m3": -15.33497706844158,
+    "ytd": -3.19746970023127
    },
-   "support": 13.145000457763672,
+   "support": 13.329999923706055,
    "resistance": 14.359999656677246,
-   "sma50": 14.621399993896484,
-   "sma200": 15.802224979400634,
-   "rsi": 44.30597624919343,
-   "vol": 48.197614161766985,
-   "rs63": -14.78624347414189,
+   "sma50": 14.52879997253418,
+   "sma200": 15.784724974632264,
+   "rsi": 44.65666872039589,
+   "vol": 20.99138619850912,
+   "rs63": -16.252360154064547,
    "pros": [
     "Negative Volume Index",
-    "ADX (14) directionnel",
-    "Force relative 3 mois vs indice (%)"
+    "Force relative 3 mois vs indice (%)",
+    "Vortex (14)"
    ],
    "cons": [
     "Croisement SMA 50 / 200",
@@ -308,53 +51,53 @@
    ],
    "why": [
     "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,16 %."
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,53 %."
    ],
    "day": {
     "ref": {
-     "high": 13.86,
-     "low": 13.65,
-     "close": 13.78
+     "high": 13.85,
+     "low": 13.75,
+     "close": 13.77
     },
-    "pivot": 13.76,
-    "r1": 13.88,
-    "r2": 13.97,
-    "s1": 13.67,
-    "s2": 13.55,
-    "atr": 0.25,
+    "pivot": 13.79,
+    "r1": 13.83,
+    "r2": 13.89,
+    "s1": 13.73,
+    "s2": 13.69,
+    "atr": 0.24,
     "range": {
      "lo": 13.59,
-     "hi": 13.97
+     "hi": 13.96
     },
     "up": {
-     "trigger": 13.86,
-     "stop": 13.76,
-     "target": 14,
-     "text": "Si le cours dépasse 13,86 en séance : achat possible, stop 13,76, objectif 14,00. Contre la tendance de fond : taille réduite."
+     "trigger": 13.83,
+     "stop": 13.79,
+     "target": 13.89,
+     "text": "Si le cours dépasse 13,83 en séance : achat possible, stop 13,79, objectif 13,89. Contre la tendance de fond : taille réduite."
     },
     "down": {
-     "trigger": 13.67,
-     "stop": 13.76,
-     "target": 13.52,
-     "text": "S'il passe sous 13,67 : pas d'achat, et sortie si tu détiens (objectif bas 13,52, invalidé au-dessus de 13,76)."
+     "trigger": 13.75,
+     "stop": 13.79,
+     "target": 13.69,
+     "text": "S'il passe sous 13,75 : pas d'achat, et sortie si tu détiens (objectif bas 13,69, invalidé au-dessus de 13,79)."
     },
     "trendUp": false,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 13,67 et 13,86 : rien à faire, c'est du bruit."
+    "flat": "Entre 13,75 et 13,83 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
-    "since": 1788850800,
-    "gainPct": -17.26,
+    "since": 1789023600,
+    "gainPct": -16.59,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 6.465116,
-    "fpe": 7.716349,
-    "eps": 2.15,
+    "pe": 6.4671354,
+    "fpe": 7.6469574,
+    "eps": 2.13,
     "epsFwd": 1.80137,
     "yield": 6.98,
     "rating": "2.8 - Hold",
@@ -365,28 +108,28 @@
    "earningsWarning": "Résultats prévus le 16/02/2027 (date estimée) : risque de forte variation pendant la position.",
    "news": [
     {
-     "title": "Fausses promotions : Lidl condamnée à 23 millions d’amende",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY3ExZ280VVhPSmkxUTVaUzBXZDNLT3Y4Z3RYbXpYeWRDYmM2QXpYb0UzM0hpNGplZmprNlRYaWhULU5Ib0xZRmJWUXZZbHhBc1ROVEl5NHUyNHdnaXp1RFd5M1pZTTIxYXB0WXJhLUF6SGI5ZHhjOFhBSUs2MWRPWHpTN3pyUQ?oc=5",
-     "source": "Economie Matin",
-     "time": 1796270276000,
-     "tone": "négatif"
+     "title": "CARMILA Cours Action CARM, Cotation Bourse Euronext Paris",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3S0ZFY1owNkJ1QXhmcmlndWp0eW1mMmV6OVVlMDVUY2Uyd3JQZDIzZ3VwbDA4OWhSX3VWS1BhdDlVVlBFZ2pvWTFfSEY3dHRwSnlz?oc=5",
+     "source": "Boursorama",
+     "time": 1796287269000,
+     "tone": "neutre"
     },
     {
-     "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-     "source": "Boursorama",
-     "time": 1796265365000,
+     "title": "Haïti joint ses forces à Carrefour et rouvre son grand hôpital",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSkx2TWZ6SmZEQXQ1TjliTkNqeDZaZVNmVzFuczJQd3hjQWptVktqYjE3bDV6cGJ0c1p5dURpa0d3T096YTVLd0pPWm92dUdEd3pBejdDa1p6RkN4VFZkdGlIRlQtUGdRS2JBc0stWlRFSUM3UkVQV2x0SE05X0xOdlJyT0FWbDE0S09yMURxQXhNZXo5?oc=5",
+     "source": "Le Singulier",
+     "time": 1796283377000,
      "tone": "neutre"
     }
    ],
    "ctx": {
-    "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-    "source": "Boursorama",
+    "title": "Haïti joint ses forces à Carrefour et rouvre son grand hôpital",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSkx2TWZ6SmZEQXQ1TjliTkNqeDZaZVNmVzFuczJQd3hjQWptVktqYjE3bDV6cGJ0c1p5dURpa0d3T096YTVLd0pPWm92dUdEd3pBejdDa1p6RkN4VFZkdGlIRlQtUGdRS2JBc0stWlRFSUM3UkVQV2x0SE05X0xOdlJyT0FWbDE0S09yMURxQXhNZXo5?oc=5",
+    "source": "Le Singulier",
     "tone": "neutre",
     "verdict": "Actu à lire avant d'acheter"
    },
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 13,86 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 13,85 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
    "sym": "EDEN.PA",
@@ -394,78 +137,78 @@
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5533709035387255,
-   "expPct": 1.633531669770849,
-   "start": "Acheter si le cours depasse 25,60 en seance (plus haut d'hier)",
-   "zoneLo": 25.600000381469727,
-   "zoneHi": 25.826329118916757,
-   "stop": 23.33671300699944,
-   "target": 29.711781989802635,
-   "rr": 1.816729795214473,
-   "pTarget": 0.3325,
+   "pUp": 0.5517638666449983,
+   "expPct": 1.1467724187338435,
+   "start": "Acheter si le cours depasse 25,25 en seance (plus haut d'hier)",
+   "zoneLo": 25.25,
+   "zoneHi": 25.466296170153598,
+   "stop": 23.087038298464005,
+   "target": 29.053481348788388,
+   "rr": 1.7584598682849553,
+   "pTarget": 0.333,
    "holdDays": 63,
-   "reviewDate": "2027-03-05T08:00:00.000Z",
-   "validUntil": "2026-12-08T08:00:00.000Z",
+   "reviewDate": "2027-03-09T08:00:00.000Z",
+   "validUntil": "2026-12-10T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.6789037786621968,
-   "price": 25.209999084472656,
-   "chg": 0.27843952475608,
-   "sizePct": 11.310980951970933,
-   "riskPct": 8.8409661747839,
-   "gainPct": 16.061646668213236,
+   "expectancy": 0.10242344937596798,
+   "price": 25.1200008392334,
+   "chg": 0.11957228562398114,
+   "sizePct": 11.673808177957607,
+   "riskPct": 8.566184956578198,
+   "gainPct": 15.06329247044906,
    "perf": {
-    "w1": -1.0596564466813008,
-    "m1": 5.39297242501755,
-    "m3": -15.966669718424475,
-    "ytd": 33.31570220992213
+    "w1": -0.7898849052186296,
+    "m1": 2.238506924056005,
+    "m3": -15.22105450311636,
+    "ytd": 32.839772828825
    },
-   "support": 23.790000915527344,
+   "support": 23.889999389648438,
    "resistance": 26.260000228881836,
-   "sma50": 26.31019981384277,
-   "sma200": 24.022399983406068,
-   "rsi": 47.991214603998316,
-   "vol": 45.010771370229726,
-   "rs63": -15.137480230848709,
+   "sma50": 26.21219982147217,
+   "sma200": 24.09194999217987,
+   "rsi": 47.27992910584286,
+   "vol": 35.00169935890739,
+   "rs63": -16.13843758873933,
    "pros": [
     "Negative Volume Index",
     "Croisement SMA 50 / 200",
     "SMA 200"
    ],
    "cons": [
-    "Momentum 6 mois (%)",
-    "Qstick (14)"
+    "Chaikin Money Flow",
+    "Momentum 6 mois (%)"
    ],
    "why": [
     "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,63 %."
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,15 %."
    ],
    "day": {
     "ref": {
-     "high": 25.6,
-     "low": 25.1,
-     "close": 25.21
+     "high": 25.25,
+     "low": 25.02,
+     "close": 25.12
     },
-    "pivot": 25.3,
-    "r1": 25.51,
-    "r2": 25.8,
+    "pivot": 25.13,
+    "r1": 25.24,
+    "r2": 25.36,
     "s1": 25.01,
-    "s2": 24.8,
-    "atr": 0.75,
+    "s2": 24.9,
+    "atr": 0.72,
     "range": {
-     "lo": 24.64,
-     "hi": 25.78
+     "lo": 24.58,
+     "hi": 25.66
     },
     "up": {
-     "trigger": 25.51,
-     "stop": 25.3,
-     "target": 25.81,
-     "text": "Si le cours dépasse 25,51 en séance : achat possible, stop 25,30, objectif 25,81. Contre la tendance de fond : taille réduite."
+     "trigger": 25.24,
+     "stop": 25.13,
+     "target": 25.41,
+     "text": "Si le cours dépasse 25,24 en séance : achat possible, stop 25,13, objectif 25,41. Contre la tendance de fond : taille réduite."
     },
     "down": {
-     "trigger": 25.1,
-     "stop": 25.3,
-     "target": 24.8,
-     "text": "S'il passe sous 25,10 : pas d'achat, et sortie si tu détiens (objectif bas 24,80, invalidé au-dessus de 25,30)."
+     "trigger": 25.02,
+     "stop": 25.13,
+     "target": 24.86,
+     "text": "S'il passe sous 25,02 : pas d'achat, et sortie si tu détiens (objectif bas 24,86, invalidé au-dessus de 25,13)."
     },
     "trendUp": false,
     "state": null,
@@ -477,23 +220,23 @@
       "title": "Actualité chargée (2 articles, tonalité plutôt négative)",
       "rules": [
        "Une grosse actu crée un écart à l'ouverture : regarde où le cours se situe à 10 h.",
-       "Au-dessus de 25,51 → le marché valide la nouvelle : achat possible, stop 25,30.",
-       "Sous 25,10 → le marché la sanctionne : pas d'achat."
+       "Au-dessus de 25,24 → le marché valide la nouvelle : achat possible, stop 25,13.",
+       "Sous 25,02 → le marché la sanctionne : pas d'achat."
       ]
      }
     ],
-    "flat": "Entre 25,10 et 25,51 : rien à faire, c'est du bruit."
+    "flat": "Entre 25,02 et 25,24 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
-    "since": 1788850800,
-    "gainPct": -11.88,
+    "since": 1789023600,
+    "gainPct": -11.3,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 12.120773,
-    "fpe": 10.424024,
+    "pe": 12.140097,
+    "fpe": 10.440642,
     "eps": 2.07,
     "epsFwd": 2.40694,
     "yield": 5.3,
@@ -506,9 +249,9 @@
    "news": [
     {
      "title": "JPMorgan dégrade Edenred, le titre en repli",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVld0NkNoWnYtZjdaR21HSUt3VFljdW5MZHg5NUlBRTZ5Z2JuUHBvSlo4aWV6cElWZDUxSEhoOXhjdjdIVlFNWUZBd3Y5NHNDSFc5ZFJJU01RbzcxSE1ldHdsMnpycktBZ2lGTE1uVWpORGtOWkp1LS0tVmJiMG44SlluRkxESFVIQnRKVGVEME5MZmJFaDdzWlpmSFpPN2l4QVZ6a0ZkcjM5N0kxUUFoWnhQTENzUWJoeXdLMzhaQU1nUdIBwgFBVV95cUxPVld0NkNoWnYtZjdaR21HSUt3VFljdW5MZHg5NUlBRTZ5Z2JuUHBvSlo4aWV6cElWZDUxSEhoOXhjdjdIVlFNWUZBd3Y5NHNDSFc5ZFJJU01RbzcxSE1ldHdsMnpycktBZ2lGTE1uVWpORGtOWkp1LS0tVmJiMG44SlluRkxESFVIQnRKVGVEME5MZmJFaDdzWlpmSFpPN2l4QVZ6a0ZkcjM5N0kxUUFoWnhQTENzUWJoeXdLMzhaQU1nUQ?oc=5",
-     "source": "Boursorama",
-     "time": 1796208360000,
+     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPdFAzTFMxV01WUUpBNllHSHR3VnF1czhLVkFYZ1Y2Sl9iSlZ2ZGd1cW9QeG1iRUk4dnBwYXNHdnJPQURWZ01VLWEtMnNEN2J5T2lWcTJpTGVmQkxEcHhBeFhWVDN6OXRUTnNjQ0F0dVJnV2xHc0pJQS1Hc2pvNm1SNm1LSHFkb05SN2doamxkMUFrMjE1WFM5YjRvUmZ1RWZZaU5kWEZTWHZrNC1CcE5iRFJRbTNzeklaeU1XcE5jY3FhejJOZGxmNUhVYUNVT0c2ZE8zTm1fYllQc2NKTUFDNnNUUUxwa1pBM29pZ0ZfQ0dHLTFhT0pVMzdsb1JRNGtmVnRwcTFYd0FZNzhOR0hqUmFHY0Z6cWVMMVo2UUVvSk5CNS03VXdJ?oc=5",
+     "source": "Bourse Direct",
+     "time": 1796224380000,
      "tone": "négatif"
     },
     {
@@ -521,270 +264,12 @@
    ],
    "ctx": {
     "title": "JPMorgan dégrade Edenred, le titre en repli",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVld0NkNoWnYtZjdaR21HSUt3VFljdW5MZHg5NUlBRTZ5Z2JuUHBvSlo4aWV6cElWZDUxSEhoOXhjdjdIVlFNWUZBd3Y5NHNDSFc5ZFJJU01RbzcxSE1ldHdsMnpycktBZ2lGTE1uVWpORGtOWkp1LS0tVmJiMG44SlluRkxESFVIQnRKVGVEME5MZmJFaDdzWlpmSFpPN2l4QVZ6a0ZkcjM5N0kxUUFoWnhQTENzUWJoeXdLMzhaQU1nUdIBwgFBVV95cUxPVld0NkNoWnYtZjdaR21HSUt3VFljdW5MZHg5NUlBRTZ5Z2JuUHBvSlo4aWV6cElWZDUxSEhoOXhjdjdIVlFNWUZBd3Y5NHNDSFc5ZFJJU01RbzcxSE1ldHdsMnpycktBZ2lGTE1uVWpORGtOWkp1LS0tVmJiMG44SlluRkxESFVIQnRKVGVEME5MZmJFaDdzWlpmSFpPN2l4QVZ6a0ZkcjM5N0kxUUFoWnhQTENzUWJoeXdLMzhaQU1nUQ?oc=5",
-    "source": "Boursorama",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPdFAzTFMxV01WUUpBNllHSHR3VnF1czhLVkFYZ1Y2Sl9iSlZ2ZGd1cW9QeG1iRUk4dnBwYXNHdnJPQURWZ01VLWEtMnNEN2J5T2lWcTJpTGVmQkxEcHhBeFhWVDN6OXRUTnNjQ0F0dVJnV2xHc0pJQS1Hc2pvNm1SNm1LSHFkb05SN2doamxkMUFrMjE1WFM5YjRvUmZ1RWZZaU5kWEZTWHZrNC1CcE5iRFJRbTNzeklaeU1XcE5jY3FhejJOZGxmNUhVYUNVT0c2ZE8zTm1fYllQc2NKTUFDNnNUUUxwa1pBM29pZ0ZfQ0dHLTFhT0pVMzdsb1JRNGtmVnRwcTFYd0FZNzhOR0hqUmFHY0Z6cWVMMVo2UUVvSk5CNS03VXdJ?oc=5",
+    "source": "Bourse Direct",
     "tone": "négatif",
     "verdict": "Attention, l'actu va contre le signal"
    },
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 25,60 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
-  },
-  {
-   "sym": "KER.PA",
-   "name": "Kering",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5533709035387255,
-   "expPct": 0.5066790479592909,
-   "start": "Acheter si le cours depasse 175,30 en seance (plus haut d'hier)",
-   "zoneLo": 175.3000030517578,
-   "zoneHi": 177.15065072364266,
-   "stop": 156.79352633290927,
-   "target": 205.83677744598245,
-   "rr": 1.6500587798607516,
-   "pTarget": 0.356,
-   "holdDays": 63,
-   "reviewDate": "2027-03-05T08:00:00.000Z",
-   "validUntil": "2026-12-08T08:00:00.000Z",
-   "cur": "EUR",
-   "expectancy": 0.06523575038664309,
-   "price": 173.02000427246094,
-   "chg": 0.011563163272221288,
-   "sizePct": 9.47235963467955,
-   "riskPct": 10.557031601068745,
-   "gainPct": 17.41972268261089,
-   "perf": {
-    "w1": -3.8991275691258154,
-    "m1": -3.695869561561649,
-    "m3": -29.26410467903331,
-    "ytd": -42.51827100582693
-   },
-   "support": 169.72000122070312,
-   "resistance": 196.89999389648438,
-   "sma50": 196.62800018310546,
-   "sma200": 239.92074996948242,
-   "rsi": 34.711751373549404,
-   "vol": 60.791356556905725,
-   "rs63": -28.434915191457545,
-   "pros": [
-    "Negative Volume Index",
-    "ADX (14) directionnel",
-    "Force relative 3 mois vs indice (%)"
-   ],
-   "cons": [
-    "Position dans le range 52 sem. (%)",
-    "Croisement SMA 50 / 200"
-   ],
-   "why": [
-    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,51 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 175.3,
-     "low": 169.72,
-     "close": 173.02
-    },
-    "pivot": 172.68,
-    "r1": 175.64,
-    "r2": 178.26,
-    "s1": 170.06,
-    "s2": 167.1,
-    "atr": 6.17,
-    "range": {
-     "lo": 168.39,
-     "hi": 177.65
-    },
-    "up": {
-     "trigger": 175.3,
-     "stop": 172.68,
-     "target": 179.23,
-     "text": "Si le cours dépasse 175,30 en séance : achat possible, stop 172,68, objectif 179,23. Contre la tendance de fond : taille réduite."
-    },
-    "down": {
-     "trigger": 170.06,
-     "stop": 172.68,
-     "target": 166.13,
-     "text": "S'il passe sous 170,06 : pas d'achat, et sortie si tu détiens (objectif bas 166,13, invalidé au-dessus de 172,68)."
-    },
-    "trendUp": false,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 170,06 et 175,30 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1788850800,
-    "gainPct": -29.21,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": null,
-    "fpe": 19.90439,
-    "eps": -2.98,
-    "epsFwd": 8.79203,
-    "yield": 1.71,
-    "rating": "2.8 - Hold",
-    "target": null,
-    "hi52": 320.5,
-    "lo52": 169.72
-   },
-   "earningsWarning": "Résultats prévus le 09/02/2027 (date estimée) : risque de forte variation pendant la position.",
-   "news": [
-    {
-     "title": "KERING Cours Action KER, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
-     "source": "Boursorama",
-     "time": 1796275317000,
-     "tone": "neutre"
-    },
-    {
-     "title": "Kering finit en hausse",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM0FLTEpoTUlzbW1xZ2g3VU1vSjJiQjNQSG9pczFyeS15QXN3czdZeG5ZdkQxZWNtOWxTXzl6UjI3ck5HVlVEVmVZdnBwVUNmaVNvVV9UY1dVWFlRR1JMWk1PQVRsRFNNajBMOTFfbXdRT2pfZkhubHctX1FSQnhzNDdQYmNTMVk2cmlsMVhwUHRmY19J?oc=5",
-     "source": "Boursier.com",
-     "time": 1796229737000,
-     "tone": "positif"
-    }
-   ],
-   "ctx": {
-    "title": "KERING Cours Action KER, Cotation Bourse Euronext Paris",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
-    "source": "Boursorama",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 175,30 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
-  },
-  {
-   "sym": "ML.PA",
-   "name": "Michelin",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5533709035387255,
-   "expPct": 0.7815097438801155,
-   "start": "Acheter si le cours depasse 31,44 en seance (plus haut d'hier)",
-   "zoneLo": 31.440000534057617,
-   "zoneHi": 31.61797776016884,
-   "stop": 29.66022827294539,
-   "target": 34.546873911755426,
-   "rr": 1.7456578268931102,
-   "pTarget": 0.3445,
-   "holdDays": 63,
-   "reviewDate": "2027-03-05T08:00:00.000Z",
-   "validUntil": "2026-12-08T08:00:00.000Z",
-   "cur": "EUR",
-   "expectancy": 0.23596860219802845,
-   "price": 31.299999237060547,
-   "chg": 0.4815397122542642,
-   "sizePct": 17.665181788151877,
-   "riskPct": 5.660853151653978,
-   "gainPct": 9.881912611077297,
-   "perf": {
-    "w1": 0.25624575741689526,
-    "m1": -4.076009155740767,
-    "m3": -10.18651188664098,
-    "ytd": 10.561638387578242
-   },
-   "support": 30.969999313354492,
-   "resistance": 34.29999923706055,
-   "sma50": 32.73140018463135,
-   "sma200": 32.69125007629395,
-   "rsi": 39.35465642868419,
-   "vol": 29.02787413817085,
-   "rs63": -9.357322399065215,
-   "pros": [
-    "Negative Volume Index",
-    "Croisement SMA 50 / 200",
-    "ADX (14) directionnel"
-   ],
-   "cons": [
-    "SMA 200",
-    "Chaikin Money Flow"
-   ],
-   "why": [
-    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,78 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 31.44,
-     "low": 31.08,
-     "close": 31.3
-    },
-    "pivot": 31.27,
-    "r1": 31.47,
-    "r2": 31.63,
-    "s1": 31.11,
-    "s2": 30.91,
-    "atr": 0.59,
-    "range": {
-     "lo": 30.86,
-     "hi": 31.74
-    },
-    "up": {
-     "trigger": 31.44,
-     "stop": 31.27,
-     "target": 31.69,
-     "text": "Si le cours dépasse 31,44 en séance : achat possible, stop 31,27, objectif 31,69. Contre la tendance de fond : taille réduite."
-    },
-    "down": {
-     "trigger": 31.11,
-     "stop": 31.27,
-     "target": 30.86,
-     "text": "S'il passe sous 31,11 : pas d'achat, et sortie si tu détiens (objectif bas 30,86, invalidé au-dessus de 31,27)."
-    },
-    "trendUp": false,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 31,11 et 31,44 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1788850800,
-    "gainPct": -9.69,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": 3.078125,
-    "fpe": 9.057471,
-    "eps": 10.24,
-    "epsFwd": 3.48,
-    "yield": 14.376996,
-    "rating": "2.4 - Buy",
-    "target": null,
-    "hi52": 35.72,
-    "lo52": 27.46
-   },
-   "earningsWarning": "Résultats prévus le 11/02/2027 : risque de forte variation pendant la position.",
-   "news": [
-    {
-     "title": "Engagement et citoyenneté : le parcours d’Antoine Michelin chez les Cadets de la gendarmerie",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYWJCTl93Mi1Hc0ZFMEJwUG1tNkI3VG40SnZYNmxoSks4aEQ0TkVWQV9OZVZYM21mcl9Ca2JPMVdsZ2N0VHpKNU9Va09MVFE5N1Fna1lDSnlZM3FkYTNKU0c0cEcyUU9OdXBfUUxCWWpUcXh3QkhNbmxfa2pJanVBWmRLTzI5aldlYVVxRl82ZVc5QURCbnFxLVRTMHNXN09ucDg0cjdRTGFQNHN1aXc1enRQaklETjIydU50NXZLSC1OYktURk4tbTg0blZNTlU4ZlF4UVFaV3hhQ3BsWjdTbmlCeTRvd0U?oc=5",
-     "source": "L’Écho Républicain",
-     "time": 1796241240000,
-     "tone": "neutre"
-    },
-    {
-     "title": "8 000 € pour restaurer la bannière Saint-Clair de Vaudes",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHhWZzJzUFFxYkM5UkNGcDJJWVhfX2d3V2FMZElYYlRXaUYxNGhyLU5wZko2YkhRZU9ab1ppSWRBWDBTVGxJZ3RueVZxcXNrdS1iQ1ZnbkZDNGFqZFY5TW1ldHg0Q09jUWgxdFRuSU9USy1zVkl5SkV4R1N4cGhZekUxUWZKbEN6M1lxT3ViZy01SlE5b0wyX2xDall2ZS0yejdjWXFSZU5nRHZpM3Vud0hn?oc=5",
-     "source": "L'Est éclair",
-     "time": 1796233105000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": {
-    "title": "Engagement et citoyenneté : le parcours d’Antoine Michelin chez les Cadets de la gendarmerie",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYWJCTl93Mi1Hc0ZFMEJwUG1tNkI3VG40SnZYNmxoSks4aEQ0TkVWQV9OZVZYM21mcl9Ca2JPMVdsZ2N0VHpKNU9Va09MVFE5N1Fna1lDSnlZM3FkYTNKU0c0cEcyUU9OdXBfUUxCWWpUcXh3QkhNbmxfa2pJanVBWmRLTzI5aldlYVVxRl82ZVc5QURCbnFxLVRTMHNXN09ucDg0cjdRTGFQNHN1aXc1enRQaklETjIydU50NXZLSC1OYktURk4tbTg0blZNTlU4ZlF4UVFaV3hhQ3BsWjdTbmlCeTRvd0U?oc=5",
-    "source": "L’Écho Républicain",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 31,44 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 25,25 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
    "sym": "TEP.PA",
@@ -792,38 +277,38 @@
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5533709035387255,
-   "expPct": 1.8727390911818853,
-   "start": "Acheter si le cours depasse 65,00 en seance (plus haut d'hier)",
-   "zoneLo": 65,
-   "zoneHi": 65.7844404979744,
-   "stop": 57.15559502025602,
-   "target": 77.19535897200994,
-   "rr": 1.5546569820784506,
-   "pTarget": 0.36425,
+   "pUp": 0.5517638666449983,
+   "expPct": 1.4730012857355312,
+   "start": "Acheter si le cours depasse 64,92 en seance (plus haut d'hier)",
+   "zoneLo": 64.9211234962909,
+   "zoneHi": 65.64449306963627,
+   "stop": 57.68742776283729,
+   "target": 77.38793889201499,
+   "rr": 1.7234365191874053,
+   "pTarget": 0.34025,
    "holdDays": 63,
-   "reviewDate": "2027-03-05T08:00:00.000Z",
-   "validUntil": "2026-12-08T08:00:00.000Z",
+   "reviewDate": "2027-03-09T08:00:00.000Z",
+   "validUntil": "2026-12-10T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.4439697405158038,
-   "price": 64.63999938964844,
-   "chg": 0.9054040792370932,
-   "sizePct": 8.286160667105364,
-   "riskPct": 12.068315353452274,
-   "gainPct": 18.76209072616914,
+   "expectancy": 0.19154123570254672,
+   "price": 64.68000030517578,
+   "chg": -0.5229104205542567,
+   "sizePct": 8.974820878358306,
+   "riskPct": 11.142283657285896,
+   "gainPct": 19.203018562111517,
    "perf": {
-    "w1": -3.9809868052952946,
-    "m1": -21.24756585325499,
-    "m3": -9.518480990163802,
-    "ytd": 4.527812467903702
+    "w1": -4.854373181523575,
+    "m1": -21.333009797025817,
+    "m3": -7.228916849230826,
+    "ytd": 4.592497001261808
    },
    "support": 63.15999984741211,
-   "resistance": 82.4000015258789,
-   "sma50": 72.71880065917969,
-   "sma200": 62.76605007171631,
-   "rsi": 36.62281889152008,
-   "vol": 60.07904357989939,
-   "rs63": -8.689291502588038,
+   "resistance": 73.68000030517578,
+   "sma50": 72.4076007080078,
+   "sma200": 62.903450050354,
+   "rsi": 37.12870136085192,
+   "vol": 58.908651262835136,
+   "rs63": -8.146299934853795,
    "pros": [
     "Croisement SMA 50 / 200",
     "SMA 200",
@@ -835,53 +320,53 @@
    ],
    "why": [
     "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,87 %."
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,47 %."
    ],
    "day": {
     "ref": {
-     "high": 65,
-     "low": 64,
-     "close": 64.64
+     "high": 64.62,
+     "low": 63.7,
+     "close": 64.68
     },
-    "pivot": 64.55,
-    "r1": 65.09,
-    "r2": 65.55,
-    "s1": 64.09,
-    "s2": 63.55,
-    "atr": 2.61,
+    "pivot": 64.33,
+    "r1": 64.97,
+    "r2": 65.25,
+    "s1": 64.05,
+    "s2": 63.41,
+    "atr": 2.41,
     "range": {
-     "lo": 62.68,
-     "hi": 66.6
+     "lo": 62.87,
+     "hi": 66.49
     },
     "up": {
-     "trigger": 65,
-     "stop": 64.55,
-     "target": 65.68,
-     "text": "Si le cours dépasse 65,00 en séance : achat possible, stop 64,55, objectif 65,68. Contre la tendance de fond : taille réduite."
+     "trigger": 64.7,
+     "stop": 64.33,
+     "target": 65.25,
+     "text": "Si le cours dépasse 64,70 en séance : achat possible, stop 64,33, objectif 65,25. Contre la tendance de fond : taille réduite."
     },
     "down": {
-     "trigger": 64.09,
-     "stop": 64.55,
+     "trigger": 63.97,
+     "stop": 64.33,
      "target": 63.41,
-     "text": "S'il passe sous 64,09 : pas d'achat, et sortie si tu détiens (objectif bas 63,41, invalidé au-dessus de 64,55)."
+     "text": "S'il passe sous 63,97 : pas d'achat, et sortie si tu détiens (objectif bas 63,41, invalidé au-dessus de 64,33)."
     },
     "trendUp": false,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 64,09 et 65,00 : rien à faire, c'est du bruit."
+    "flat": "Entre 63,97 et 64,70 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
-    "since": 1788850800,
+    "since": 1789023600,
     "gainPct": -6.32,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 8.147869,
-    "fpe": 4.798428,
-    "eps": 7.98,
+    "pe": 8.176991,
+    "fpe": 4.7733364,
+    "eps": 7.91,
     "epsFwd": 13.55027,
     "yield": 6.92,
     "rating": "2.9 - Hold",
@@ -892,6 +377,13 @@
    "earningsWarning": "Résultats prévus le 25/02/2027 (date estimée) : risque de forte variation pendant la position.",
    "news": [
     {
+     "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+     "source": "Boursorama",
+     "time": 1796281977000,
+     "tone": "neutre"
+    },
+    {
      "title": "TP gagne 0,59%",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZ2E4WkN3UFRfcDRsVm9ZZW1ZSjdtbkh0U2hEaDNUUVctTjF1VWQzWnlmaVplSmdLZXdxSnRuRTZtd2JsS2NaOGZfNFFTU3RMRkVFQ1JrckxLTEtwNFJpZVVlZVhnNVd4SmhLUTl6SFdfSExJZGNxbk5yNVIwNzQ?oc=5",
      "source": "Boursier.com",
@@ -899,354 +391,909 @@
      "tone": "neutre"
     }
    ],
-   "ctx": null,
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 65,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+   "ctx": {
+    "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+    "source": "Boursorama",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   },
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 64,92 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
-   "sym": "AMUN.PA",
-   "name": "Amundi",
-   "h": "3M",
-   "action": "ATTENDRE_REPLI",
-   "actionLabel": "Attendre un repli",
-   "pUp": 0.5533709035387255,
-   "expPct": 0.7887416279464876,
-   "start": "Ordre limite entre 93,17 et 94,50",
-   "zoneLo": 93.1674750443367,
-   "zoneHi": 94.49928195621483,
-   "stop": 88.50615085276321,
-   "target": 102.40448316852667,
-   "rr": 1.6089240474363882,
-   "pTarget": 0.3355,
-   "holdDays": 63,
-   "reviewDate": "2027-03-05T08:00:00.000Z",
-   "validUntil": "2026-12-15T08:00:00.000Z",
-   "cur": "EUR",
-   "expectancy": 0.11709929763909538,
-   "price": 96.3499984741211,
-   "chg": 1.0487677147382524,
-   "sizePct": 17.613923171481066,
-   "riskPct": 5.677326909311795,
-   "gainPct": 9.134387789549454,
-   "perf": {
-    "w1": 5.243031417103938,
-    "m1": 3.6021488969044,
-    "m3": -0.6701046658545429,
-    "ytd": 36.47308860699032
-   },
-   "support": 90,
-   "resistance": 98.30000305175781,
-   "sma50": 91.49600006103516,
-   "sma200": 86.5145000076294,
-   "rsi": 59.992390456833405,
-   "vol": 21.388746849073005,
-   "rs63": null,
-   "pros": [
-    "Position dans le range 52 sem. (%)",
-    "Negative Volume Index",
-    "Croisement SMA 50 / 200"
-   ],
-   "cons": [
-    "Momentum 6 mois (%)",
-    "Ease of Movement"
-   ],
-   "why": [
-    "Le cours est etire (1,5 ATR au-dessus de l'EMA 20) : mieux vaut attendre un repli.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,79 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 96.5,
-     "low": 95.35,
-     "close": 96.35
-    },
-    "pivot": 96.07,
-    "r1": 96.78,
-    "r2": 97.22,
-    "s1": 95.63,
-    "s2": 94.92,
-    "atr": 1.78,
-    "range": {
-     "lo": 95.02,
-     "hi": 97.68
-    },
-    "up": {
-     "trigger": 96.5,
-     "stop": 96.07,
-     "target": 97.22,
-     "text": "Si le cours dépasse 96,50 en séance : achat possible, stop 96,07, objectif 97,22."
-    },
-    "down": {
-     "trigger": 95.63,
-     "stop": 96.07,
-     "target": 94.92,
-     "text": "S'il passe sous 95,63 : pas d'achat, et sortie si tu détiens (objectif bas 94,92, invalidé au-dessus de 96,07). Contre la tendance de fond : souvent un simple repli."
-    },
-    "trendUp": true,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 95,63 et 96,50 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1788850800,
-    "gainPct": -0.26,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": 14.962006,
-    "fpe": 11.937225,
-    "eps": 6.58,
-    "epsFwd": 8.24731,
-    "yield": 4.32,
-    "rating": null,
-    "target": null,
-    "hi52": 99,
-    "lo52": 66.6
-   },
-   "earningsWarning": "Résultats prévus le 02/02/2027 : risque de forte variation pendant la position.",
-   "news": [
-    {
-     "title": "VINCI Cours Action DG, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oX1NuMnp3Q1Ezd2xRVlIzdFlYNm1xSS1JYVB4YWhHSlBKSUpGZ0stcTF3MEhfWnpVTW52TjhLSlpfYWsxRVdIUzFZSlFIa2Jz?oc=5",
-     "source": "Boursorama",
-     "time": 1796275378000,
-     "tone": "neutre"
-    },
-    {
-     "title": "AIRBUS Cours Action AIR, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84SlphRllEQkxmMkZGLUlPN01neURBczhoN29RNzBuTDhjVHNzT2N0bTlVUlRsdjJmT213R0RnTks4X3Z0dlNEcVh1VXNxZ0hiWnc?oc=5",
-     "source": "Boursorama",
-     "time": 1796275233000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": null,
-   "summary": "3 mois · 55 % de chances de hausse. Ordre limite entre 93,17 et 94,50. Le cours est etire (1,5 ATR au-dessus de l'EMA 20) : mieux vaut attendre un repli."
-  },
-  {
-   "sym": "COFA.PA",
-   "name": "Coface",
-   "h": "3M",
-   "action": "ENTRER",
-   "actionLabel": "Entrer",
-   "pUp": 0.5533709035387255,
-   "expPct": 0.6254407537734652,
-   "start": "Des la prochaine seance",
-   "zoneLo": 15.793403265197036,
-   "zoneHi": 15.956638480298139,
-   "stop": 15.210420354121664,
-   "target": 17.562943187553863,
-   "rr": 2.362766999311542,
-   "pTarget": 0.296,
-   "holdDays": 63,
-   "reviewDate": "2027-02-26T08:00:00.000Z",
-   "validUntil": "2026-12-03T08:00:00.000Z",
-   "cur": "EUR",
-   "expectancy": 0.10283064465860697,
-   "price": 15.90999984741211,
-   "chg": 0.3152597214200581,
-   "sizePct": 22.742233012834678,
-   "riskPct": 4.397105593965402,
-   "gainPct": 10.38933598990963,
-   "perf": {
-    "w1": 0.06289452277836727,
-    "m1": 1.1443122086079338,
-    "m3": -1.6687296209586755,
-    "ytd": 1.3375798770586256
-   },
-   "support": 15.5,
-   "resistance": 16.280000686645508,
-   "sma50": 15.857599983215332,
-   "sma200": 15.678550009727479,
-   "rsi": 51.66390618660581,
-   "vol": 13.274294123721099,
-   "rs63": null,
-   "pros": [
-    "Negative Volume Index",
-    "Croisement SMA 50 / 200",
-    "SMA 200"
-   ],
-   "cons": [
-    "Momentum 6 mois (%)",
-    "Ease of Movement"
-   ],
-   "why": [
-    "Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,63 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 16.04,
-     "low": 15.85,
-     "close": 15.91
-    },
-    "pivot": 15.93,
-    "r1": 16.02,
-    "r2": 16.12,
-    "s1": 15.83,
-    "s2": 15.74,
-    "atr": 0.23,
-    "range": {
-     "lo": 15.74,
-     "hi": 16.08
-    },
-    "up": {
-     "trigger": 16.02,
-     "stop": 15.93,
-     "target": 16.14,
-     "text": "Si le cours dépasse 16,02 en séance : achat possible, stop 15,93, objectif 16,14."
-    },
-    "down": {
-     "trigger": 15.85,
-     "stop": 15.93,
-     "target": 15.73,
-     "text": "S'il passe sous 15,85 : pas d'achat, et sortie si tu détiens (objectif bas 15,73, invalidé au-dessus de 15,93). Contre la tendance de fond : souvent un simple repli."
-    },
-    "trendUp": true,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 15,85 et 16,02 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1788850800,
-    "gainPct": -1.43,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": 11.911111,
-    "fpe": 9.763028,
-    "eps": 1.35,
-    "epsFwd": 1.64703,
-    "yield": 7.77,
-    "rating": "2.0 - Buy",
-    "target": null,
-    "hi52": 17.62,
-    "lo52": 14.19
-   },
-   "earningsWarning": "Résultats prévus le 18/02/2027 : risque de forte variation pendant la position.",
-   "news": [],
-   "ctx": null,
-   "summary": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies."
-  },
-  {
-   "sym": "PLX.PA",
-   "name": "Pluxee",
+   "sym": "COV.PA",
+   "name": "Covivio",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5533709035387255,
-   "expPct": 1.4432177408112201,
-   "start": "Acheter si le cours depasse 12,57 en seance (plus haut d'hier)",
-   "zoneLo": 12.569999694824219,
-   "zoneHi": 12.681065454895387,
-   "stop": 11.459342094112538,
-   "target": 14.87340498404391,
-   "rr": 2.073911246583761,
-   "pTarget": 0.317,
+   "pUp": 0.5517638666449983,
+   "expPct": 0.6206146994545136,
+   "start": "Acheter si le cours depasse 44,02 en seance (plus haut d'hier)",
+   "zoneLo": 44.02000045776367,
+   "zoneHi": 44.30385465092823,
+   "stop": 41.1814585261181,
+   "target": 48.27781335523203,
+   "rr": 1.4999999999999987,
+   "pTarget": 0.2835,
    "holdDays": 63,
-   "reviewDate": "2027-03-05T08:00:00.000Z",
-   "validUntil": "2026-12-08T08:00:00.000Z",
+   "reviewDate": "2027-03-09T08:00:00.000Z",
+   "validUntil": "2026-12-10T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.27326002229882534,
-   "price": 12.25,
-   "chg": -1.9215354324756628,
-   "sizePct": 11.31761911751172,
-   "riskPct": 8.835780649772026,
-   "gainPct": 18.324624861909374,
+   "expectancy": 0.03980462432975035,
+   "price": 43.81999969482422,
+   "chg": 0.13711466086023805,
+   "sizePct": 15.507962016345553,
+   "riskPct": 6.448300550039971,
+   "gainPct": 9.672450825059947,
    "perf": {
-    "w1": -0.8899648845687502,
-    "m1": 4.166664639297846,
-    "m3": -21.924790773635337,
-    "ytd": -8.650259959816243
+    "w1": -0.04562148196637361,
+    "m1": -3.8191431650984375,
+    "m3": -10.168100058620277,
+    "ytd": -22.64784022149351
    },
-   "support": 11.369999885559082,
-   "resistance": 12.770000457763672,
-   "sma50": 13.442800025939942,
-   "sma200": 12.795524983406066,
-   "rsi": 42.63622808022281,
-   "vol": 59.50955831423078,
+   "support": 40.400001525878906,
+   "resistance": 46.099998474121094,
+   "sma50": 44.02240013122559,
+   "sma200": 51.22595006942749,
+   "rsi": 48.929480115874924,
+   "vol": 18.423296820839898,
    "rs63": null,
    "pros": [
-    "Croisement SMA 50 / 200",
+    "Negative Volume Index",
     "Chaikin Money Flow",
     "ADX (14) directionnel"
    ],
    "cons": [
-    "Negative Volume Index",
+    "Croisement SMA 50 / 200",
     "SMA 200"
    ],
    "why": [
     "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,44 %."
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,62 %."
    ],
    "day": {
     "ref": {
-     "high": 12.57,
-     "low": 12.25,
-     "close": 12.25
+     "high": 44.02,
+     "low": 43.62,
+     "close": 43.82
     },
-    "pivot": 12.36,
-    "r1": 12.46,
-    "r2": 12.68,
-    "s1": 12.14,
-    "s2": 12.04,
-    "atr": 0.37,
+    "pivot": 43.82,
+    "r1": 44.02,
+    "r2": 44.22,
+    "s1": 43.62,
+    "s2": 43.42,
+    "atr": 0.95,
     "range": {
-     "lo": 11.97,
-     "hi": 12.53
+     "lo": 43.11,
+     "hi": 44.53
     },
     "up": {
-     "trigger": 12.46,
-     "stop": 12.36,
-     "target": 12.68,
-     "text": "Si le cours dépasse 12,46 en séance : achat possible, stop 12,36, objectif 12,68. Contre la tendance de fond : taille réduite."
+     "trigger": 44.02,
+     "stop": 43.82,
+     "target": 44.32,
+     "text": "Si le cours dépasse 44,02 en séance : achat possible, stop 43,82, objectif 44,32. Contre la tendance de fond : taille réduite."
     },
     "down": {
-     "trigger": 12.25,
-     "stop": 12.36,
-     "target": 12.04,
-     "text": "S'il passe sous 12,25 : pas d'achat, et sortie si tu détiens (objectif bas 12,04, invalidé au-dessus de 12,36)."
+     "trigger": 43.62,
+     "stop": 43.82,
+     "target": 43.32,
+     "text": "S'il passe sous 43,62 : pas d'achat, et sortie si tu détiens (objectif bas 43,32, invalidé au-dessus de 43,82)."
     },
     "trendUp": false,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 12,25 et 12,46 : rien à faire, c'est du bruit."
+    "flat": "Entre 43,62 et 44,02 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
-    "since": 1788850800,
-    "gainPct": -18.93,
+    "since": 1789023600,
+    "gainPct": -8.36,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 10.190083,
-    "fpe": 8.154816,
-    "eps": 1.21,
-    "epsFwd": 1.51199,
-    "yield": 5.27,
-    "rating": "2.8 - Hold",
+    "pe": 7.4523807,
+    "fpe": 8.734373,
+    "eps": 5.88,
+    "epsFwd": 5.01696,
+    "yield": 8.57,
+    "rating": "2.3 - Buy",
     "target": null,
-    "hi52": 16.37,
-    "lo52": 9.905
+    "hi52": 62.8,
+    "lo52": 40.4
    },
+   "earningsWarning": "Résultats prévus le 17/02/2027 : risque de forte variation pendant la position.",
    "news": [
     {
-     "title": "SODEXO Cours Action SW, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUN2E1bkNnSFpOUS1Ud2VPUU81QWFPX0lDY3RRVUhNeG9IUEg2NWJ0aUNVQnFxRkxfVmduWEtjSHJsRnpGMzJHaDZkWHM0alBD?oc=5",
+     "title": "MERCIALYS Cours Action MERY, Cotation Bourse Euronext Paris",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CblFJejdKd2d5czlqQlFhQldEM3NLUDdKelg1dklxNjhyMHdSNXNkTGNsZXUtekI3MlQzUnpKaGViT0JnZFR1ejNXX1Jvcjh3SFg0?oc=5",
      "source": "Boursorama",
-     "time": 1796270515000,
+     "time": 1796282950000,
+     "tone": "neutre"
+    },
+    {
+     "title": "Covivio conserve la note A du CDP sur le climat pour la deuxième année consécutive",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZENISUFJblN3Z3ZVdEJ4NXYzbG90Q1J3MDNGaTlvak11VDZtdlJfOC1GZjRIc2tlSnJ4Z09Uc0ZiZ3dwSENheFJWMzkta1JzN0R1M0R3eVBHcHZLU2oxSWdzRWZORHB0R3VzVUdZeFZCNncyT1M3OURtWUNTemFoSmYtZnc4VGt1RUsyTXlyWnhLOUVNVFFLWGxib1g5bGtkYW9nQzJ0clZGRFZqYnV4TjNDa1RIel9YWVYwaF9jNlN2NlRRLTBQWmo0S2IydXEtM21n?oc=5",
+     "source": "Idéal Investisseur",
+     "time": 1796215860000,
+     "tone": "neutre"
+    }
+   ],
+   "ctx": {
+    "title": "Covivio conserve la note A du CDP sur le climat pour la deuxième année consécutive",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZENISUFJblN3Z3ZVdEJ4NXYzbG90Q1J3MDNGaTlvak11VDZtdlJfOC1GZjRIc2tlSnJ4Z09Uc0ZiZ3dwSENheFJWMzkta1JzN0R1M0R3eVBHcHZLU2oxSWdzRWZORHB0R3VzVUdZeFZCNncyT1M3OURtWUNTemFoSmYtZnc4VGt1RUsyTXlyWnhLOUVNVFFLWGxib1g5bGtkYW9nQzJ0clZGRFZqYnV4TjNDa1RIel9YWVYwaF9jNlN2NlRRLTBQWmo0S2IydXEtM21n?oc=5",
+    "source": "Idéal Investisseur",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   },
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 44,02 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+  },
+  {
+   "sym": "IPS.PA",
+   "name": "Ipsos",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
+   "pUp": 0.5517638666449983,
+   "expPct": 0.3398660746327664,
+   "start": "Acheter si le cours depasse 35,10 en seance (plus haut d'hier)",
+   "zoneLo": 35.099998474121094,
+   "zoneHi": 35.32438222808827,
+   "stop": 32.85616093444931,
+   "target": 38.522500463869996,
+   "rr": 1.5252895671981368,
+   "pTarget": 0.351,
+   "holdDays": 63,
+   "reviewDate": "2027-03-09T08:00:00.000Z",
+   "validUntil": "2026-12-10T08:00:00.000Z",
+   "cur": "EUR",
+   "expectancy": 0.002039395197437177,
+   "price": 34.65999984741211,
+   "chg": -1.2535573955463009,
+   "sizePct": 15.642843055052632,
+   "riskPct": 6.392699821130024,
+   "gainPct": 9.750718343399022,
+   "perf": {
+    "w1": -1.3097924215909718,
+    "m1": -5.661409188976085,
+    "m3": -4.3070163465354305,
+    "ytd": 1.167546834430211
+   },
+   "support": 33.400001525878906,
+   "resistance": 36.5,
+   "sma50": 35.50959976196289,
+   "sma200": 36.291800041198734,
+   "rsi": 46.08299651481543,
+   "vol": 28.054562247839687,
+   "rs63": null,
+   "pros": [
+    "Negative Volume Index",
+    "Vortex (14)",
+    "Momentum 6 mois (%)"
+   ],
+   "cons": [
+    "Croisement SMA 50 / 200",
+    "SMA 200"
+   ],
+   "why": [
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,34 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 35.1,
+     "low": 34.6,
+     "close": 34.66
+    },
+    "pivot": 34.79,
+    "r1": 34.97,
+    "r2": 35.29,
+    "s1": 34.47,
+    "s2": 34.29,
+    "atr": 0.75,
+    "range": {
+     "lo": 34.1,
+     "hi": 35.22
+    },
+    "up": {
+     "trigger": 34.97,
+     "stop": 34.79,
+     "target": 35.29,
+     "text": "Si le cours dépasse 34,97 en séance : achat possible, stop 34,79, objectif 35,29. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 34.6,
+     "stop": 34.79,
+     "target": 34.29,
+     "text": "S'il passe sous 34,60 : pas d'achat, et sortie si tu détiens (objectif bas 34,29, invalidé au-dessus de 34,79)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [],
+    "flat": "Entre 34,60 et 34,97 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1789023600,
+    "gainPct": -3.45,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 8.665,
+    "fpe": 6.2131953,
+    "eps": 4,
+    "epsFwd": 5.57845,
+    "yield": 5.7,
+    "rating": null,
+    "target": null,
+    "hi52": 42.98,
+    "lo52": 29.1
+   },
+   "earningsWarning": "Résultats prévus le 10/02/2027 (date estimée) : risque de forte variation pendant la position.",
+   "news": [
+    {
+     "title": "IPSOS Cours Action IPS, Cotation Bourse Euronext Paris",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aQURMMksxWjNmbGRJOGZmamIxZ0xwa2o1bEtGTmdUWjkwSkRJdU1VOXl5dHJ6T3pRU2hZc0w2b3k3R1l5V1BLSmZMRG9tWlZ6aEE?oc=5",
+     "source": "Boursorama",
+     "time": 1796270399000,
+     "tone": "neutre"
+    },
+    {
+     "title": "Groupe ADP relevé deconserver",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXZHbFdvMXpCSE1qNEN2WFdXUS1KN2xPYnhRV2VnckNLaE5xbkNyblhkSF9kVGhzZ1VtTkkzcWZ5X3pIMFlIZ2dyQVRGa1R1MHNaaV9VMUR5VV90cUw1ejJVMG5xLWluT3Q4TG5KOXgzLVhzWk5hbEtxSWg3RlBoaHhuUGNDZDhUSjFzUE03ZnZlQldBZEgyU2NMdw?oc=5",
+     "source": "ABC Bourse",
+     "time": 1796204332000,
+     "tone": "neutre"
+    }
+   ],
+   "ctx": {
+    "title": "IPSOS Cours Action IPS, Cotation Bourse Euronext Paris",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aQURMMksxWjNmbGRJOGZmamIxZ0xwa2o1bEtGTmdUWjkwSkRJdU1VOXl5dHJ6T3pRU2hZc0w2b3k3R1l5V1BLSmZMRG9tWlZ6aEE?oc=5",
+    "source": "Boursorama",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   },
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 35,10 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+  },
+  {
+   "sym": "JPM",
+   "name": "JPMorgan",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
+   "pUp": 0.5517638666449983,
+   "expPct": 0.7693408881038089,
+   "start": "Acheter si le cours depasse 329,91 en seance (plus haut d'hier)",
+   "zoneLo": 329.9100036621094,
+   "zoneHi": 332.12888796217726,
+   "stop": 307.7211606614306,
+   "target": 363.1932681631275,
+   "rr": 1.4999999999999987,
+   "pTarget": 0.3325,
+   "holdDays": 63,
+   "reviewDate": "2027-03-08T14:30:00.000Z",
+   "validUntil": "2026-12-09T14:30:00.000Z",
+   "cur": "USD",
+   "expectancy": 0.21020092109668959,
+   "price": 325.1000061035156,
+   "chg": 0.30545826932151243,
+   "sizePct": 14.868283292284188,
+   "riskPct": 6.7257260326681045,
+   "gainPct": 10.088589049002149,
+   "perf": {
+    "w1": 2.522863401455888,
+    "m1": -4.545182065613062,
+    "m3": -8.736172873658067,
+    "ytd": 0.8938007795611158
+   },
+   "support": 309.17999267578125,
+   "resistance": 359.79998779296875,
+   "sma50": 333.39859802246093,
+   "sma200": 325.49010009765624,
+   "rsi": 45.649744699407684,
+   "vol": 27.437992790861365,
+   "rs63": -5.2751819695887825,
+   "pros": [
+    "Negative Volume Index",
+    "Croisement SMA 50 / 200",
+    "ADX (14) directionnel"
+   ],
+   "cons": [
+    "Chaikin Money Flow",
+    "Momentum 6 mois (%)"
+   ],
+   "why": [
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,77 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 329.91,
+     "low": 324.72,
+     "close": 325.1
+    },
+    "pivot": 326.58,
+    "r1": 328.43,
+    "r2": 331.77,
+    "s1": 323.24,
+    "s2": 321.39,
+    "atr": 7.4,
+    "range": {
+     "lo": 319.55,
+     "hi": 330.65
+    },
+    "up": {
+     "trigger": 328.43,
+     "stop": 326.58,
+     "target": 331.77,
+     "text": "Si le cours dépasse 328,43 en séance : achat possible, stop 326,58, objectif 331,77. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 324.72,
+     "stop": 326.58,
+     "target": 321.39,
+     "text": "S'il passe sous 324,72 : pas d'achat, et sortie si tu détiens (objectif bas 321,39, invalidé au-dessus de 326,58)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [],
+    "flat": "Entre 324,72 et 328,43 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1788874200,
+    "gainPct": -8.04,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 13.636745,
+    "fpe": 12.659475,
+    "eps": 23.84,
+    "epsFwd": 25.68037,
+    "yield": 2.03,
+    "rating": "2.0 - Buy",
+    "target": null,
+    "hi52": 366.5,
+    "lo52": 279.1
+   },
+   "earningsWarning": "Résultats prévus le 14/01/2027 : risque de forte variation pendant la position.",
+   "news": [
+    {
+     "title": "Les contrats à terme sur le Dow Jones augmentent de 327 points alors que les actions de la santé et financières progressent.",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83VnNkOUJWa1BNSmhqNHczRW90YVNOWEVsSkJBSGtadnZKVXJsekNaQl9GMnBLZHJJRnJta2Zka0NWYlltUkstQnVhTUNhYU92WGFpY3FpN1V0dDhQamZObG80M2JULTZ1czlETHFTYm95WnJDcXZN?oc=5",
+     "source": "Quartz en Français",
+     "time": 1796231578000,
+     "tone": "positif"
+    },
+    {
+     "title": "A $28 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVV1dFozUlE0ZGhpaUdqcXNQSGVjTS1KUUFHa2dXYlZ5cDJCT1hZSktvNENJMnNRZkN1ZU9oQkNSSlpJRzJabG1MY25fRjgyamdmSER2cWtUZFBuNVBPMy1KV2lEWXEtQXdoT3VqaDdMVDhsYmhubGs2VVk1bU5ocnp6QldPQVZrTFNvemRORERSWW0x?oc=5",
+     "source": "TIKR.com",
+     "time": 1796226300000,
      "tone": "neutre"
     }
    ],
    "ctx": null,
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 12,57 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 329,91 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+  },
+  {
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
+   "h": "3M",
+   "action": "ENTRER",
+   "actionLabel": "Entrer",
+   "pUp": 0.5517638666449983,
+   "expPct": 0.736347915370339,
+   "start": "Des la prochaine seance",
+   "zoneLo": 264.2951847326403,
+   "zoneHi": 268.8239243979595,
+   "stop": 248.1211144993573,
+   "target": 296.64332519920623,
+   "rr": 1.5,
+   "pTarget": 0.32775,
+   "holdDays": 63,
+   "reviewDate": "2027-03-01T14:30:00.000Z",
+   "validUntil": "2026-12-04T14:30:00.000Z",
+   "cur": "USD",
+   "expectancy": 0.10969786506997536,
+   "price": 267.5299987792969,
+   "chg": 0.6470792056359587,
+   "sizePct": 13.783893753017413,
+   "riskPct": 7.254844080476835,
+   "gainPct": 10.882266120715252,
+   "perf": {
+    "w1": -3.2301211574161104,
+    "m1": -1.1198990266995001,
+    "m3": -2.7905936972622003,
+    "ytd": 29.27277251722098
+   },
+   "support": 264.67999267578125,
+   "resistance": 290.25,
+   "sma50": 267.8398010253906,
+   "sma200": 251.88295013427734,
+   "rsi": 45.331504670360246,
+   "vol": 25.853806083205672,
+   "rs63": 0.6703972068070829,
+   "pros": [
+    "Negative Volume Index",
+    "Croisement SMA 50 / 200",
+    "SMA 200"
+   ],
+   "cons": [
+    "Chaikin Money Flow",
+    "Momentum 6 mois (%)"
+   ],
+   "why": [
+    "Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,74 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 271.07,
+     "low": 266.8,
+     "close": 267.53
+    },
+    "pivot": 268.47,
+    "r1": 270.13,
+    "r2": 272.74,
+    "s1": 265.86,
+    "s2": 264.2,
+    "atr": 6.47,
+    "range": {
+     "lo": 262.68,
+     "hi": 272.38
+    },
+    "up": {
+     "trigger": 270.13,
+     "stop": 268.47,
+     "target": 272.74,
+     "text": "Si le cours dépasse 270,13 en séance : achat possible, stop 268,47, objectif 272,74. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 266.8,
+     "stop": 268.47,
+     "target": 264.2,
+     "text": "S'il passe sous 266,80 : pas d'achat, et sortie si tu détiens (objectif bas 264,20, invalidé au-dessus de 268,47)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [
+     {
+      "kind": "news",
+      "level": "mid",
+      "title": "Actualité chargée (2 articles, tonalité plutôt positive)",
+      "rules": [
+       "Une grosse actu crée un écart à l'ouverture : regarde où le cours se situe à 10 h.",
+       "Au-dessus de 270,13 → le marché valide la nouvelle : achat possible, stop 268,47.",
+       "Sous 266,80 → le marché la sanctionne : pas d'achat."
+      ]
+     }
+    ],
+    "flat": "Entre 266,80 et 270,13 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1788874200,
+    "gainPct": -0.59,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 40.596355,
+    "fpe": 23.132708,
+    "eps": 6.59,
+    "epsFwd": 11.56501,
+    "yield": 2,
+    "rating": "2.0 - Buy",
+    "target": null,
+    "hi52": 290.25,
+    "lo52": 199.91
+   },
+   "earningsWarning": "Résultats prévus le 26/01/2027 : risque de forte variation pendant la position.",
+   "news": [
+    {
+     "title": "Nanobiotix grimpe, son traitement avec J&J mis sur la \"voie rapide\" par la FDA",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS1BUc0t4clFha2t1ekY3YmhpRXA2N1l5NEozOGF3SzdwOUV2Z2h3RXJNZjAtX2o2aTdrU19WTF9DQWRWemh6cXQ0TlFkNzZQVktYek5tamE0WEt5UHhUQnA0dDFpTnJKQmhuRlhGZXZJcnNJTVdlV0xYbjFTVkRXSUkxZjlHT3M5MmNjaE1PLU8xdEljVjBScU5vT3NFUjZJZmE3NzZOT0lBaFBmQkY2aHRuMFE3d05kQkpSVVRsb0RhTktVN2lkVVdTeFVuN1dCcG9ZSzcwX2k0R3pkcFQtSVF6dkNOSDJO0gHuAUFVX3lxTE1NeG1lbFE4Tk5Tb2RoRFJFV25yVVRuNlZUbHlrS19objdLWjFXUmoxMjRGWHpfZmhKd0hBQjhGOVl2TmhlRUtXUVpTWjZTaTl5VkRlV3BZRHVTSVRLT0kzaTAtUWlFajBMNVl3VUVNYVBZeDhyRkhJQ19hRU9xNTZKdXJVREl2TUNGZ182aXpHQ2NoQVUxX29vWHQ3TDZ3MVBYZGRRZnI0QklCWnFBSzRWS0RucWhNdXI5UU9LTkxpbDRvS1c5R1NtXzZPV2RyMmx4RVBVSTFjQk1JVDRqcVpaN1pxMmpodWtRWV83TGc?oc=5",
+     "source": "Boursorama",
+     "time": 1796288357000,
+     "tone": "positif"
+    },
+    {
+     "title": "Pourquoi l’action Nanobiotix progresse-t-elle aujourd’hui ?",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWXZzUGFCREtUZ0dtak5vVllzWW92VXFOU25fMW5vbVcybnlyVzNpeEc2Qk4yNDV2dy1ZWms4LTFaQk9tZVUzZU4tQko3dTBLWEFWR0hWVHJmUUhsZFlWRzJyN1BtMnBPYjJ2T0lQcEpoUWZoQVV1bDZWVGRuNXJvX2ZTWDFnVFl3ZTl2UEs1WmduejRhMVlMZzl2U1NIbzRpWE9hVzF4VjVFcksyTFlQMmdSZmp5QQ?oc=5",
+     "source": "Investing.com France",
+     "time": 1796287200000,
+     "tone": "positif"
+    }
+   ],
+   "ctx": null,
+   "summary": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies."
+  },
+  {
+   "sym": "AMD",
+   "name": "AMD",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
+   "pUp": 0.5517638666449983,
+   "expPct": 2.4036799036549983,
+   "start": "Acheter si le cours depasse 469,64 en seance (plus haut d'hier)",
+   "zoneLo": 469.6400146484375,
+   "zoneHi": 481.9059679425767,
+   "stop": 346.98048170704544,
+   "target": 653.6293140605255,
+   "rr": 1.4999999999999996,
+   "pTarget": 0.3415,
+   "holdDays": 63,
+   "reviewDate": "2027-03-08T14:30:00.000Z",
+   "validUntil": "2026-12-09T14:30:00.000Z",
+   "cur": "USD",
+   "expectancy": 0.8216175292804027,
+   "price": 457.75,
+   "chg": -1.2831598124639965,
+   "sizePct": 3.8288097417820444,
+   "riskPct": 26.11777725822881,
+   "gainPct": 39.176665887343205,
+   "perf": {
+    "w1": 10.762942427173595,
+    "m1": -1.9471331525140911,
+    "m3": 0.15096539734211767,
+    "ytd": 113.74205835474976
+   },
+   "support": 370.3999938964844,
+   "resistance": 594,
+   "sma50": 536.941997680664,
+   "sma200": 437.6791000366211,
+   "rsi": 46.002893062969115,
+   "vol": 120.59549996617002,
+   "rs63": 3.611956301411401,
+   "pros": [
+    "Croisement SMA 50 / 200",
+    "SMA 200",
+    "ADX (14) directionnel"
+   ],
+   "cons": [
+    "Negative Volume Index",
+    "Force relative 3 mois vs indice (%)"
+   ],
+   "why": [
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +2,40 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 469.64,
+     "low": 452.08,
+     "close": 457.75
+    },
+    "pivot": 459.82,
+    "r1": 467.57,
+    "r2": 477.38,
+    "s1": 450.01,
+    "s2": 442.26,
+    "atr": 40.89,
+    "range": {
+     "lo": 427.09,
+     "hi": 488.41
+    },
+    "up": {
+     "trigger": 467.57,
+     "stop": 459.82,
+     "target": 479.18,
+     "text": "Si le cours dépasse 467,57 en séance : achat possible, stop 459,82, objectif 479,18. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 452.08,
+     "stop": 459.82,
+     "target": 440.46,
+     "text": "S'il passe sous 452,08 : pas d'achat, et sortie si tu détiens (objectif bas 440,46, invalidé au-dessus de 459,82)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [],
+    "flat": "Entre 452,08 et 467,57 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1788874200,
+    "gainPct": -9.49,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 97.80983,
+    "fpe": 25.998241,
+    "eps": 4.68,
+    "epsFwd": 17.60696,
+    "yield": 0,
+    "rating": "1.3 - Strong Buy",
+    "target": null,
+    "hi52": 658.52,
+    "lo52": 188.22
+   },
+   "news": [
+    {
+     "title": "AMD (ADVANCED MICRO DEVICES) Cours Action AMD, Cotation Bourse NASDAQ",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZnBMU0tqbmV5ekY5bE9YS3VVQ1FYOFFFY00yZndPT3V5ek54clJ2X2J6aVhJbkJVb2dqcTZRMWxYTkJXNWo0UEFxOEJCdw?oc=5",
+     "source": "Boursorama",
+     "time": 1796275357000,
+     "tone": "neutre"
+    },
+    {
+     "title": "INTEL Cours Action INTC, Cotation Bourse NASDAQ",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RbUhNa3JqQm9FLUZFS3hhR3J4NDF2elczYm9YMVpkc01EWTJJNGVNQXY4SDZUVDVWUEJoaUNFSVpPQmtoN3VhVVBwMFl1RUE?oc=5",
+     "source": "Boursorama",
+     "time": 1796270867000,
+     "tone": "neutre"
+    }
+   ],
+   "ctx": {
+    "title": "AMD (ADVANCED MICRO DEVICES) Cours Action AMD, Cotation Bourse NASDAQ",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZnBMU0tqbmV5ekY5bE9YS3VVQ1FYOFFFY00yZndPT3V5ek54clJ2X2J6aVhJbkJVb2dqcTZRMWxYTkJXNWo0UEFxOEJCdw?oc=5",
+    "source": "Boursorama",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   },
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 469,64 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+  },
+  {
+   "sym": "CSCO",
+   "name": "Cisco",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
+   "pUp": 0.5517638666449983,
+   "expPct": 0.8714812976736264,
+   "start": "Acheter si le cours depasse 101,95 en seance (plus haut d'hier)",
+   "zoneLo": 101.94999694824219,
+   "zoneHi": 103.03770157830502,
+   "stop": 91.07295064761388,
+   "target": 118.53597989842756,
+   "rr": 1.5248609311543784,
+   "pTarget": 0.3585,
+   "holdDays": 63,
+   "reviewDate": "2027-03-08T14:30:00.000Z",
+   "validUntil": "2026-12-09T14:30:00.000Z",
+   "cur": "USD",
+   "expectancy": 0.061497548018383696,
+   "price": 101.44000244140625,
+   "chg": -0.2360325167675259,
+   "sizePct": 9.372948696775621,
+   "riskPct": 10.66900110467914,
+   "gainPct": 16.268742958968126,
+   "perf": {
+    "w1": 7.926380196789529,
+    "m1": -0.16730456443673214,
+    "m3": -7.326874392605465,
+    "ytd": 31.688957612537294
+   },
+   "support": 89.98999786376953,
+   "resistance": 105.08000183105469,
+   "sma50": 104.60719970703126,
+   "sma200": 103.23909980773925,
+   "rsi": 52.634838011292246,
+   "vol": 50.76526521564075,
+   "rs63": -3.8658834885361815,
+   "pros": [
+    "Negative Volume Index",
+    "Croisement SMA 50 / 200",
+    "Force relative 3 mois vs indice (%)"
+   ],
+   "cons": [
+    "SMA 200",
+    "ADX (14) directionnel"
+   ],
+   "why": [
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,87 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 101.95,
+     "low": 100.63,
+     "close": 101.44
+    },
+    "pivot": 101.34,
+    "r1": 102.05,
+    "r2": 102.66,
+    "s1": 100.73,
+    "s2": 100.02,
+    "atr": 3.63,
+    "range": {
+     "lo": 98.72,
+     "hi": 104.16
+    },
+    "up": {
+     "trigger": 101.95,
+     "stop": 101.34,
+     "target": 102.86,
+     "text": "Si le cours dépasse 101,95 en séance : achat possible, stop 101,34, objectif 102,86. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 100.73,
+     "stop": 101.34,
+     "target": 99.82,
+     "text": "S'il passe sous 100,73 : pas d'achat, et sortie si tu détiens (objectif bas 99,82, invalidé au-dessus de 101,34)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [],
+    "flat": "Entre 100,73 et 101,95 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1788874200,
+    "gainPct": -7.08,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 26.010256,
+    "fpe": 16.768745,
+    "eps": 3.9,
+    "epsFwd": 6.04935,
+    "yield": 1.66,
+    "rating": "1.8 - Buy",
+    "target": null,
+    "hi52": 130.37,
+    "lo52": 72.8
+   },
+   "earningsWarning": "Résultats prévus le 10/02/2027 : risque de forte variation pendant la position.",
+   "news": [
+    {
+     "title": "Mastercard muscle son retour aux actionnaires",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYUQwcE14eTA3VTFkVDJWc0tuRENaS3g3VGt3S3JQMEdWRWNuU0lFS1ltaVFDSUpwSU1PR3M1Tm1YT0lmM09PWXJhZ3l4UVVzS0JUam1xU25RdXlCNWJBLVdrelpJS0dVNFpSMDZWZEFVdEQ5QUpPQXJFUlFsQ1Zhamx4Wk53N1hDSEpnTWlVeXZZUTlYeko5bWM4Q3c1SkhSRUg1YkxBWE5xbHo3c3hTY3lnMVBHbTJrVjJydFJBNnQ5dk91bFI0MDhDRTF2V0pCc2JCb2toVUtZZ2hXa19NcWFzVDFrbzdNNWlfd2pxQ1hocFBOakloaXJB?oc=5",
+     "source": "Bourse Direct",
+     "time": 1796197920000,
+     "tone": "neutre"
+    },
+    {
+     "title": "Thales Alenia Space et Cisco s'allient pour le traitement de données en orbite",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNjJEa2wxWkhjc3ZtNWpzY1laaldjWFgwWURhYkhyZHJseW1tYmM4ZG9CZUNXUFRtQno1RkozbV8tQURzRHBwa2Z4UXRqajdEeXlHTnZLOTRMM1pjdEZ4R1ZXNFlRNnBVbXF1SmJPcmRKb1g2bHFyQkhBdVlnNE94cllEUFBLdk8zcXJManAteUVCR2YtVWdNNlRfa21Jdi1oMWJaSlc5MUxkRnJaMDU2U0pxMXMxOVVnVW05SnRyNjItbUtybFlweVUxMS1BcDJTQ2JBY0JpVzdnS09nOWtEQk5TYmY?oc=5",
+     "source": "Les Echos",
+     "time": 1796195640000,
+     "tone": "neutre"
+    }
+   ],
+   "ctx": {
+    "title": "Thales Alenia Space et Cisco s'allient pour le traitement de données en orbite",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNjJEa2wxWkhjc3ZtNWpzY1laaldjWFgwWURhYkhyZHJseW1tYmM4ZG9CZUNXUFRtQno1RkozbV8tQURzRHBwa2Z4UXRqajdEeXlHTnZLOTRMM1pjdEZ4R1ZXNFlRNnBVbXF1SmJPcmRKb1g2bHFyQkhBdVlnNE94cllEUFBLdk8zcXJManAteUVCR2YtVWdNNlRfa21Jdi1oMWJaSlc5MUxkRnJaMDU2U0pxMXMxOVVnVW05SnRyNjItbUtybFlweVUxMS1BcDJTQ2JBY0JpVzdnS09nOWtEQk5TYmY?oc=5",
+    "source": "Les Echos",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   },
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 101,95 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+  },
+  {
+   "sym": "GM",
+   "name": "General Motors",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
+   "pUp": 0.5517638666449983,
+   "expPct": 1.4586546954861168,
+   "start": "Acheter si le cours depasse 85,54 en seance (plus haut d'hier)",
+   "zoneLo": 85.54000091552734,
+   "zoneHi": 86.40732389904612,
+   "stop": 76.86677108033965,
+   "target": 100.47240939664378,
+   "rr": 1.7216664108836321,
+   "pTarget": 0.31975,
+   "holdDays": 63,
+   "reviewDate": "2027-03-08T14:30:00.000Z",
+   "validUntil": "2026-12-09T14:30:00.000Z",
+   "cur": "USD",
+   "expectancy": 0.04006370388370212,
+   "price": 81.86000061035156,
+   "chg": -4.391499667851351,
+   "sizePct": 9.86253132235555,
+   "riskPct": 10.139384781808344,
+   "gainPct": 17.456638205864092,
+   "perf": {
+    "w1": -0.5587938364649658,
+    "m1": -8.983768747747822,
+    "m3": -3.546603085684108,
+    "ytd": 0.6640444141094992
+   },
+   "support": 78.30999755859375,
+   "resistance": 93.69999694824219,
+   "sma50": 83.01000015258789,
+   "sma200": 80.93050010681152,
+   "rsi": 45.54700379359374,
+   "vol": 42.97665868705589,
+   "rs63": -0.08561218161482476,
+   "pros": [
+    "Negative Volume Index",
+    "Croisement SMA 50 / 200",
+    "SMA 200"
+   ],
+   "cons": [
+    "Chaikin Money Flow",
+    "Ease of Movement"
+   ],
+   "why": [
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,46 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 85.54,
+     "low": 81.72,
+     "close": 81.86
+    },
+    "pivot": 83.04,
+    "r1": 84.36,
+    "r2": 86.86,
+    "s1": 80.54,
+    "s2": 79.22,
+    "atr": 2.89,
+    "range": {
+     "lo": 79.69,
+     "hi": 84.03
+    },
+    "up": {
+     "trigger": 84.36,
+     "stop": 83.04,
+     "target": 86.86,
+     "text": "Si le cours dépasse 84,36 en séance : achat possible, stop 83,04, objectif 86,86. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 81.72,
+     "stop": 83.04,
+     "target": 79.22,
+     "text": "S'il passe sous 81,72 : pas d'achat, et sortie si tu détiens (objectif bas 79,22, invalidé au-dessus de 83,04)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [],
+    "flat": "Entre 81,72 et 84,36 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1788874200,
+    "gainPct": -4.58,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 18.478556,
+    "fpe": 5.560722,
+    "eps": 4.43,
+    "epsFwd": 14.72111,
+    "yield": 0.88,
+    "rating": "1.6 - Buy",
+    "target": null,
+    "hi52": 93.7,
+    "lo52": 70.43
+   },
+   "earningsWarning": "Résultats prévus le 27/01/2027 : risque de forte variation pendant la position.",
+   "news": [
+    {
+     "title": "VinFast : encore un milliard de dollars de perdu ce trimestre",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnExbkxtY1Nld0hmN2RialMwQVVUS3RTUHlFWnBKYTBHRXFTTXF6TmxTcjBXaWFSVDdadHR3ZDMyS3ktb0pheTlvTlZzb2lrWFlOUk9hbDhqMUtIR0hvNVhzOWZCQWZrQnZXZGtSbjJiLWt3MFAtX0ktVHpIXzJzWUdjdXByNjBSWDJ5Y3lCSWZMcGFtVUE0ZUNiVQ?oc=5",
+     "source": "Autoactu.com",
+     "time": 1796266800000,
+     "tone": "neutre"
+    },
+    {
+     "title": "Ford Sinks 5% on Deadly Carbon Monoxide Recall of 704,000 SUVs, Weaker November Sales",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMktLQndBR0lRbTF6eWpqbHgxOG16S01qVU5SVXZqR2JNOUJvWVQyZGVRa0l1YmM1d0llWkVIWlV1Q2lkZkdyNWh0MkUwdDZneDVtOXFkakk0aVR2ZWhxN3VpZ0dVRUljWl9VTDRQSGxZeXFRNUdqWm4wQlhOTy1MMUxVRnBQUVdYSTEtUkphSEVub0pfUEtHbEY2R2pWQ0MwanJ2NWpnaG1MbDI0UWh4aEtRUzdLYVp3aEh1MjRZMUZDdw?oc=5",
+     "source": "TIKR.com",
+     "time": 1796249561000,
+     "tone": "neutre"
+    }
+   ],
+   "ctx": null,
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 85,54 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   }
  ],
  "avoid": [],
@@ -1254,13 +1301,13 @@
   {
    "id": "cac",
    "label": "CAC 40",
-   "price": 8359.08984375,
-   "chg": 1.7206709752861427,
+   "price": 8382.349609375,
+   "chg": 0.27825715550109376,
    "p1S": 0.5,
-   "p1M": 0.5082183965136349,
+   "p1M": 0.5,
    "trend": "au-dessus SMA 200",
-   "w1": 4.743019958080552,
-   "m1": 4.224023543743782
+   "w1": 3.374252560713442,
+   "m1": 2.500149417980402
   },
   {
    "id": "spx",
@@ -1268,7 +1315,7 @@
    "price": 7401.259765625,
    "chg": -0.039712995461160805,
    "p1S": 0.5,
-   "p1M": 0.5196498561778031,
+   "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 2.7797170458681686,
    "m1": -1.8582774887086484
@@ -1279,7 +1326,7 @@
    "price": 27367.560546875,
    "chg": -0.5675421173602091,
    "p1S": 0.5,
-   "p1M": 0.5217674729382439,
+   "p1M": 0.5,
    "trend": "sous SMA 200",
    "w1": 4.399874680134452,
    "m1": -2.2231645601065386
@@ -1290,7 +1337,7 @@
    "price": 51257.3203125,
    "chg": 0.63215885585306,
    "p1S": 0.5,
-   "p1M": 0.5202256321403298,
+   "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 2.476316083977026,
    "m1": -1.397854011365729
@@ -1298,24 +1345,24 @@
   {
    "id": "dax",
    "label": "DAX 40",
-   "price": 25801.240234375,
-   "chg": 0.948555666597839,
+   "price": 25915.080078125,
+   "chg": 0.4412184945990827,
    "p1S": 0.5,
-   "p1M": 0.516700024611988,
+   "p1M": 0.5,
    "trend": "au-dessus SMA 200",
-   "w1": 4.449451673853733,
-   "m1": -0.24504094147070887
+   "w1": 2.7743253356649067,
+   "m1": -1.9766864678100848
   },
   {
    "id": "mib",
    "label": "FTSE MIB",
-   "price": 50428,
-   "chg": 0.9852611342518358,
+   "price": 50200.328125,
+   "chg": -0.45147908899817457,
    "p1S": 0.5,
-   "p1M": 0.5142519485968695,
+   "p1M": 0.5,
    "trend": "au-dessus SMA 200",
-   "w1": 6.728184723486219,
-   "m1": 0.9731288294421603
+   "w1": 3.801183005252051,
+   "m1": -1.6277789480903748
   },
   {
    "id": "nkx",
@@ -1323,14 +1370,14 @@
    "price": 61609.8984375,
    "chg": 1.6116179515511586,
    "p1S": 0.5,
-   "p1M": 0.5158839104441414,
+   "p1M": 0.5,
    "trend": "sous SMA 200",
    "w1": 7.149214475619048,
    "m1": -2.3334139990226044
   }
  ],
  "brief": [
-  "CAC 40 à 8 359 points : +1,7 % à la dernière séance, +4,2 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.",
+  "CAC 40 à 8 382 points : +0,3 % à la dernière séance, +2,5 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.",
   "Pas d'annonce macroéconomique majeure aujourd'hui.",
   "Pas de tendance nette des indices à 1 mois.",
   "10 opportunité(s) retenue(s), surtout sur 3 mois."
@@ -1533,14 +1580,14 @@
   {
    "sym": "^FCHI",
    "label": "CAC 40",
-   "last": 8359.08984375,
-   "chg": 1.7206709752861427,
-   "m1": 4.224023543743782
+   "last": 8384.98046875,
+   "chg": 0.30973019173083927,
+   "m1": 2.5323198107225053
   },
   {
    "sym": "^SBF120",
    "label": "SBF 120",
-   "last": 6320.75,
+   "last": 6340.35986328125,
    "chg": null,
    "m1": 0
   },
@@ -1568,30 +1615,30 @@
   {
    "sym": "^STOXX50E",
    "label": "Euro Stoxx 50",
-   "last": 6210.58984375,
-   "chg": 1.1931837483878382,
-   "m1": 1.0746055783749986
+   "last": 6222.41015625,
+   "chg": 0.19032511882741687,
+   "m1": -0.691059831327101
   },
   {
    "sym": "EURUSD=X",
    "label": "Euro / dollar",
-   "last": 1.0827198028564453,
-   "chg": -0.28800890923953437,
-   "m1": -3.3910777191027863
+   "last": 1.082602620124817,
+   "chg": -0.29880073502982496,
+   "m1": -3.401533699849324
   },
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 92.2300033569336,
-   "chg": -3.2518602901266735,
-   "m1": -10.97489892340846
+   "last": 91.55000305175781,
+   "chg": -3.9651722508049936,
+   "m1": -11.631269884017737
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3693.800048828125,
-   "chg": 0.38864108786860196,
-   "m1": -6.2582443312148905
+   "last": 3694.199951171875,
+   "chg": 0.3995094760667284,
+   "m1": -6.2480955556169615
   },
   {
    "sym": "^TNX",
@@ -1603,9 +1650,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 57143.05859375,
-   "chg": -4.157091028213422,
-   "m1": -22.74255523027737
+   "last": 54009.328125,
+   "chg": -8.253490363701733,
+   "m1": -24.296214369408343
   }
  ],
  "movers": {
@@ -1616,14 +1663,9 @@
     "chg": 8.740031897926626
    },
    {
-    "sym": "SPM.MI",
-    "name": "Saipem",
-    "chg": 7.892488686052279
-   },
-   {
-    "sym": "VK.PA",
-    "name": "Vallourec",
-    "chg": 4.488856197039359
+    "sym": "ERA.PA",
+    "name": "Eramet",
+    "chg": 4.932472805163179
    },
    {
     "sym": "8035.T",
@@ -1634,6 +1676,11 @@
     "sym": "6981.T",
     "name": "Murata",
     "chg": 4.3601059135039755
+   },
+   {
+    "sym": "UBI.PA",
+    "name": "Ubisoft",
+    "chg": 4.2999982833862305
    }
   ],
   "down": [
@@ -1653,14 +1700,14 @@
     "chg": -4.391499667851351
    },
    {
-    "sym": "TXN",
-    "name": "Texas Instruments",
-    "chg": -3.4406758971133433
+    "sym": "STLAM.MI",
+    "name": "Stellantis",
+    "chg": -4.240023987371655
    },
    {
-    "sym": "INTC",
-    "name": "Intel",
-    "chg": -3.261913792234783
+    "sym": "STLAP.PA",
+    "name": "Stellantis",
+    "chg": -4.227827928980377
    }
   ]
  },
@@ -1669,71 +1716,71 @@
    "sym": "CW8.PA",
    "label": "MSCI World",
    "issuer": "Amundi",
-   "last": 706.3,
-   "chg": 1.01,
-   "w1": 4.28,
-   "m1": -0.01,
-   "ytd": 16.13
+   "last": 709.45,
+   "chg": 0.08,
+   "w1": 3.75,
+   "m1": -0.02,
+   "ytd": 16.65
   },
   {
    "sym": "VWCE.DE",
    "label": "FTSE All-World",
    "issuer": "Vanguard",
-   "last": 169.64,
-   "chg": 1.07,
-   "w1": 4.79,
-   "m1": 0.15,
-   "ytd": 16.66
+   "last": 170.34,
+   "chg": 0.18,
+   "w1": 4.21,
+   "m1": 0.28,
+   "ytd": 17.14
   },
   {
    "sym": "ESE.PA",
    "label": "S&P 500 PEA",
    "issuer": "BNP",
-   "last": 34.57,
-   "chg": 1.02,
-   "w1": 4.33,
-   "m1": 0.04,
-   "ytd": 16.91
+   "last": 34.62,
+   "chg": -0.04,
+   "w1": 3.5,
+   "m1": -0.27,
+   "ytd": 17.06
   },
   {
    "sym": "PUST.PA",
    "label": "Nasdaq-100 PEA",
    "issuer": "Amundi",
-   "last": 101.34,
-   "chg": 1.73,
-   "w1": 6.49,
-   "m1": -0.94,
-   "ytd": 16.78
+   "last": 101.5,
+   "chg": 0.38,
+   "w1": 5.89,
+   "m1": -0.28,
+   "ytd": 16.96
   },
   {
    "sym": "CAC.PA",
    "label": "CAC 40",
    "issuer": "Amundi",
-   "last": 83.46,
-   "chg": 0.74,
-   "w1": 2.3,
-   "m1": 2.37,
-   "ytd": 3.84
+   "last": 85.25,
+   "chg": 0.32,
+   "w1": 3.46,
+   "m1": 2.71,
+   "ytd": 6.07
   },
   {
    "sym": "EXS1.DE",
    "label": "DAX",
    "issuer": "iShares",
-   "last": 210.55,
-   "chg": 0.6,
-   "w1": 2.13,
-   "m1": -1.66,
-   "ytd": 3.69
+   "last": 213.6,
+   "chg": 0.4,
+   "w1": 2.69,
+   "m1": -2.04,
+   "ytd": 5.2
   },
   {
    "sym": "PAEEM.PA",
    "label": "Émergents PEA",
    "issuer": "Amundi",
-   "last": 34.65,
-   "chg": 1.52,
-   "w1": 8.59,
-   "m1": 0.79,
-   "ytd": 20.86
+   "last": 34.58,
+   "chg": 0.79,
+   "w1": 7.72,
+   "m1": 1.41,
+   "ytd": 20.63
   },
   {
    "sym": "SPY",
@@ -1793,15 +1840,14 @@
    "k": "monde",
    "e": "🌍",
    "cur": "EUR",
-   "p": 706.3,
-   "d": 1.01,
-   "w": 4.28,
-   "m": -0.01,
-   "q": 1.6,
-   "y": 16.13,
-   "a": 16.38,
+   "p": 709.45,
+   "d": 0.08,
+   "w": 3.75,
+   "m": -0.02,
+   "q": 2.44,
+   "y": 16.65,
+   "a": 16.68,
    "h": [
-    682.5,
     687.7,
     687.6,
     691.1,
@@ -1830,14 +1876,15 @@
     688.7,
     665,
     691.2,
-    706.3
+    706.3,
+    709.5
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.45,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.52,
    "t": {
-    "st": "en cours",
-    "g": 2.11,
+    "st": "tardif",
+    "g": 3.95,
     "a": 60
    }
   },
@@ -1847,15 +1894,14 @@
    "k": "monde",
    "e": "🌍",
    "cur": "EUR",
-   "p": 41.88,
-   "d": 1.12,
-   "w": 4.48,
-   "m": 0.04,
-   "q": 1.71,
-   "y": 16.24,
-   "a": 15.15,
+   "p": 42.03,
+   "d": 0.08,
+   "w": 3.75,
+   "m": 0,
+   "q": 2.47,
+   "y": 16.69,
+   "a": 15.34,
    "h": [
-    40.43,
     40.75,
     40.74,
     40.93,
@@ -1884,14 +1930,15 @@
     40.78,
     39.38,
     40.97,
-    41.88
+    41.88,
+    42.03
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.62,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.51,
    "t": {
-    "st": "en cours",
-    "g": 2.28,
+    "st": "tardif",
+    "g": 3.97,
     "a": 60
    }
   },
@@ -1901,15 +1948,14 @@
    "k": "monde",
    "e": "🌍",
    "cur": "EUR",
-   "p": 129.99,
-   "d": 1.04,
-   "w": 4.34,
-   "m": 0.03,
-   "q": 1.65,
-   "y": 16.55,
-   "a": 17.07,
+   "p": 130.62,
+   "d": 0.08,
+   "w": 3.81,
+   "m": 0.07,
+   "q": 2.58,
+   "y": 17.12,
+   "a": 16.94,
    "h": [
-    125.4,
     126.4,
     126.5,
     127.1,
@@ -1938,14 +1984,15 @@
     126.8,
     122.3,
     127.2,
-    130
+    130,
+    130.6
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.75,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.49,
    "t": {
-    "st": "en cours",
-    "g": 2.23,
+    "st": "tardif",
+    "g": 4.13,
     "a": 60
    }
   },
@@ -1955,15 +2002,14 @@
    "k": "monde",
    "e": "🌍",
    "cur": "EUR",
-   "p": 169.64,
-   "d": 1.07,
-   "w": 4.79,
-   "m": 0.15,
-   "q": 0.94,
-   "y": 16.66,
-   "a": 17.56,
+   "p": 170.34,
+   "d": 0.18,
+   "w": 4.21,
+   "m": 0.28,
+   "q": 1.53,
+   "y": 17.14,
+   "a": 18.14,
    "h": [
-    165.3,
     166.2,
     166.3,
     167.1,
@@ -1992,14 +2038,15 @@
     165,
     158.7,
     165.5,
-    169.6
+    169.6,
+    170.3
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 0.61,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.41,
    "t": {
     "st": "en cours",
-    "g": 1.23,
+    "g": 3.07,
     "a": 60
    }
   },
@@ -2009,15 +2056,14 @@
    "k": "monde",
    "e": "🌍",
    "cur": "GBp",
-   "p": 9079,
-   "d": 1.23,
-   "w": 4.58,
-   "m": 0.19,
-   "q": -1.74,
-   "y": 11.91,
-   "a": 11.93,
+   "p": 9112,
+   "d": 0.32,
+   "w": 3.97,
+   "m": 0.39,
+   "q": -1.26,
+   "y": 12.31,
+   "a": 12.91,
    "h": [
-    9097,
     9115,
     9137,
     9184,
@@ -2046,14 +2092,15 @@
     8854,
     8517,
     8850,
-    9079
+    9079,
+    9112
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.57,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.32,
    "t": {
     "st": "frais",
-    "g": -1.51,
+    "g": 0.16,
     "a": 60
    }
   },
@@ -2102,9 +2149,9 @@
     151.6,
     153.1
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.61,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.52,
    "t": {
     "st": "frais",
     "g": -4.98,
@@ -2156,9 +2203,9 @@
     150.9,
     152.4
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.55,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.46,
    "t": {
     "st": "frais",
     "g": -5.26,
@@ -2210,9 +2257,9 @@
     198.3,
     200.6
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.3,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.24,
    "t": {
     "st": "frais",
     "g": -3.87,
@@ -2264,9 +2311,9 @@
     100.4,
     101.9
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.3,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.25,
    "t": {
     "st": "frais",
     "g": -5.48,
@@ -2318,9 +2365,9 @@
     67.03,
     68.19
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.23,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.19,
    "t": {
     "st": "frais",
     "g": -7.16,
@@ -2333,15 +2380,14 @@
    "k": "monde",
    "e": "🌍",
    "cur": "USD",
-   "p": 141.21,
-   "d": 1.04,
-   "w": 3.37,
-   "m": -2.96,
-   "q": -5,
-   "y": 7.7,
-   "a": 9.6,
+   "p": 141.32,
+   "d": -0.16,
+   "w": 2.39,
+   "m": -3.49,
+   "q": -4.55,
+   "y": 7.79,
+   "a": 8.92,
    "h": [
-    145.8,
     146,
     145.9,
     145.7,
@@ -2370,14 +2416,15 @@
     138.1,
     134,
     139.1,
-    141.2
+    141.2,
+    141.3
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.62,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.39,
    "t": {
     "st": "frais",
-    "g": -4.5,
+    "g": -3.09,
     "a": 60
    }
   },
@@ -2387,15 +2434,14 @@
    "k": "monde",
    "e": "🌍",
    "cur": "USD",
-   "p": 10.06,
-   "d": 0.83,
-   "w": 3.49,
-   "m": -2.61,
-   "q": -5.45,
-   "y": 10.77,
-   "a": 13.37,
+   "p": 10.09,
+   "d": -0.1,
+   "w": 2.17,
+   "m": -2.32,
+   "q": -5.01,
+   "y": 11.17,
+   "a": 12.26,
    "h": [
-    10.39,
     10.37,
     10.38,
     10.28,
@@ -2424,14 +2470,15 @@
     9.75,
     9.615,
     9.971,
-    10.06
+    10.06,
+    10.09
    ],
-   "p1": 0.511,
-   "p3": 0.553,
-   "x3": 0.18,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.13,
    "t": {
     "st": "frais",
-    "g": -5.42,
+    "g": -2.87,
     "a": 60
    }
   },
@@ -2480,9 +2527,9 @@
     732.9,
     738.9
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.8,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.67,
    "t": {
     "st": "frais",
     "g": -3.54,
@@ -2534,9 +2581,9 @@
     672.8,
     679.2
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 0.82,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.68,
    "t": {
     "st": "frais",
     "g": -3.54,
@@ -2549,15 +2596,14 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "EUR",
-   "p": 34.57,
-   "d": 1.02,
-   "w": 4.33,
-   "m": 0.04,
-   "q": 2.36,
-   "y": 16.91,
-   "a": 16.72,
+   "p": 34.62,
+   "d": -0.04,
+   "w": 3.5,
+   "m": -0.27,
+   "q": 3.19,
+   "y": 17.06,
+   "a": 16.53,
    "h": [
-    33.17,
     33.47,
     33.46,
     33.71,
@@ -2586,14 +2632,15 @@
     33.76,
     32.42,
     33.77,
-    34.57
+    34.57,
+    34.62
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.51,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.43,
    "t": {
-    "st": "en cours",
-    "g": 3.14,
+    "st": "tardif",
+    "g": 4.38,
     "a": 60
    }
   },
@@ -2603,15 +2650,14 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "EUR",
-   "p": 54.84,
-   "d": 1.05,
-   "w": 4.08,
-   "m": -1.97,
-   "q": -1.12,
-   "y": 13.19,
-   "a": 13.61,
+   "p": 54.68,
+   "d": -0.24,
+   "w": 2.84,
+   "m": -2.58,
+   "q": -1.14,
+   "y": 12.86,
+   "a": 12.97,
    "h": [
-    54.14,
     54.56,
     54.55,
     54.89,
@@ -2640,14 +2686,15 @@
     53.91,
     51.56,
     53.48,
-    54.84
+    54.84,
+    54.68
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.59,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.54,
    "t": {
-    "st": "frais",
-    "g": -0.42,
+    "st": "en cours",
+    "g": 1,
     "a": 60
    }
   },
@@ -2657,15 +2704,14 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "USD",
-   "p": 799.8,
-   "d": 1.02,
-   "w": 3.41,
-   "m": -2.89,
-   "q": -4.26,
-   "y": 8.3,
-   "a": 9.42,
+   "p": 797.57,
+   "d": -0.31,
+   "w": 2.08,
+   "m": -3.78,
+   "q": -3.94,
+   "y": 7.99,
+   "a": 8.8,
    "h": [
-    820.6,
     821.9,
     821.3,
     822.8,
@@ -2694,14 +2740,15 @@
     783.6,
     756.3,
     786.4,
-    799.8
+    799.8,
+    797.6
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.87,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.59,
    "t": {
     "st": "frais",
-    "g": -3.59,
+    "g": -2.8,
     "a": 60
    }
   },
@@ -2711,15 +2758,14 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "EUR",
-   "p": 735.82,
-   "d": 0.97,
-   "w": 4.34,
-   "m": 0.06,
-   "q": 2.4,
-   "y": 16.94,
-   "a": 17.02,
+   "p": 736.8,
+   "d": -0.09,
+   "w": 3.46,
+   "m": -0.22,
+   "q": 3.19,
+   "y": 17.1,
+   "a": 17.23,
    "h": [
-    705.8,
     711.6,
     711.8,
     717.3,
@@ -2748,14 +2794,15 @@
     718.7,
     690,
     719.2,
-    735.8
+    735.8,
+    736.8
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.5,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.43,
    "t": {
-    "st": "en cours",
-    "g": 3.19,
+    "st": "tardif",
+    "g": 4.39,
     "a": 60
    }
   },
@@ -2804,9 +2851,9 @@
     658.2,
     666.3
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 1.07,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.88,
    "t": {
     "st": "frais",
     "g": -7.25,
@@ -2819,15 +2866,14 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "EUR",
-   "p": 101.34,
-   "d": 1.73,
-   "w": 6.49,
-   "m": -0.94,
-   "q": -0.43,
-   "y": 16.78,
-   "a": 15.22,
+   "p": 101.5,
+   "d": 0.38,
+   "w": 5.89,
+   "m": -0.28,
+   "q": -0.47,
+   "y": 16.96,
+   "a": 14.82,
    "h": [
-    100.9,
     101.3,
     101.5,
     103.1,
@@ -2856,14 +2902,15 @@
     98.62,
     91.83,
     97.45,
-    101.3
+    101.3,
+    101.5
    ],
-   "p1": 0.511,
-   "p3": 0.553,
-   "x3": 0.81,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.85,
    "t": {
-    "st": "frais",
-    "g": -0.74,
+    "st": "en cours",
+    "g": 0.61,
     "a": 60
    }
   },
@@ -2873,15 +2920,14 @@
    "k": "usa",
    "e": "🇺🇸",
    "cur": "GBp",
-   "p": 51554,
-   "d": 1.78,
-   "w": 6.18,
-   "m": -0.94,
-   "q": -3.27,
-   "y": 11.63,
-   "a": 10.05,
+   "p": 51620,
+   "d": 0.59,
+   "w": 5.57,
+   "m": -0.17,
+   "q": -3.26,
+   "y": 11.77,
+   "a": 10.1,
    "h": [
-    52800,
     52820,
     53050,
     53830,
@@ -2910,14 +2956,15 @@
     50320,
     46890,
     49600,
-    51550
+    51550,
+    51620
    ],
-   "p1": 0.508,
-   "p3": 0.553,
-   "x3": 0.49,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.7,
    "t": {
     "st": "frais",
-    "g": -3.5,
+    "g": -2.23,
     "a": 60
    }
   },
@@ -2966,9 +3013,9 @@
     507.4,
     512.6
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.59,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.5,
    "t": {
     "st": "frais",
     "g": -2.92,
@@ -3020,9 +3067,9 @@
     273.6,
     277
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.33,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.28,
    "t": {
     "st": "frais",
     "g": -6.01,
@@ -3074,9 +3121,9 @@
     661.2,
     670.1
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.51,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.43,
    "t": {
     "st": "frais",
     "g": -2.46,
@@ -3128,9 +3175,9 @@
     361.1,
     364.5
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.79,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.66,
    "t": {
     "st": "frais",
     "g": -3.47,
@@ -3182,9 +3229,9 @@
     217.7,
     219.6
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.35,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.31,
    "t": {
     "st": "en cours",
     "g": 1.33,
@@ -3236,9 +3283,9 @@
     270.9,
     274.4
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 1.05,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.86,
    "t": {
     "st": "frais",
     "g": -7.24,
@@ -3290,9 +3337,9 @@
     83.21,
     84
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.99,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.81,
    "t": {
     "st": "frais",
     "g": -6.6,
@@ -3344,9 +3391,9 @@
     58.78,
     59.15
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 0.85,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.7,
    "t": {
     "st": "frais",
     "g": -5.92,
@@ -3359,15 +3406,14 @@
    "k": "europe",
    "e": "🇫🇷",
    "cur": "EUR",
-   "p": 83.46,
-   "d": 0.74,
-   "w": 2.3,
-   "m": 2.37,
-   "q": -0.22,
-   "y": 3.84,
-   "a": 1.51,
+   "p": 85.25,
+   "d": 0.32,
+   "w": 3.46,
+   "m": 2.71,
+   "q": 1.73,
+   "y": 6.07,
+   "a": 3.85,
    "h": [
-    81.98,
     81.99,
     82.18,
     81.58,
@@ -3396,14 +3442,15 @@
     81.7,
     81.06,
     82.84,
-    83.46
+    83.46,
+    85.25
    ],
-   "p1": 0.506,
-   "p3": 0.553,
-   "x3": 0.1,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.08,
    "t": {
-    "st": "frais",
-    "g": -0.56,
+    "st": "tardif",
+    "g": 3.99,
     "a": 60
    }
   },
@@ -3413,15 +3460,14 @@
    "k": "europe",
    "e": "🇫🇷",
    "cur": "EUR",
-   "p": 144.8,
-   "d": 0.81,
-   "w": 2.04,
-   "m": 2.64,
-   "q": -0.32,
-   "y": 0.77,
-   "a": 1.46,
+   "p": 147.64,
+   "d": 0.46,
+   "w": 3.17,
+   "m": 2.41,
+   "q": 1.36,
+   "y": 2.74,
+   "a": 3.42,
    "h": [
-    141.9,
     141.7,
     142,
     140.7,
@@ -3450,14 +3496,15 @@
     141.6,
     140.7,
     143.7,
-    144.8
+    144.8,
+    147.6
    ],
-   "p1": 0.503,
-   "p3": 0.553,
-   "x3": 0.2,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.09,
    "t": {
-    "st": "frais",
-    "g": -0.71,
+    "st": "tardif",
+    "g": 4.07,
     "a": 60
    }
   },
@@ -3467,15 +3514,14 @@
    "k": "europe",
    "e": "🇩🇪",
    "cur": "EUR",
-   "p": 210.55,
-   "d": 0.6,
-   "w": 2.13,
-   "m": -1.66,
-   "q": -1.8,
-   "y": 3.69,
-   "a": 7.23,
+   "p": 213.6,
+   "d": 0.4,
+   "w": 2.69,
+   "m": -2.04,
+   "q": -0.35,
+   "y": 5.2,
+   "a": 7.99,
    "h": [
-    209.1,
     209.7,
     210.6,
     208.6,
@@ -3504,14 +3550,15 @@
     208.8,
     203.4,
     209.8,
-    210.6
+    210.6,
+    213.6
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.6,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.37,
    "t": {
-    "st": "frais",
-    "g": -1.75,
+    "st": "en cours",
+    "g": 2.15,
     "a": 60
    }
   },
@@ -3521,15 +3568,14 @@
    "k": "europe",
    "e": "🇪🇺",
    "cur": "EUR",
-   "p": 321.3,
-   "d": 0.78,
-   "w": 2.68,
-   "m": 0.08,
-   "q": 0.37,
-   "y": 12.71,
-   "a": 15.3,
+   "p": 325.4,
+   "d": 0.23,
+   "w": 3.19,
+   "m": 0.06,
+   "q": 1.54,
+   "y": 14.15,
+   "a": 16.81,
    "h": [
-    313.5,
     313.6,
     314.1,
     313.4,
@@ -3558,14 +3604,15 @@
     315.4,
     309.6,
     318.7,
-    321.3
+    321.3,
+    325.4
    ],
-   "p1": 0.509,
-   "p3": 0.553,
-   "x3": 0.31,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.27,
    "t": {
-    "st": "frais",
-    "g": 0.33,
+    "st": "tardif",
+    "g": 3.78,
     "a": 60
    }
   },
@@ -3575,15 +3622,14 @@
    "k": "europe",
    "e": "🇪🇺",
    "cur": "EUR",
-   "p": 64.51,
-   "d": 0.81,
-   "w": 2.69,
-   "m": 0.22,
-   "q": -0.72,
-   "y": 10.09,
-   "a": 12.94,
+   "p": 65.33,
+   "d": 0.18,
+   "w": 3.24,
+   "m": 0.2,
+   "q": 0.55,
+   "y": 11.48,
+   "a": 13.72,
    "h": [
-    63.49,
     63.58,
     63.04,
     62.84,
@@ -3612,14 +3658,15 @@
     63.22,
     62.14,
     63.95,
-    64.51
+    64.51,
+    65.33
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.45,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.39,
    "t": {
-    "st": "frais",
-    "g": -0.65,
+    "st": "tardif",
+    "g": 2.9,
     "a": 60
    }
   },
@@ -3668,9 +3715,9 @@
     63.3,
     64.13
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.41,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.34,
    "t": {
     "st": "frais",
     "g": -8.98,
@@ -3722,9 +3769,9 @@
     85.46,
     86.52
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.45,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.37,
    "t": {
     "st": "frais",
     "g": -5.12,
@@ -3776,9 +3823,9 @@
     63.75,
     64.55
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.54,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.44,
    "t": {
     "st": "frais",
     "g": -8.27,
@@ -3791,15 +3838,14 @@
    "k": "europe",
    "e": "🇬🇧",
    "cur": "GBp",
-   "p": 1054.2,
-   "d": 0.92,
-   "w": 3.15,
-   "m": 0.69,
-   "q": -0.75,
-   "y": 9.05,
-   "a": 11.09,
+   "p": 1071.54,
+   "d": 0.48,
+   "w": 3.27,
+   "m": 1.74,
+   "q": 1.03,
+   "y": 10.85,
+   "a": 12.68,
    "h": [
-    1040,
     1049,
     1046,
     1035,
@@ -3828,14 +3874,15 @@
     1024,
     1018,
     1045,
-    1054
+    1054,
+    1072
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.27,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.15,
    "t": {
-    "st": "frais",
-    "g": -0.57,
+    "st": "tardif",
+    "g": 3.05,
     "a": 60
    }
   },
@@ -3884,9 +3931,9 @@
     46.64,
     47.49
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.53,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.44,
    "t": {
     "st": "frais",
     "g": -1.78,
@@ -3938,9 +3985,9 @@
     40.22,
     40.54
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.05,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.03,
    "t": {
     "st": "frais",
     "g": -6.95,
@@ -3992,9 +4039,9 @@
     42.27,
     43.08
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 0.47,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.4,
    "t": {
     "st": "frais",
     "g": -5.57,
@@ -4046,9 +4093,9 @@
     55.43,
     56.36
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.3,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.24,
    "t": {
     "st": "frais",
     "g": -8.25,
@@ -4100,9 +4147,9 @@
     57.27,
     57.78
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 0.82,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.71,
    "t": {
     "st": "frais",
     "g": -7.14,
@@ -4154,9 +4201,9 @@
     63.48,
     63.94
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.72,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.63,
    "t": {
     "st": "tardif",
     "g": 3.8,
@@ -4208,9 +4255,9 @@
     60.79,
     61.16
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.17,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.12,
    "t": {
     "st": "frais",
     "g": -11.73,
@@ -4262,9 +4309,9 @@
     51.14,
     51.37
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.36,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.29,
    "t": {
     "st": "frais",
     "g": -3.09,
@@ -4316,9 +4363,9 @@
     34.92,
     35.74
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.45,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.38,
    "t": {
     "st": "frais",
     "g": -5.57,
@@ -4370,9 +4417,9 @@
     114.8,
     117.2
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.38,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.33,
    "t": {
     "st": "frais",
     "g": -0.72,
@@ -4424,9 +4471,9 @@
     76.76,
     79.46
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.88,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.73,
    "t": {
     "st": "frais",
     "g": -8.56,
@@ -4478,9 +4525,9 @@
     40.96,
     42.16
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 1.18,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.98,
    "t": {
     "st": "frais",
     "g": -7.87,
@@ -4532,9 +4579,9 @@
     38.3,
     38.84
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.39,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.33,
    "t": {
     "st": "frais",
     "g": -13.17,
@@ -4586,9 +4633,9 @@
     26.37,
     27.43
    ],
-   "p1": 0.509,
-   "p3": 0.553,
-   "x3": 0.31,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.26,
    "t": {
     "st": "frais",
     "g": 0.33,
@@ -4640,9 +4687,9 @@
     79.5,
     80.02
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.41,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.34,
    "t": {
     "st": "frais",
     "g": -5.36,
@@ -4655,15 +4702,14 @@
    "k": "europe",
    "e": "🇪🇺",
    "cur": "EUR",
-   "p": 40.28,
-   "d": 0.91,
-   "w": 2.66,
-   "m": 0.07,
-   "q": 0.47,
-   "y": 12.56,
-   "a": 15.14,
+   "p": 40.79,
+   "d": 0.15,
+   "w": 3.28,
+   "m": 0.14,
+   "q": 1.71,
+   "y": 14,
+   "a": 16.68,
    "h": [
-    39.25,
     39.29,
     39.35,
     39.19,
@@ -4692,14 +4738,15 @@
     39.51,
     38.83,
     39.94,
-    40.28
+    40.28,
+    40.79
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.49,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.43,
    "t": {
-    "st": "frais",
-    "g": 0.4,
+    "st": "tardif",
+    "g": 3.92,
     "a": 60
    }
   },
@@ -4748,9 +4795,9 @@
     72,
     72.23
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.14,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.11,
    "t": {
     "st": "frais",
     "g": -6.47,
@@ -4763,15 +4810,14 @@
    "k": "asie",
    "e": "🌏",
    "cur": "EUR",
-   "p": 34.65,
-   "d": 1.52,
-   "w": 8.59,
-   "m": 0.79,
-   "q": -3.43,
-   "y": 20.86,
-   "a": 22.59,
+   "p": 34.58,
+   "d": 0.79,
+   "w": 7.72,
+   "m": 1.41,
+   "q": -5.6,
+   "y": 20.63,
+   "a": 21.43,
    "h": [
-    35.92,
     35.56,
     35.71,
     36.08,
@@ -4800,14 +4846,15 @@
     33.23,
     30.87,
     32.92,
-    34.65
+    34.65,
+    34.58
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 1.28,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.2,
    "t": {
     "st": "frais",
-    "g": -5.73,
+    "g": -3.72,
     "a": 60
    }
   },
@@ -4856,9 +4903,9 @@
     59.76,
     59.96
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.71,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.59,
    "t": {
     "st": "frais",
     "g": -12.89,
@@ -4910,9 +4957,9 @@
     55.04,
     55.04
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.41,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.33,
    "t": {
     "st": "frais",
     "g": -10.11,
@@ -4964,9 +5011,9 @@
     72.75,
     73.07
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.69,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.58,
    "t": {
     "st": "frais",
     "g": -12.7,
@@ -4979,15 +5026,14 @@
    "k": "asie",
    "e": "🌏",
    "cur": "EUR",
-   "p": 45.67,
-   "d": 1.34,
-   "w": 8.48,
-   "m": 0.63,
-   "q": -3.92,
-   "y": 19.09,
-   "a": 20.28,
+   "p": 45.58,
+   "d": 0.79,
+   "w": 7.51,
+   "m": 1.15,
+   "q": -5.87,
+   "y": 18.86,
+   "a": 20.74,
    "h": [
-    47.51,
     47.01,
     47.19,
     47.7,
@@ -5016,14 +5062,15 @@
     43.74,
     40.72,
     43.49,
-    45.67
+    45.67,
+    45.58
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.97,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.91,
    "t": {
     "st": "frais",
-    "g": -5.94,
+    "g": -4.07,
     "a": 60
    }
   },
@@ -5072,9 +5119,9 @@
     103.2,
     103.6
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.86,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.71,
    "t": {
     "st": "frais",
     "g": -13.3,
@@ -5126,9 +5173,9 @@
     53.16,
     54.35
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.22,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.18,
    "t": {
     "st": "frais",
     "g": -6.03,
@@ -5180,9 +5227,9 @@
     104.1,
     106.2
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.5,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.42,
    "t": {
     "st": "frais",
     "g": -10.2,
@@ -5234,9 +5281,9 @@
     104,
     103.9
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.94,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.76,
    "t": {
     "st": "frais",
     "g": -12.85,
@@ -5288,9 +5335,9 @@
     88.09,
     88.41
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.89,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.74,
    "t": {
     "st": "frais",
     "g": -13.2,
@@ -5342,9 +5389,9 @@
     31.75,
     31.28
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.54,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.45,
    "t": {
     "st": "frais",
     "g": -14.35,
@@ -5396,9 +5443,9 @@
     24.34,
     24.55
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.02,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0,
    "t": {
     "st": "frais",
     "g": -18,
@@ -5450,9 +5497,9 @@
     89.93,
     91.22
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.67,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.55,
    "t": {
     "st": "frais",
     "g": -6.88,
@@ -5504,9 +5551,9 @@
     58,
     59.37
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.37,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.3,
    "t": {
     "st": "en cours",
     "g": 1.44,
@@ -5558,9 +5605,9 @@
     144.8,
     148.3
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 1.01,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.88,
    "t": {
     "st": "frais",
     "g": -21.91,
@@ -5612,9 +5659,9 @@
     90.91,
     91.22
    ],
-   "p1": 0.523,
-   "p3": 0.553,
-   "x3": 2.35,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.96,
    "t": {
     "st": "frais",
     "g": -18.22,
@@ -5666,9 +5713,9 @@
     47.75,
     47.68
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.03,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.02,
    "t": {
     "st": "frais",
     "g": -11.62,
@@ -5720,9 +5767,9 @@
     31.78,
     31.76
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.13,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.1,
    "t": {
     "st": "frais",
     "g": -9.26,
@@ -5774,8 +5821,8 @@
     21.83,
     21.75
    ],
-   "p1": 0.513,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": -0.15,
    "t": {
     "st": "frais",
@@ -5828,9 +5875,9 @@
     30.85,
     30.78
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.25,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.2,
    "t": {
     "st": "frais",
     "g": -9.71,
@@ -5882,9 +5929,9 @@
     22.36,
     22.67
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.3,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.26,
    "t": {
     "st": "frais",
     "g": -1.13,
@@ -5936,9 +5983,9 @@
     53.43,
     52.8
    ],
-   "p1": 0.508,
-   "p3": 0.553,
-   "x3": 0.29,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.25,
    "t": {
     "st": "tardif",
     "g": 7.56,
@@ -5990,9 +6037,9 @@
     72.41,
     71.9
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.81,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.7,
    "t": {
     "st": "frais",
     "g": -0.14,
@@ -6044,9 +6091,9 @@
     28.38,
     28.44
    ],
-   "p1": 0.524,
-   "p3": 0.553,
-   "x3": 0.59,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.49,
    "t": {
     "st": "frais",
     "g": -17.01,
@@ -6098,9 +6145,9 @@
     26.47,
     26.3
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.23,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.19,
    "t": {
     "st": "frais",
     "g": -6.44,
@@ -6152,9 +6199,9 @@
     66.43,
     65.78
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.2,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.15,
    "t": {
     "st": "frais",
     "g": -12.36,
@@ -6206,9 +6253,9 @@
     10.84,
     10.94
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 1.2,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.97,
    "t": {
     "st": "frais",
     "g": -17.25,
@@ -6260,9 +6307,9 @@
     21.72,
     21.49
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.33,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.28,
    "t": {
     "st": "frais",
     "g": -11.78,
@@ -6314,9 +6361,9 @@
     16.2,
     16.11
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.14,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.08,
    "t": {
     "st": "frais",
     "g": -10.05,
@@ -6368,9 +6415,9 @@
     27.93,
     28.75
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.25,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.2,
    "t": {
     "st": "frais",
     "g": -4.17,
@@ -6422,8 +6469,8 @@
     44.21,
     44.25
    ],
-   "p1": 0.514,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": -0.05,
    "t": {
     "st": "frais",
@@ -6476,9 +6523,9 @@
     57.63,
     58.73
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 0.65,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.55,
    "t": {
     "st": "frais",
     "g": -4.49,
@@ -6530,9 +6577,9 @@
     33.27,
     32.21
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.35,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.24,
    "t": {
     "st": "frais",
     "g": -16.58,
@@ -6584,9 +6631,9 @@
     73.5,
     74.22
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.32,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.27,
    "t": {
     "st": "frais",
     "g": -3.2,
@@ -6638,9 +6685,9 @@
     35.05,
     35.08
    ],
-   "p1": 0.511,
-   "p3": 0.553,
-   "x3": 0.19,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.12,
    "t": {
     "st": "frais",
     "g": -14.61,
@@ -6692,9 +6739,9 @@
     71.06,
     70.26
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.54,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.45,
    "t": {
     "st": "frais",
     "g": -26.78,
@@ -6746,9 +6793,9 @@
     76.29,
     76.79
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 0.6,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.52,
    "t": {
     "st": "frais",
     "g": -17.7,
@@ -6800,9 +6847,9 @@
     60.57,
     61.12
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.86,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.69,
    "t": {
     "st": "frais",
     "g": -14.28,
@@ -6854,9 +6901,9 @@
     29.32,
     29.78
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.7,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.57,
    "t": {
     "st": "frais",
     "g": -26.41,
@@ -6908,9 +6955,9 @@
     35.44,
     35.71
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.3,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.25,
    "t": {
     "st": "frais",
     "g": -7.1,
@@ -6962,9 +7009,9 @@
     22.64,
     22.88
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.51,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.43,
    "t": {
     "st": "tardif",
     "g": 16.5,
@@ -7016,9 +7063,9 @@
     18.04,
     18.18
    ],
-   "p1": 0.502,
-   "p3": 0.553,
-   "x3": -0.29,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.25,
    "t": {
     "st": "tardif",
     "g": 4.54,
@@ -7070,9 +7117,9 @@
     109.9,
     111.7
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.64,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.55,
    "t": {
     "st": "frais",
     "g": -10.86,
@@ -7124,9 +7171,9 @@
     161.9,
     164.1
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 1.44,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.19,
    "t": {
     "st": "frais",
     "g": -12.67,
@@ -7178,9 +7225,9 @@
     56.87,
     57.21
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.39,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.34,
    "t": {
     "st": "frais",
     "g": -0.16,
@@ -7232,9 +7279,9 @@
     62.22,
     63.64
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.48,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.4,
    "t": {
     "st": "frais",
     "g": -1.74,
@@ -7286,9 +7333,9 @@
     183.3,
     183.8
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.41,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.38,
    "t": {
     "st": "tardif",
     "g": 10,
@@ -7340,9 +7387,9 @@
     166.9,
     170.9
    ],
-   "p1": 0.511,
-   "p3": 0.553,
-   "x3": 0.21,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.18,
    "t": {
     "st": "frais",
     "g": -2.03,
@@ -7394,9 +7441,9 @@
     120.3,
     121.4
    ],
-   "p1": 0.505,
-   "p3": 0.553,
-   "x3": 0.25,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.23,
    "t": {
     "st": "tardif",
     "g": 6.47,
@@ -7448,9 +7495,9 @@
     91.21,
     91.67
    ],
-   "p1": 0.506,
-   "p3": 0.553,
-   "x3": 0.08,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.07,
    "t": {
     "st": "tardif",
     "g": 9.1,
@@ -7502,9 +7549,9 @@
     43.56,
     44.5
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.25,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.21,
    "t": {
     "st": "en cours",
     "g": 2.42,
@@ -7556,9 +7603,9 @@
     51.84,
     51.56
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.42,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.37,
    "t": {
     "st": "frais",
     "g": -0.73,
@@ -7610,9 +7657,9 @@
     43.69,
     43.79
    ],
-   "p1": 0.507,
-   "p3": 0.553,
-   "x3": 0.23,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.19,
    "t": {
     "st": "frais",
     "g": -0.25,
@@ -7664,9 +7711,9 @@
     109.3,
     110.6
    ],
-   "p1": 0.506,
-   "p3": 0.553,
-   "x3": -0.3,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.28,
    "t": {
     "st": "frais",
     "g": -0.85,
@@ -7718,9 +7765,9 @@
     449.2,
     455.4
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 2.43,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 2.01,
    "t": {
     "st": "frais",
     "g": -20.62,
@@ -7772,9 +7819,9 @@
     137.9,
     141.2
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 2.83,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 2.34,
    "t": {
     "st": "frais",
     "g": -19.86,
@@ -7826,9 +7873,9 @@
     98.75,
     100.4
    ],
-   "p1": 0.523,
-   "p3": 0.553,
-   "x3": 1.25,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.06,
    "t": {
     "st": "frais",
     "g": -2.2,
@@ -7880,9 +7927,9 @@
     220.5,
     226.3
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 1.08,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.93,
    "t": {
     "st": "tardif",
     "g": 9.17,
@@ -7934,9 +7981,9 @@
     160.3,
     164.3
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 1.46,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.23,
    "t": {
     "st": "en cours",
     "g": 1.46,
@@ -7988,9 +8035,9 @@
     57.23,
     56.95
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.7,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.6,
    "t": {
     "st": "tardif",
     "g": 10.07,
@@ -8042,9 +8089,9 @@
     71.19,
     72.71
    ],
-   "p1": 0.504,
-   "p3": 0.553,
-   "x3": -0.1,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.09,
    "t": {
     "st": "frais",
     "g": -2.42,
@@ -8096,9 +8143,9 @@
     69.42,
     68.45
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.43,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.36,
    "t": {
     "st": "frais",
     "g": -7.89,
@@ -8150,9 +8197,9 @@
     63.74,
     63.15
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.39,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.32,
    "t": {
     "st": "frais",
     "g": -7.68,
@@ -8204,9 +8251,9 @@
     173.6,
     176.5
    ],
-   "p1": 0.508,
-   "p3": 0.553,
-   "x3": -0.23,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.22,
    "t": {
     "st": "frais",
     "g": -8.68,
@@ -8259,8 +8306,8 @@
     94.58
    ],
    "p1": 0.5,
-   "p3": 0.553,
-   "x3": -0.47,
+   "p3": 0.552,
+   "x3": -0.39,
    "t": {
     "st": "en cours",
     "g": 3.88,
@@ -8312,9 +8359,9 @@
     89.24,
     88.02
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.74,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.63,
    "t": {
     "st": "en cours",
     "g": 2.71,
@@ -8366,9 +8413,9 @@
     172,
     175.8
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 1.04,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.86,
    "t": {
     "st": "frais",
     "g": -9.33,
@@ -8420,9 +8467,9 @@
     359.2,
     368.1
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.56,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.47,
    "t": {
     "st": "frais",
     "g": -14.11,
@@ -8474,9 +8521,9 @@
     89.05,
     90.64
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.72,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.59,
    "t": {
     "st": "frais",
     "g": -24.44,
@@ -8528,9 +8575,9 @@
     82.49,
     84.09
    ],
-   "p1": 0.502,
-   "p3": 0.553,
-   "x3": 0.11,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.1,
    "t": {
     "st": "en cours",
     "g": 1.35,
@@ -8582,9 +8629,9 @@
     46.26,
     46.59
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.24,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.2,
    "t": {
     "st": "frais",
     "g": -1.67,
@@ -8636,9 +8683,9 @@
     95.15,
     95.42
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.37,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.31,
    "t": {
     "st": "frais",
     "g": -0.53,
@@ -8651,15 +8698,14 @@
    "k": "secteur",
    "e": "🏦",
    "cur": "EUR",
-   "p": 38.44,
-   "d": 1.2,
-   "w": 2.33,
-   "m": 2.04,
-   "q": -10.62,
-   "y": 9.08,
-   "a": 16.42,
+   "p": 38.5,
+   "d": -0.77,
+   "w": 3.11,
+   "m": -1.53,
+   "q": -10.84,
+   "y": 9.27,
+   "a": 16.44,
    "h": [
-    42.43,
     42.57,
     42.35,
     42.06,
@@ -8688,14 +8734,15 @@
     38.26,
     36.42,
     38.1,
-    38.44
+    38.44,
+    38.5
    ],
-   "p1": 0.524,
-   "p3": 0.553,
-   "x3": 0.89,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.66,
    "t": {
     "st": "frais",
-    "g": -10.92,
+    "g": -9.26,
     "a": 60
    }
   },
@@ -8705,15 +8752,14 @@
    "k": "secteur",
    "e": "🛢️",
    "cur": "EUR",
-   "p": 55.92,
-   "d": 2.16,
-   "w": 5.51,
-   "m": -4,
-   "q": 1.62,
-   "y": 36.84,
-   "a": 36.21,
+   "p": 56.93,
+   "d": 0,
+   "w": 6.41,
+   "m": 1.26,
+   "q": 2.85,
+   "y": 39.31,
+   "a": 37.03,
    "h": [
-    55.8,
     55.76,
     56.13,
     55.8,
@@ -8742,14 +8788,15 @@
     53.73,
     52.47,
     53.99,
-    55.92
+    55.92,
+    56.93
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.61,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.31,
    "t": {
-    "st": "frais",
-    "g": 0.27,
+    "st": "en cours",
+    "g": 2.03,
     "a": 60
    }
   },
@@ -8759,15 +8806,14 @@
    "k": "secteur",
    "e": "💊",
    "cur": "EUR",
-   "p": 128.02,
-   "d": 0.88,
-   "w": 1.41,
-   "m": 3.36,
-   "q": 11.69,
-   "y": 12.26,
-   "a": 13.63,
+   "p": 131.16,
+   "d": 0.52,
+   "w": 2.98,
+   "m": 3.55,
+   "q": 16.84,
+   "y": 15.01,
+   "a": 16.92,
    "h": [
-    107.7,
     110.1,
     109.7,
     110.4,
@@ -8796,14 +8842,15 @@
     124,
     126.3,
     127.6,
-    128
+    128,
+    131.2
    ],
-   "p1": 0.508,
-   "p3": 0.553,
-   "x3": 0.48,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.37,
    "t": {
     "st": "tardif",
-    "g": 16.76,
+    "g": 21.81,
     "a": 60
    }
   },
@@ -8813,15 +8860,14 @@
    "k": "secteur",
    "e": "💻",
    "cur": "EUR",
-   "p": 89.5,
-   "d": -0.18,
-   "w": 1.94,
-   "m": -8.83,
-   "q": -6.47,
-   "y": 11.61,
-   "a": 12.44,
+   "p": 90.18,
+   "d": 0.6,
+   "w": 2.9,
+   "m": -7.05,
+   "q": -8.19,
+   "y": 12.46,
+   "a": 11.22,
    "h": [
-    94.63,
     93.54,
     93.6,
     95,
@@ -8850,14 +8896,15 @@
     90.4,
     85.1,
     89.16,
-    89.5
+    89.5,
+    90.18
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 1.15,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.78,
    "t": {
     "st": "frais",
-    "g": -8.12,
+    "g": -4.7,
     "a": 60
    }
   },
@@ -8867,15 +8914,14 @@
    "k": "secteur",
    "e": "🏭",
    "cur": "EUR",
-   "p": 112.8,
-   "d": 1.11,
-   "w": 3.49,
-   "m": -1.31,
-   "q": -4.15,
-   "y": 5.54,
-   "a": 9.9,
+   "p": 115.64,
+   "d": 1.05,
+   "w": 5.7,
+   "m": 1.51,
+   "q": -2.33,
+   "y": 8.2,
+   "a": 10.28,
    "h": [
-    115.2,
     114,
     115.4,
     115.8,
@@ -8904,14 +8950,15 @@
     111.1,
     106.9,
     110.9,
-    112.8
+    112.8,
+    115.6
    ],
-   "p1": 0.509,
-   "p3": 0.553,
-   "x3": -0.48,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.44,
    "t": {
     "st": "frais",
-    "g": -5.35,
+    "g": 0.38,
     "a": 60
    }
   },
@@ -8921,15 +8968,14 @@
    "k": "secteur",
    "e": "🚗",
    "cur": "EUR",
-   "p": 37.84,
-   "d": -0.54,
-   "w": 4.19,
-   "m": -2.23,
-   "q": -8.3,
-   "y": -20.11,
-   "a": -18.89,
+   "p": 37.44,
+   "d": -0.83,
+   "w": -1.6,
+   "m": -6.34,
+   "q": -10.27,
+   "y": -20.94,
+   "a": -22.39,
    "h": [
-    41.06,
     40.98,
     40.67,
     39.88,
@@ -8958,14 +9004,15 @@
     36.78,
     36.85,
     38.38,
-    37.84
+    37.84,
+    37.44
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.34,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.31,
    "t": {
     "st": "frais",
-    "g": -9.08,
+    "g": -8.82,
     "a": 60
    }
   },
@@ -8975,15 +9022,14 @@
    "k": "secteur",
    "e": "💡",
    "cur": "EUR",
-   "p": 59.97,
-   "d": 0.79,
-   "w": 2.78,
-   "m": 3.77,
-   "q": 9.79,
-   "y": 19.04,
-   "a": 19.99,
+   "p": 61,
+   "d": 0.31,
+   "w": 3.64,
+   "m": 3.65,
+   "q": 10.73,
+   "y": 21.08,
+   "a": 22.32,
    "h": [
-    55.06,
     53.91,
     55.29,
     55.38,
@@ -9012,14 +9058,15 @@
     58.16,
     58.08,
     59.27,
-    59.97
+    59.97,
+    61
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.43,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.3,
    "t": {
     "st": "tardif",
-    "g": 9.02,
+    "g": 10.79,
     "a": 60
    }
   },
@@ -9029,15 +9076,14 @@
    "k": "secteur",
    "e": "🧪",
    "cur": "EUR",
-   "p": 136.84,
-   "d": 0.29,
-   "w": 2.5,
-   "m": 1.6,
-   "q": 6.32,
-   "y": 24.63,
-   "a": 24.31,
+   "p": 138.64,
+   "d": 0.45,
+   "w": 2.59,
+   "m": 1.23,
+   "q": 8.86,
+   "y": 26.27,
+   "a": 27.5,
    "h": [
-    125.5,
     124.7,
     125.3,
     123.3,
@@ -9066,14 +9112,15 @@
     133.7,
     133.1,
     136,
-    136.8
+    136.8,
+    138.6
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.32,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.16,
    "t": {
     "st": "tardif",
-    "g": 6.28,
+    "g": 10.51,
     "a": 60
    }
   },
@@ -9083,15 +9130,14 @@
    "k": "secteur",
    "e": "🛡️",
    "cur": "EUR",
-   "p": 58.25,
-   "d": 0.55,
-   "w": 2.32,
-   "m": 4.17,
-   "q": 4.99,
-   "y": 14.51,
-   "a": 19.19,
+   "p": 58.6,
+   "d": -0.1,
+   "w": 1.98,
+   "m": 1.54,
+   "q": 6.9,
+   "y": 15.2,
+   "a": 20.97,
    "h": [
-    53.63,
     54.39,
     54.87,
     54.5,
@@ -9120,14 +9166,15 @@
     56.89,
     56.73,
     57.77,
-    58.25
+    58.25,
+    58.6
    ],
-   "p1": 0.509,
-   "p3": 0.553,
-   "x3": 0.24,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.34,
    "t": {
     "st": "tardif",
-    "g": 7.18,
+    "g": 9.27,
     "a": 60
    }
   },
@@ -9137,15 +9184,14 @@
    "k": "secteur",
    "e": "🧱",
    "cur": "EUR",
-   "p": 88.45,
-   "d": 0.59,
-   "w": 3.38,
-   "m": 3.39,
-   "q": 2.78,
-   "y": -0.45,
-   "a": 1.75,
+   "p": 89.29,
+   "d": -0.42,
+   "w": 2.63,
+   "m": 3.12,
+   "q": 2.98,
+   "y": 0.5,
+   "a": 2.82,
    "h": [
-    83.47,
     81.89,
     82.67,
     82.03,
@@ -9174,14 +9220,15 @@
     86.71,
     85.39,
     87.95,
-    88.45
+    88.45,
+    89.29
    ],
-   "p1": 0.499,
-   "p3": 0.553,
-   "x3": -0.06,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.1,
    "t": {
-    "st": "en cours",
-    "g": 1.48,
+    "st": "tardif",
+    "g": 6.97,
     "a": 60
    }
   },
@@ -9191,15 +9238,14 @@
    "k": "secteur",
    "e": "🛡️",
    "cur": "EUR",
-   "p": 51.3,
-   "d": 1.77,
-   "w": 7.78,
-   "m": -1.95,
-   "q": -1.55,
-   "y": -1.8,
-   "a": 4.08,
+   "p": 53.49,
+   "d": 2.31,
+   "w": 10.53,
+   "m": 6.79,
+   "q": 3.8,
+   "y": 2.39,
+   "a": 7.88,
    "h": [
-    51.08,
     51.67,
     52.01,
     52.23,
@@ -9228,14 +9274,15 @@
     47.49,
     46.85,
     49.92,
-    51.3
+    51.3,
+    53.49
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.11,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.23,
    "t": {
-    "st": "frais",
-    "g": -1.04,
+    "st": "en cours",
+    "g": 4.72,
     "a": 60
    }
   },
@@ -9284,9 +9331,9 @@
     38.75,
     39.69
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.21,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.16,
    "t": {
     "st": "frais",
     "g": -8.8,
@@ -9338,9 +9385,9 @@
     71.47,
     74.79
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 1.86,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.55,
    "t": {
     "st": "frais",
     "g": -13.12,
@@ -9392,9 +9439,9 @@
     31.2,
     31.17
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.52,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.43,
    "t": {
     "st": "frais",
     "g": -12.47,
@@ -9446,9 +9493,9 @@
     56.27,
     57.28
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 1.17,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.96,
    "t": {
     "st": "frais",
     "g": -10.95,
@@ -9500,9 +9547,9 @@
     68.85,
     69.85
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.67,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.54,
    "t": {
     "st": "frais",
     "g": -12.3,
@@ -9554,9 +9601,9 @@
     123.8,
     127.3
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.89,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.73,
    "t": {
     "st": "frais",
     "g": -14.48,
@@ -9608,9 +9655,9 @@
     101.2,
     102.2
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.63,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.52,
    "t": {
     "st": "en cours",
     "g": 8.73,
@@ -9662,9 +9709,9 @@
     128.5,
     128.7
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 1.87,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.59,
    "t": {
     "st": "tardif",
     "g": 16.83,
@@ -9716,9 +9763,9 @@
     148.1,
     150.6
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 1.55,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.27,
    "t": {
     "st": "frais",
     "g": -5.63,
@@ -9770,9 +9817,9 @@
     41.72,
     42.23
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.87,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.73,
    "t": {
     "st": "en cours",
     "g": 6.86,
@@ -9824,9 +9871,9 @@
     22.57,
     23.13
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.37,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.29,
    "t": {
     "st": "frais",
     "g": -13.37,
@@ -9878,9 +9925,9 @@
     45.67,
     47.57
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.53,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.4,
    "t": {
     "st": "frais",
     "g": -27.41,
@@ -9932,9 +9979,9 @@
     103,
     103.3
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.42,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.35,
    "t": {
     "st": "tardif",
     "g": 5.47,
@@ -9986,9 +10033,9 @@
     14.89,
     15.35
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.6,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.48,
    "t": {
     "st": "frais",
     "g": -16.17,
@@ -10040,9 +10087,9 @@
     37.22,
     38.66
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.24,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.17,
    "t": {
     "st": "frais",
     "g": -21.31,
@@ -10094,9 +10141,9 @@
     21.05,
     21.75
    ],
-   "p1": 0.511,
-   "p3": 0.553,
-   "x3": 0.11,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.07,
    "t": {
     "st": "frais",
     "g": -9.53,
@@ -10148,9 +10195,9 @@
     56.16,
     56.53
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.21,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.16,
    "t": {
     "st": "frais",
     "g": -23.39,
@@ -10202,9 +10249,9 @@
     27.27,
     27.41
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.23,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.16,
    "t": {
     "st": "frais",
     "g": -21.02,
@@ -10256,9 +10303,9 @@
     81.99,
     84.96
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.82,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.69,
    "t": {
     "st": "frais",
     "g": -31.25,
@@ -10310,9 +10357,9 @@
     29.84,
     30.66
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.62,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.51,
    "t": {
     "st": "frais",
     "g": -35.45,
@@ -10364,9 +10411,9 @@
     37.75,
     38.66
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.66,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.55,
    "t": {
     "st": "frais",
     "g": -32.62,
@@ -10418,9 +10465,9 @@
     156.4,
     161.8
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.48,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.4,
    "t": {
     "st": "frais",
     "g": -11.1,
@@ -10472,9 +10519,9 @@
     52.52,
     53.85
    ],
-   "p1": 0.505,
-   "p3": 0.553,
-   "x3": -0.06,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.05,
    "t": {
     "st": "frais",
     "g": -1.75,
@@ -10526,9 +10573,9 @@
     28.58,
     28.68
    ],
-   "p1": 0.505,
-   "p3": 0.553,
-   "x3": 0.15,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.14,
    "t": {
     "st": "en cours",
     "g": 1.45,
@@ -10580,9 +10627,9 @@
     39.55,
     40.42
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.39,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.3,
    "t": {
     "st": "frais",
     "g": -8.84,
@@ -10634,9 +10681,9 @@
     27.62,
     28.26
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.8,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.67,
    "t": {
     "st": "frais",
     "g": -13.1,
@@ -10688,9 +10735,9 @@
     77.3,
     78.22
    ],
-   "p1": 0.509,
-   "p3": 0.553,
-   "x3": 0.22,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.18,
    "t": {
     "st": "tardif",
     "g": 12.11,
@@ -10742,9 +10789,9 @@
     80.37,
     80.94
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.28,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.24,
    "t": {
     "st": "frais",
     "g": -7.58,
@@ -10796,9 +10843,9 @@
     63.87,
     66.57
    ],
-   "p1": 0.525,
-   "p3": 0.553,
-   "x3": 1.76,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.5,
    "t": {
     "st": "en cours",
     "g": 4.93,
@@ -10850,9 +10897,9 @@
     40.89,
     41.73
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 1.05,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.92,
    "t": {
     "st": "en cours",
     "g": 6.37,
@@ -10904,9 +10951,9 @@
     39.23,
     39.7
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.18,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.14,
    "t": {
     "st": "frais",
     "g": -10.34,
@@ -10958,9 +11005,9 @@
     68.23,
     68.33
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.57,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.44,
    "t": {
     "st": "frais",
     "g": -1.61,
@@ -11012,9 +11059,9 @@
     28.82,
     28.85
    ],
-   "p1": 0.508,
-   "p3": 0.553,
-   "x3": 0.61,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.51,
    "t": {
     "st": "tardif",
     "g": 5.3,
@@ -11066,9 +11113,9 @@
     19.18,
     20.24
    ],
-   "p1": 0.511,
-   "p3": 0.553,
-   "x3": -0.12,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.14,
    "t": {
     "st": "frais",
     "g": -22.95,
@@ -11120,9 +11167,9 @@
     45.91,
     48.74
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": -0.21,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.22,
    "t": {
     "st": "frais",
     "g": -36.48,
@@ -11174,9 +11221,9 @@
     62.43,
     63.7
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 1.15,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.96,
    "t": {
     "st": "frais",
     "g": -32.51,
@@ -11228,9 +11275,9 @@
     94.12,
     94.48
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.51,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.43,
    "t": {
     "st": "frais",
     "g": -15.03,
@@ -11282,9 +11329,9 @@
     64.29,
     63.08
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.32,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.27,
    "t": {
     "st": "frais",
     "g": -11.62,
@@ -11336,9 +11383,9 @@
     23.84,
     23.81
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.43,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.34,
    "t": {
     "st": "frais",
     "g": -20.98,
@@ -11390,9 +11437,9 @@
     51.06,
     50.9
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 2.15,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.81,
    "t": {
     "st": "tardif",
     "g": 24.63,
@@ -11444,9 +11491,9 @@
     332.1,
     335.4
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.44,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.34,
    "t": {
     "st": "frais",
     "g": -16.09,
@@ -11498,9 +11545,9 @@
     68.12,
     68.8
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.42,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.32,
    "t": {
     "st": "frais",
     "g": -16.05,
@@ -11513,15 +11560,14 @@
    "k": "matiere",
    "e": "🥇",
    "cur": "USD",
-   "p": 346.54,
-   "d": -0.66,
-   "w": 1.01,
-   "m": -9.19,
-   "q": -20,
-   "y": -16.46,
-   "a": -13.96,
+   "p": 352.05,
+   "d": 0.48,
+   "w": 2.5,
+   "m": -9.57,
+   "q": -17.06,
+   "y": -15.13,
+   "a": -13.22,
    "h": [
-    420.3,
     413.2,
     418.2,
     419,
@@ -11550,14 +11596,15 @@
     353.3,
     332.5,
     348.8,
-    346.5
+    346.5,
+    352
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.25,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.46,
    "t": {
     "st": "frais",
-    "g": -18.19,
+    "g": -16.23,
     "a": 60
    }
   },
@@ -11606,9 +11653,9 @@
     38.8,
     40.25
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.33,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.26,
    "t": {
     "st": "frais",
     "g": -32.2,
@@ -11660,9 +11707,9 @@
     11.86,
     12.12
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.48,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.39,
    "t": {
     "st": "frais",
     "g": -26.37,
@@ -11714,9 +11761,9 @@
     16.07,
     17.51
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": -0.19,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.18,
    "t": {
     "st": "frais",
     "g": -28.33,
@@ -11768,9 +11815,9 @@
     77.99,
     79.58
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.95,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.78,
    "t": {
     "st": "frais",
     "g": -19.13,
@@ -11822,9 +11869,9 @@
     93.4,
     95.81
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 1.22,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.98,
    "t": {
     "st": "frais",
     "g": -24.88,
@@ -11876,9 +11923,9 @@
     69.85,
     70.75
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 1.15,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.96,
    "t": {
     "st": "frais",
     "g": -28.17,
@@ -11930,9 +11977,9 @@
     137.5,
     145.5
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 1.31,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.09,
    "t": {
     "st": "frais",
     "g": -0.39,
@@ -11984,9 +12031,9 @@
     59.41,
     62.64
    ],
-   "p1": 0.511,
-   "p3": 0.553,
-   "x3": 1.2,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.05,
    "t": {
     "st": "tardif",
     "g": 8.51,
@@ -12038,9 +12085,9 @@
     9.52,
     9.87
    ],
-   "p1": 0.523,
-   "p3": 0.553,
-   "x3": 0.61,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.45,
    "t": {
     "st": "frais",
     "g": -5.64,
@@ -12092,9 +12139,9 @@
     32.98,
     33.65
    ],
-   "p1": 0.523,
-   "p3": 0.553,
-   "x3": 0.96,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.79,
    "t": {
     "st": "frais",
     "g": -17.06,
@@ -12146,9 +12193,9 @@
     22.4,
     22.78
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.28,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.22,
    "t": {
     "st": "frais",
     "g": -12.59,
@@ -12200,9 +12247,9 @@
     29.37,
     30.2
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 0.7,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.58,
    "t": {
     "st": "frais",
     "g": -6.79,
@@ -12254,9 +12301,9 @@
     32.37,
     33.45
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 0.82,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.68,
    "t": {
     "st": "frais",
     "g": -5.46,
@@ -12308,9 +12355,9 @@
     26.47,
     26.63
    ],
-   "p1": 0.502,
-   "p3": 0.553,
-   "x3": -0.32,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.28,
    "t": {
     "st": "frais",
     "g": -8.58,
@@ -12362,9 +12409,9 @@
     17.26,
     17.6
    ],
-   "p1": 0.503,
-   "p3": 0.553,
-   "x3": -0.41,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.36,
    "t": {
     "st": "frais",
     "g": -11.87,
@@ -12416,9 +12463,9 @@
     21.39,
     21.65
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.08,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.05,
    "t": {
     "st": "frais",
     "g": -19.7,
@@ -12470,8 +12517,8 @@
     26.35,
     26.69
    ],
-   "p1": 0.508,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": -0.19,
    "t": {
     "st": "frais",
@@ -12524,9 +12571,9 @@
     11.28,
     10.95
    ],
-   "p1": 0.525,
-   "p3": 0.553,
-   "x3": 1.21,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.02,
    "t": {
     "st": "frais",
     "g": -4.78,
@@ -12578,9 +12625,9 @@
     113.9,
     120.9
    ],
-   "p1": 0.519,
-   "p3": 0.553,
-   "x3": 1.55,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 1.29,
    "t": {
     "st": "frais",
     "g": -11.09,
@@ -12632,8 +12679,8 @@
     81.51,
     79.8
    ],
-   "p1": 0.512,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": 0,
    "t": {
     "st": "frais",
@@ -12686,9 +12733,9 @@
     91.63,
     90.41
    ],
-   "p1": 0.511,
-   "p3": 0.553,
-   "x3": 0.06,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.05,
    "t": {
     "st": "frais",
     "g": -1.9,
@@ -12740,8 +12787,8 @@
     81.53,
     81.11
    ],
-   "p1": 0.506,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": 0.01,
    "t": {
     "st": "frais",
@@ -12794,9 +12841,9 @@
     91.67,
     91.39
    ],
-   "p1": 0.509,
-   "p3": 0.553,
-   "x3": 0.04,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.03,
    "t": {
     "st": "frais",
     "g": -0.08,
@@ -12848,8 +12895,8 @@
     105.7,
     104.1
    ],
-   "p1": 0.513,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": -0.01,
    "t": {
     "st": "frais",
@@ -12902,9 +12949,9 @@
     96.2,
     95.21
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.15,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.12,
    "t": {
     "st": "frais",
     "g": -1.74,
@@ -12956,8 +13003,8 @@
     71.37,
     70.64
    ],
-   "p1": 0.514,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": 0.06,
    "t": {
     "st": "frais",
@@ -13010,9 +13057,9 @@
     104,
     102.9
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.08,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.07,
    "t": {
     "st": "frais",
     "g": -2.44,
@@ -13064,9 +13111,9 @@
     76.62,
     76.33
    ],
-   "p1": 0.514,
-   "p3": 0.553,
-   "x3": 0.04,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.03,
    "t": {
     "st": "frais",
     "g": -3.53,
@@ -13118,9 +13165,9 @@
     91.94,
     91.49
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.03,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.02,
    "t": {
     "st": "frais",
     "g": -3.91,
@@ -13172,9 +13219,9 @@
     90.82,
     89.88
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.12,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.09,
    "t": {
     "st": "frais",
     "g": -4.75,
@@ -13226,8 +13273,8 @@
     47.73,
     47.45
    ],
-   "p1": 0.504,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": 0.01,
    "t": {
     "st": "frais",
@@ -13241,15 +13288,14 @@
    "k": "oblig",
    "e": "🇪🇺",
    "cur": "GBP",
-   "p": 126.5,
-   "d": -1.06,
-   "w": -0.57,
-   "m": -1.66,
-   "q": -4.89,
-   "y": -11.75,
-   "a": -13.62,
+   "p": 127.34,
+   "d": -0.01,
+   "w": -0.23,
+   "m": -1.34,
+   "q": -3.79,
+   "y": -11.16,
+   "a": -12.59,
    "h": [
-    130.9,
     130.6,
     130.9,
     130.6,
@@ -13278,14 +13324,15 @@
     127.3,
     127.9,
     127.3,
-    126.5
+    126.5,
+    127.3
    ],
-   "p1": 0.507,
-   "p3": 0.553,
+   "p1": 0.5,
+   "p3": 0.552,
    "x3": -0.18,
    "t": {
     "st": "frais",
-    "g": -4.88,
+    "g": -2.72,
     "a": 60
    }
   },
@@ -13295,15 +13342,14 @@
    "k": "oblig",
    "e": "🇪🇺",
    "cur": "EUR",
-   "p": 117.07,
-   "d": -0.18,
-   "w": 0.1,
-   "m": 0.29,
-   "q": 0,
-   "y": -3.43,
-   "a": -3.46,
+   "p": 117.34,
+   "d": 0.04,
+   "w": 0.28,
+   "m": 0.34,
+   "q": 0.38,
+   "y": -3.21,
+   "a": -3.25,
    "h": [
-    116,
     115.8,
     115.9,
     115.8,
@@ -13332,14 +13378,15 @@
     117,
     117,
     117.2,
-    117.1
+    117.1,
+    117.3
    ],
    "p1": 0.5,
-   "p3": 0.553,
+   "p3": 0.552,
    "x3": -0.07,
    "t": {
-    "st": "frais",
-    "g": -0.02,
+    "st": "tardif",
+    "g": 1.12,
     "a": 60
    }
   },
@@ -13349,15 +13396,14 @@
    "k": "oblig",
    "e": "🇪🇺",
    "cur": "EUR",
-   "p": 88.57,
-   "d": 0.08,
-   "w": 0.47,
-   "m": 0.39,
-   "q": -2.78,
-   "y": -5.26,
-   "a": -4.6,
+   "p": 88.68,
+   "d": -0.05,
+   "w": 0.58,
+   "m": -0.07,
+   "q": -2.5,
+   "y": -5.14,
+   "a": -4.51,
    "h": [
-    90.43,
     90.2,
     90.25,
     89.23,
@@ -13386,14 +13432,15 @@
     88.48,
     87.9,
     88.54,
-    88.57
+    88.57,
+    88.68
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.07,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.05,
    "t": {
     "st": "frais",
-    "g": -2.69,
+    "g": -1.93,
     "a": 60
    }
   },
@@ -13442,9 +13489,9 @@
     104,
     103.2
    ],
-   "p1": 0.507,
-   "p3": 0.553,
-   "x3": 0.06,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.05,
    "t": {
     "st": "frais",
     "g": -0.79,
@@ -13496,9 +13543,9 @@
     35.44,
     35.6
    ],
-   "p1": 0.508,
-   "p3": 0.553,
-   "x3": 0.45,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.39,
    "t": {
     "st": "en cours",
     "g": 3.46,
@@ -13550,9 +13597,9 @@
     245.2,
     246.5
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.34,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.29,
    "t": {
     "st": "en cours",
     "g": 2.66,
@@ -13604,9 +13651,9 @@
     160.3,
     162
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.36,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.3,
    "t": {
     "st": "frais",
     "g": -0.91,
@@ -13658,9 +13705,9 @@
     79.93,
     80.43
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.32,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.29,
    "t": {
     "st": "en cours",
     "g": 2.63,
@@ -13712,9 +13759,9 @@
     60.55,
     60.73
    ],
-   "p1": 0.506,
-   "p3": 0.553,
-   "x3": 0.26,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.23,
    "t": {
     "st": "tardif",
     "g": 6.56,
@@ -13766,9 +13813,9 @@
     21.15,
     21.15
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.11,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.08,
    "t": {
     "st": "frais",
     "g": -15.64,
@@ -13820,9 +13867,9 @@
     65.06,
     66.35
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.7,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.56,
    "t": {
     "st": "frais",
     "g": -14.02,
@@ -13874,9 +13921,9 @@
     54.57,
     54.77
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 0.67,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.56,
    "t": {
     "st": "frais",
     "g": -0.77,
@@ -13928,9 +13975,9 @@
     102.2,
     102.9
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.25,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.22,
    "t": {
     "st": "en cours",
     "g": 3.01,
@@ -13982,9 +14029,9 @@
     182.4,
     184.4
    ],
-   "p1": 0.521,
-   "p3": 0.553,
-   "x3": 1.1,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.92,
    "t": {
     "st": "frais",
     "g": -9.27,
@@ -14036,9 +14083,9 @@
     111.3,
     112.7
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.72,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.6,
    "t": {
     "st": "frais",
     "g": -8.42,
@@ -14090,9 +14137,9 @@
     256.8,
     258.5
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.45,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.39,
    "t": {
     "st": "en cours",
     "g": 1.14,
@@ -14105,15 +14152,14 @@
    "k": "style",
    "e": "🏃",
    "cur": "USD",
-   "p": 100.88,
-   "d": 1.42,
-   "w": 6.06,
-   "m": -6.52,
-   "q": -12.31,
-   "y": 3.38,
-   "a": 6.04,
+   "p": 101.54,
+   "d": 0.18,
+   "w": 6.05,
+   "m": -3.65,
+   "q": -13.4,
+   "y": 4.05,
+   "a": 5.33,
    "h": [
-    116.1,
     114.2,
     115,
     115.9,
@@ -14142,14 +14188,15 @@
     98.36,
     92.05,
     97.22,
-    100.9
+    100.9,
+    101.5
    ],
-   "p1": 0.513,
-   "p3": 0.553,
-   "x3": 0.35,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.39,
    "t": {
     "st": "frais",
-    "g": -14.43,
+    "g": -12.52,
     "a": 60
    }
   },
@@ -14159,15 +14206,14 @@
    "k": "style",
    "e": "💎",
    "cur": "USD",
-   "p": 88,
-   "d": 0.66,
-   "w": 2.33,
-   "m": -2.58,
-   "q": -2.63,
-   "y": 9.75,
-   "a": 11.97,
+   "p": 87.72,
+   "d": -0.4,
+   "w": 0.73,
+   "m": -4.1,
+   "q": -2.48,
+   "y": 9.4,
+   "a": 10.73,
    "h": [
-    88.46,
     88.6,
     88.45,
     88.33,
@@ -14196,14 +14242,15 @@
     86.32,
     84.73,
     87.41,
-    88
+    88,
+    87.72
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.55,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.35,
    "t": {
     "st": "frais",
-    "g": -1.73,
+    "g": -0.84,
     "a": 60
    }
   },
@@ -14213,15 +14260,14 @@
    "k": "style",
    "e": "🛟",
    "cur": "USD",
-   "p": 79.67,
-   "d": 0.2,
-   "w": 0.86,
-   "m": -0.75,
-   "q": 0.99,
-   "y": 8.31,
-   "a": 9.3,
+   "p": 80.15,
+   "d": -0.26,
+   "w": 0.25,
+   "m": -1.09,
+   "q": 2.84,
+   "y": 8.96,
+   "a": 9.79,
    "h": [
-    77.04,
     77.79,
     77.45,
     76.61,
@@ -14250,14 +14296,15 @@
     78.5,
     78.91,
     79.9,
-    79.67
+    79.67,
+    80.15
    ],
-   "p1": 0.51,
-   "p3": 0.553,
-   "x3": 0.05,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.14,
    "t": {
     "st": "tardif",
-    "g": 2.57,
+    "g": 4.04,
     "a": 60
    }
   },
@@ -14267,15 +14314,14 @@
    "k": "style",
    "e": "💰",
    "cur": "EUR",
-   "p": 56.91,
-   "d": 0.87,
-   "w": 2.47,
-   "m": 1.73,
-   "q": 2.04,
-   "y": 18.54,
-   "a": 21.72,
+   "p": 57.12,
+   "d": -0.19,
+   "w": 1.96,
+   "m": 0.51,
+   "q": 2.62,
+   "y": 18.98,
+   "a": 22.06,
    "h": [
-    54.86,
     55.51,
     55.27,
     54.82,
@@ -14304,14 +14350,15 @@
     55.42,
     55.29,
     56.4,
-    56.91
+    56.91,
+    57.12
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0.31,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.27,
    "t": {
     "st": "tardif",
-    "g": 2.6,
+    "g": 4.12,
     "a": 60
    }
   },
@@ -14321,15 +14368,14 @@
    "k": "style",
    "e": "💰",
    "cur": "GBP",
-   "p": 70.1,
-   "d": 0.85,
-   "w": 3.42,
-   "m": 0.8,
-   "q": -0.81,
-   "y": 15.09,
-   "a": 15.85,
+   "p": 70.5,
+   "d": 0.04,
+   "w": 2.8,
+   "m": 1.09,
+   "q": 0.26,
+   "y": 15.75,
+   "a": 17.2,
    "h": [
-    69.33,
     69.68,
     69.72,
     69.03,
@@ -14358,14 +14404,15 @@
     68.39,
     67.4,
     69.14,
-    70.1
+    70.1,
+    70.5
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.37,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.28,
    "t": {
-    "st": "frais",
-    "g": -0.1,
+    "st": "en cours",
+    "g": 1.67,
     "a": 60
    }
   },
@@ -14414,9 +14461,9 @@
     32.92,
     33.72
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 0.93,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.76,
    "t": {
     "st": "frais",
     "g": -24.04,
@@ -14468,9 +14515,9 @@
     50.62,
     51.83
    ],
-   "p1": 0.52,
-   "p3": 0.553,
-   "x3": 0.93,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.76,
    "t": {
     "st": "frais",
     "g": -24.03,
@@ -14522,9 +14569,9 @@
     36.81,
     37.79
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.4,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.28,
    "t": {
     "st": "frais",
     "g": -32.71,
@@ -14576,9 +14623,9 @@
     15.45,
     15.77
    ],
-   "p1": 0.522,
-   "p3": 0.553,
-   "x3": 0.78,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.63,
    "t": {
     "st": "frais",
     "g": -25.19,
@@ -14630,9 +14677,9 @@
     29.83,
     29.96
    ],
-   "p1": 0.517,
-   "p3": 0.553,
-   "x3": 0.18,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.16,
    "t": {
     "st": "tardif",
     "g": 7.04,
@@ -14684,9 +14731,9 @@
     100.5,
     100
    ],
-   "p1": 0.512,
-   "p3": 0.553,
-   "x3": 0,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": -0.01,
    "t": {
     "st": "frais",
     "g": -6.74,
@@ -14738,9 +14785,9 @@
     57.44,
     56.98
    ],
-   "p1": 0.516,
-   "p3": 0.553,
-   "x3": 0.13,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.11,
    "t": {
     "st": "frais",
     "g": -4.33,
@@ -14792,9 +14839,9 @@
     104.5,
     103.6
    ],
-   "p1": 0.518,
-   "p3": 0.553,
-   "x3": 0.04,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0.02,
    "t": {
     "st": "frais",
     "g": -4.79,
@@ -14846,9 +14893,9 @@
     125.5,
     125.1
    ],
-   "p1": 0.515,
-   "p3": 0.553,
-   "x3": 0.01,
+   "p1": 0.5,
+   "p3": 0.552,
+   "x3": 0,
    "t": {
     "st": "frais",
     "g": -3.87,
@@ -14904,9 +14951,9 @@
  },
  "radar": {
   "stats": {
-   "n": 1217,
-   "up5": 50.8,
-   "up21": 53.9,
+   "n": 1230,
+   "up5": 51.1,
+   "up21": 54,
    "avg5": 0,
    "avg21": 0.9,
    "baseUp21": 53.8,
@@ -14914,16 +14961,30 @@
   },
   "hits": [
    {
-    "sym": "SPM.MI",
-    "name": "Saipem",
-    "day": 0,
-    "chg": 7.892488686052279,
-    "gain20": 16.62439963814468,
-    "vol": 3.140781411507621,
-    "trigger": 5.058000087738037,
+    "sym": "GTT.PA",
+    "name": "GTT",
+    "day": 1,
+    "chg": 0.4515774624703095,
+    "gain20": 10.121008574046053,
+    "vol": 1.5615440082600083,
+    "trigger": 199.3000030517578,
     "model": {
      "h": "3M",
-     "p": 0.5533709035387255,
+     "p": 0.5517638666449983,
+     "action": "ATTENDRE_REPLI"
+    }
+   },
+   {
+    "sym": "SPM.MI",
+    "name": "Saipem",
+    "day": 1,
+    "chg": -0.5044630164845576,
+    "gain20": 20.403850524588062,
+    "vol": 1.4314063531503105,
+    "trigger": 5.1539998054504395,
+    "model": {
+     "h": "3M",
+     "p": 0.5517638666449983,
      "action": "ATTENDRE_REPLI"
     }
    }
@@ -14931,43 +14992,15 @@
  },
  "summary": [
   {
-   "sym": "AIR.PA",
-   "name": "Airbus",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 196,40 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "Le gouvernement français fixe des conditions à la coentreprise de Leonardo, Airbus et Thales",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT3N0RndWcU1rQVowaTRTaTJPU3doZHpYUnNnRTFtSFBmbWtoVmJsTzdpNFB1YkZSUjk1bGNpc0U0cTYxWno3SGktRjRRMnJsMEdNeDFFMm4zVmE3emw0dEVoMDhGUE5QTXdqalRLMlRoS0d5bldqcERVeURIMjdvTGJYei1jMkhEbzc0dHBvRWh1eW13cml1a19QcEpRT2hGN2hmVGFaYTZwYlZGVHY5QTZMemlmYV9hV2hmeWh3dUFtVnNvQkhtazJ6bnF4dHpNeC0xZ1NYbUFxaGEtZDBQb0tXanY1UQ?oc=5",
-    "source": "Zonebourse Suisse",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   }
-  },
-  {
-   "sym": "MT.AS",
-   "name": "ArcelorMittal",
-   "h": "3M",
-   "action": "ENTRER",
-   "text": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
-   "ctx": {
-    "title": "ARCELORMITTAL Cours Action MT, Cotation Bourse Euronext Amsterdam",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ZR1doelFQQkEzcXg4QzhWY01xSHBkcnZOVmx6NTk1UFFYV3MyeUlkZHVOZ1FkajdfanMxYkI3VzlqenprU0ZlRGNrUWRuZER0?oc=5",
-    "source": "Boursorama",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   }
-  },
-  {
    "sym": "CA.PA",
    "name": "Carrefour",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 13,86 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 13,85 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": {
-    "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-    "source": "Boursorama",
+    "title": "Haïti joint ses forces à Carrefour et rouvre son grand hôpital",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSkx2TWZ6SmZEQXQ1TjliTkNqeDZaZVNmVzFuczJQd3hjQWptVktqYjE3bDV6cGJ0c1p5dURpa0d3T096YTVLd0pPWm92dUdEd3pBejdDa1p6RkN4VFZkdGlIRlQtUGdRS2JBc0stWlRFSUM3UkVQV2x0SE05X0xOdlJyT0FWbDE0S09yMURxQXhNZXo5?oc=5",
+    "source": "Le Singulier",
     "tone": "neutre",
     "verdict": "Actu à lire avant d'acheter"
    }
@@ -14977,41 +15010,13 @@
    "name": "Edenred",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 25,60 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 25,25 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": {
     "title": "JPMorgan dégrade Edenred, le titre en repli",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVld0NkNoWnYtZjdaR21HSUt3VFljdW5MZHg5NUlBRTZ5Z2JuUHBvSlo4aWV6cElWZDUxSEhoOXhjdjdIVlFNWUZBd3Y5NHNDSFc5ZFJJU01RbzcxSE1ldHdsMnpycktBZ2lGTE1uVWpORGtOWkp1LS0tVmJiMG44SlluRkxESFVIQnRKVGVEME5MZmJFaDdzWlpmSFpPN2l4QVZ6a0ZkcjM5N0kxUUFoWnhQTENzUWJoeXdLMzhaQU1nUdIBwgFBVV95cUxPVld0NkNoWnYtZjdaR21HSUt3VFljdW5MZHg5NUlBRTZ5Z2JuUHBvSlo4aWV6cElWZDUxSEhoOXhjdjdIVlFNWUZBd3Y5NHNDSFc5ZFJJU01RbzcxSE1ldHdsMnpycktBZ2lGTE1uVWpORGtOWkp1LS0tVmJiMG44SlluRkxESFVIQnRKVGVEME5MZmJFaDdzWlpmSFpPN2l4QVZ6a0ZkcjM5N0kxUUFoWnhQTENzUWJoeXdLMzhaQU1nUQ?oc=5",
-    "source": "Boursorama",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPdFAzTFMxV01WUUpBNllHSHR3VnF1czhLVkFYZ1Y2Sl9iSlZ2ZGd1cW9QeG1iRUk4dnBwYXNHdnJPQURWZ01VLWEtMnNEN2J5T2lWcTJpTGVmQkxEcHhBeFhWVDN6OXRUTnNjQ0F0dVJnV2xHc0pJQS1Hc2pvNm1SNm1LSHFkb05SN2doamxkMUFrMjE1WFM5YjRvUmZ1RWZZaU5kWEZTWHZrNC1CcE5iRFJRbTNzeklaeU1XcE5jY3FhejJOZGxmNUhVYUNVT0c2ZE8zTm1fYllQc2NKTUFDNnNUUUxwa1pBM29pZ0ZfQ0dHLTFhT0pVMzdsb1JRNGtmVnRwcTFYd0FZNzhOR0hqUmFHY0Z6cWVMMVo2UUVvSk5CNS03VXdJ?oc=5",
+    "source": "Bourse Direct",
     "tone": "négatif",
     "verdict": "Attention, l'actu va contre le signal"
-   }
-  },
-  {
-   "sym": "KER.PA",
-   "name": "Kering",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 175,30 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "KERING Cours Action KER, Cotation Bourse Euronext Paris",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
-    "source": "Boursorama",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   }
-  },
-  {
-   "sym": "ML.PA",
-   "name": "Michelin",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 31,44 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "Engagement et citoyenneté : le parcours d’Antoine Michelin chez les Cadets de la gendarmerie",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYWJCTl93Mi1Hc0ZFMEJwUG1tNkI3VG40SnZYNmxoSks4aEQ0TkVWQV9OZVZYM21mcl9Ca2JPMVdsZ2N0VHpKNU9Va09MVFE5N1Fna1lDSnlZM3FkYTNKU0c0cEcyUU9OdXBfUUxCWWpUcXh3QkhNbmxfa2pJanVBWmRLTzI5aldlYVVxRl82ZVc5QURCbnFxLVRTMHNXN09ucDg0cjdRTGFQNHN1aXc1enRQaklETjIydU50NXZLSC1OYktURk4tbTg0blZNTlU4ZlF4UVFaV3hhQ3BsWjdTbmlCeTRvd0U?oc=5",
-    "source": "L’Écho Républicain",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
    }
   },
   {
@@ -15019,90 +15024,152 @@
    "name": "Teleperformance",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 65,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": null
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 64,92 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": {
+    "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+    "source": "Boursorama",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   }
   },
   {
-   "sym": "AMUN.PA",
-   "name": "Amundi",
+   "sym": "COV.PA",
+   "name": "Covivio",
    "h": "3M",
-   "action": "ATTENDRE_REPLI",
-   "text": "3 mois · 55 % de chances de hausse. Ordre limite entre 93,17 et 94,50. Le cours est etire (1,5 ATR au-dessus de l'EMA 20) : mieux vaut attendre un repli.",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 44,02 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": {
+    "title": "Covivio conserve la note A du CDP sur le climat pour la deuxième année consécutive",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZENISUFJblN3Z3ZVdEJ4NXYzbG90Q1J3MDNGaTlvak11VDZtdlJfOC1GZjRIc2tlSnJ4Z09Uc0ZiZ3dwSENheFJWMzkta1JzN0R1M0R3eVBHcHZLU2oxSWdzRWZORHB0R3VzVUdZeFZCNncyT1M3OURtWUNTemFoSmYtZnc4VGt1RUsyTXlyWnhLOUVNVFFLWGxib1g5bGtkYW9nQzJ0clZGRFZqYnV4TjNDa1RIel9YWVYwaF9jNlN2NlRRLTBQWmo0S2IydXEtM21n?oc=5",
+    "source": "Idéal Investisseur",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   }
+  },
+  {
+   "sym": "IPS.PA",
+   "name": "Ipsos",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 35,10 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": {
+    "title": "IPSOS Cours Action IPS, Cotation Bourse Euronext Paris",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aQURMMksxWjNmbGRJOGZmamIxZ0xwa2o1bEtGTmdUWjkwSkRJdU1VOXl5dHJ6T3pRU2hZc0w2b3k3R1l5V1BLSmZMRG9tWlZ6aEE?oc=5",
+    "source": "Boursorama",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   }
+  },
+  {
+   "sym": "JPM",
+   "name": "JPMorgan",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 329,91 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": null
   },
   {
-   "sym": "COFA.PA",
-   "name": "Coface",
+   "sym": "JNJ",
+   "name": "Johnson & Johnson",
    "h": "3M",
    "action": "ENTRER",
    "text": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
    "ctx": null
   },
   {
-   "sym": "PLX.PA",
-   "name": "Pluxee",
+   "sym": "AMD",
+   "name": "AMD",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 12,57 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 469,64 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": {
+    "title": "AMD (ADVANCED MICRO DEVICES) Cours Action AMD, Cotation Bourse NASDAQ",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VZnBMU0tqbmV5ekY5bE9YS3VVQ1FYOFFFY00yZndPT3V5ek54clJ2X2J6aVhJbkJVb2dqcTZRMWxYTkJXNWo0UEFxOEJCdw?oc=5",
+    "source": "Boursorama",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   }
+  },
+  {
+   "sym": "CSCO",
+   "name": "Cisco",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 101,95 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": {
+    "title": "Thales Alenia Space et Cisco s'allient pour le traitement de données en orbite",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNjJEa2wxWkhjc3ZtNWpzY1laaldjWFgwWURhYkhyZHJseW1tYmM4ZG9CZUNXUFRtQno1RkozbV8tQURzRHBwa2Z4UXRqajdEeXlHTnZLOTRMM1pjdEZ4R1ZXNFlRNnBVbXF1SmJPcmRKb1g2bHFyQkhBdVlnNE94cllEUFBLdk8zcXJManAteUVCR2YtVWdNNlRfa21Jdi1oMWJaSlc5MUxkRnJaMDU2U0pxMXMxOVVnVW05SnRyNjItbUtybFlweVUxMS1BcDJTQ2JBY0JpVzdnS09nOWtEQk5TYmY?oc=5",
+    "source": "Les Echos",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   }
+  },
+  {
+   "sym": "GM",
+   "name": "General Motors",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 85,54 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": null
   }
  ],
  "news": [
   {
-   "title": "Wall Street termine en ordre dispersé, le rebond de la \"tech\" s'estompe",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPME1leE5Yb2hYNHg1RmxKVkhvbURyazFvVF83NWlBQzdoUWVfWHN5dmUtTlNXbDQ0cVBFa2RKVXNrRVRIdzNjQndXSzQxWDlMZnppV2VNLXlfZVNpUFI4MHdjbERRZ19kd3pKWDd2a0FNOVRLRzEwZVd1SGhrV3pOQWtXYVk5MnNVWHhxaUJRc0h1OG9ZRlFWLWNjRkxrYmFldV80YS0xUklvM0JuaW1yLU1iZXVIX3dXUV9WMkZkd2w2LVlRN0pnaw?oc=5",
+   "title": "Accalmie européenne, mais toujours du vert",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLU5CRTVHbnptS3VxaXBoU0c3Z2hkWHc3ejRzR2JIMG83b2NvWWItVkRzMERmRGhSX3hlTEFDSjZTSDlXdmdGSFl4OXN5WVhoSmdGWEZ6a290NVd2RWMwbFB0RzlNMUlGMFFsRGJfTTlmXy1MS2M2WG5HWDEtblViRWVxNkpxdXM4Uk8yRWtiUk0tNV92a0xOYW1hcnpuRmtuLWhEaDlsbldIOEVRQW92c24zcFd6YmVMX0FF0gHAAUFVX3lxTE1HWXJLeXBaUE1jZ19tdk41S3RCajBOT2Z4b0dnc1ZCNWZWZGVTbEltVEpfVDBKaVFhcGlyOXFoMGJBWGZoZnp1VVFXVGhhcURBTHp4aWtNRVpJSVdXT25JS1NHU0JCaXJwWVNYUFBBQTlMRGhCT0daeWtYYWc0ZWlZbUtoakhIX3M5a3lVQjBCMmlRSHBjOFZNR18zQjhGWk5EZUZSLVV2b2NMZjZIUWZWTlJ6eTR1R2pBci11alZ3cQ?oc=5",
+   "source": "Boursorama",
+   "time": 1796289960000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Paris se maintient, soulagement sur le taux d'emprunt français",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT0lfbVpoMWpSN2VKZjhDNjBEMEUyTkUtcVVDdU1XN09EQlY0TzQtZ1RNOFJDT2s4QUFpWHZiRmF6VkhESU5VWW9aQzJwS0VabjIxX0c0T3I5Z3FRQ1ltTnRfVmJZdnVzZ0MwYmNSVUdUUFZPckhWZE4yUWEzbEI3TWd3bV84WHdhclZwby0wR05PUWlkTDFPY0RPbkRDamFIYmFlNHY3ME5KYXE5WWhLTTZvaHBCQVZYcWMtY00xdw?oc=5",
    "source": "Zonebourse",
-   "time": 1796279010000,
+   "time": 1796289401000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Rebond confirmé du CAC 40 mais un peu trop rapide: les seuils techniques à surveiller pour se placer",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZElnVFZXdnFOZ0xLaEs5NlJ6dng4Tzl0czJSLV9Kam1JRHBWb0tKVkJoMEN1b2pZLXA5WWtmU1hBelVlbmRoOWFFelRYOHl1bkZwQjNLcWQxRm5mNlZsYUFLdUxUT3RMX2tURTkxVmhnbHNXUEJxSjNMUnYyOEd3ODFOamRXaEpsSFd6a1Jtb05aR3loaWhmWkEzV1NKMkVkN2tRVVFQektpbXUtMDlEWm5SNzJBTjVnLU11RjRKX054UDVsUUNRRWF5R1d6RXNtamRTY0tlSWRsOVNHMXpRRHZCdw?oc=5",
+   "source": "Le Figaro Bourse",
+   "time": 1796289326000,
    "tone": "positif"
   },
   {
-   "title": "Elis maintenu dans la liste \"A\" du CDP",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONi1LRjVGQ0pzX2o4ZWtPNFdRd2M4RnJlbndKYTJxYThjcEpjYzZwbGtZX3BtNThuTkQ3c25jeXhfcFZHWW9TbHhQMUxvTkl2b1lZbkhBUXF4Zjcta3Z0SzJGVXRfSXlVTS05Z2lLS3pmNDJKRmpOaEVHQzJCa3U2X3AzdU4tQmdBOUx5b0tmMjJtMndpR0NfemVsTzd1WXRqYlVWQ2FUek9NbWVPY1V6Slc1SELSAboBQVVfeXFMTktzQlVwNFd5Ty0tdzBoOFdFZTAwbGF1UmxhWnhqbVBOQWZQcHAwM05faUdRQUZHR2tFa3pMdGVUQW93Mkx5aGhfTWxnY1Y2T1pPendXZXl1NHhWcVB2MEFYdEpxeGYwRW1vTF9xNE5YSUNSMWtvNm1LNjRnZmNjSGM3NGNzcWM4V2tLS1l6WmZQa2pSUUc3Um1Sc2ZuS21OUjE0a2NxZE9RTDdUQW1XQkZNN1lsMk1JNzBn?oc=5",
+   "title": "Wavestone dévisse, les analystes partagés sur le rebond",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNelgweXRFRnI5X0hIbkVHMGQwOVBmU0lFMzJ6YmdvT1RqdkhmemExZ2lXbjY0OWFuV2RZay1rZEthWXVldFozaXc2RF9vbDF5QU5XYV95RXZnbjdWOGFLOWpZZ1NxbVZsNTJSa0lBQmV2N2p4YkQ4QTczeE00VXRCT0cxaXhWSG1oZXdDcy1PemZiT0dIT1RvNnJ0QXVGNnpOUUQ3LV94VTRROEc3bjJVd2txTlpod053Y1NZbXpnaUJPemxmYXN1ajhDQWrSAdIBQVVfeXFMTnhvaVhZV3ctdF8yWWRNNVFrajVHSGI2QWZQZG12M2xXNEp3YXRoa3dWbTRxaWd5ZWVmMnY1QzVoZm0wSHl0UVFBMnBKQkFPdlpZSWJGU0dfeHluN1BEbWNZRm5QWlEySVAySTJNTGw5eVdPZFkzUUFKdkJWSVl0T05NeWJUZ1RVeEEwU2FmaHpfcXNOcmVMOHdVREFvQnN0SnRBX3lwRmNkellDUmhxMkRlSHB0OXlmNUx0YjJkZTRHSFdJZEFBaHNYdWU3STY1MXF3?oc=5",
    "source": "Boursorama",
-   "time": 1796278320000,
+   "time": 1796289240000,
+   "tone": "positif"
+  },
+  {
+   "title": "En portefeuille : Bourse, l'Europe tente de rattraper son retard face à Wall Street - 03/12",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbDlwQm96RWhkdkZhaEt2VHR6Vm5zVFVmczkzeFhtMnB0YVJLNnZuOTU2Nmh2WnF4UWNMMnNzcjR1QWZGS1JwYUg3TDhiQjV2VFZEcEJEaHc4ZkwwMFJZQ2JWT2F5WDhHeGlkSTU2QXhmS0VfdnRoUUZJdUR4TTNFZ3ZELTBXMExhSHlhbHdxb0dEN09nbFkzYXpiWTB0eDZYM1E4Vm0tMkkzOFVuU2gtd0dha3k2dnBaNGYzU01aYURCeTJCUjJfZ0Etc2E1N25OSzVpeG50aFctckFESXc?oc=5",
+   "source": "Orange Actualités",
+   "time": 1796288178000,
    "tone": "neutre"
   },
   {
-   "title": "PUBLICIS GROUPE Cours Action PUB, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KV1FrZlU2RWM2V2VxOWQyT2N5d2cyNnMxTlk4WC13aGh4X0xpZ2xGNEtkUGI4OHZOUXh6YmxqRWdrVXdaVlMzWU9jTXFqN1RqTHc?oc=5",
-   "source": "Boursorama",
-   "time": 1796277469000,
+   "title": "Japanese Yen: Weakness may pause against US Dollar – UOB",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORTRvM0FHaXNFQWQ2am9vQWdpcXpRamdwbU81dnFubWhuOXdOSVp0cXl1Wkg5RnduUlBVUHBNOUptaTNhUUN2YUVqN0ZYLWZsYmlJQmFlcWxKU2JkT3dYMGRLNzNMUEZ6bnhjT3QtQ0VHUVp3c0JOWDAza0RZUlRnMmdsek5NNWRFQlBqdE80ajVGM19KVHQxa215NEEtY2dWcUVXUHk1aU9RZDloOG9Ra3R6Z0lfWmRZaEZJ?oc=5",
+   "source": "tmgm.com",
+   "time": 1796287971000,
+   "tone": "positif"
+  },
+  {
+   "title": "Hier à Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGNRYjdlUF9IOWFKdDgzSkJ2eENLN1A0V2ZrVzBtbklzWE5aSThRNFUtLWo3Tm9hRV9ROFRfVXB2UksySzNjY1A3R2pTTWlZU0ZRMzJYUUJCYzIycXBqSTRqWlpWb0RyZHVYOVphYUpuODJUc1ZnaFZBZTJSLVgyNGFRX2h1aHlhM19yVTdPMTRNRlp1QWxVRUpseW9keWVrRGs2V1llN1JVZXdaZXJJSWQ1dVhwSUFVb05EVW9KMk1JTUtKd2xKLVlTUTB4djFXaVNv?oc=5",
+   "source": "Bourse Direct",
+   "time": 1796284200000,
    "tone": "neutre"
   },
   {
-   "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-   "source": "Boursorama",
-   "time": 1796277467000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Point sur les marchés du 3 décembre : Les prix mondiaux du pétrole continuent d'augmenter, tandis que les prix de l'or sur le marché intérieur continuent de baisser.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWM1aGVzWHA5aVc5RWNkeHBPdDQ2eTRNTHZXTFZWYUJTd0JHek5WVVAzRk85NVRKQ1dta1pRdjdGWXh0dlVubFgxdkpqS0ZoaG1vUEVIaV9vSkdYV1VTWWFRVmFQODRRTzFxeVAwRDdadktHc0tyemt3dDd3bVV5bnNLdlhfR1ZlTFg5dTdJQ3c2YUFZR2pxamh5QlYwOENPd3BoZ0hlUXJMQQ?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1796277126000,
-   "tone": "négatif"
-  },
-  {
-   "title": "meis lance le processus de succession de son directeur général",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeUVneWZvMUc4MEtyRC0xLXlHUXJOdVlKTUszWEtjZHJ4T3BULVQ4Y1FCUGI5ODZTYXMwb3JYdGR4YW9hc2F1RmFwRFBSRjNPdGlCazdQQ3BBa3F3WkVxc2l0TTJJLVItYVQ4VjJZSFpFa19sYjlUX2hOYjFDUXhXd01ER05FenRPdGpmaWZ6MlNGOXlCTnhnZ0dnWEk4c2dJTEhSVVFDQ0FyVXBWZ01LNmFETjNJSkxjVUE3YnJaY3JiOVRuTzFNOTczY08xVHdEbmgtS0NYRdIB3AFBVV95cUxNOEt6aC1VZXBBN1pPYTlfb0hzZlMtZzIwNnBfZGlVSi15TkZiSkI4dktrb2lJbkhYejZMZWZmUzZsUk5veXUyWVU1dnNaZWVQOEY3dU5KRS1yVHpzekoxNGt2SjcyWjlmbERTdW82X21KWlJMczlZN0JndTNtMGNrZlJ2Zm1jTDFYWWNTOGNwMnJsTEVKREs3cjRHOTJKbGx0bTloWHV5VHBlRjFUT0NGck9FNFZESVhsaVVNaXFmb2cxbDNWVWxLUE9SX3dhZFJkd05zczViY3RCU2dS?oc=5",
-   "source": "Boursorama",
-   "time": 1796276940000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Pétrole : les réserves américaines au plus bas depuis 1982",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGF3TUdOYk9JWDRtQVdaM3Bwd3J1aFdvNnZfSWNSeGRMbzRicG1FSC1lOUpZTVo1NVFlME9VaUdrSFk5NmJ5TlJuNmVlRktEODFCRGV0dmc0SG5jQ3BYWndUQnRxbkxGUUNteV9LNjJTcjl0U3ZGcktvc0ZZZHNzMVlnZ2k4bU5FMFE4?oc=5",
-   "source": "Economie Matin",
-   "time": 1796276820000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Bourse en direct, Cours actions et dérivés",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHXzNQY1BSWHVKcnNBSEtMekZnSFZ0RjMtRWtfSGVsZFRxWEFqQTdfa2FVV25jLTVPTURLOWt5T3ZabkR6Y205VGxR?oc=5",
-   "source": "Boursorama",
-   "time": 1796275353000,
-   "tone": "neutre"
+   "title": "Euro: Extends losses against US Dollar amid labour weakness - Danske Bank",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNG5yQzdsUlNvcWpHRXhuZFFrVl8wSHdKSUVZMkpuR0s5ZjVpS2dQcGwwOWctZjJWdXBTcUgxLV9Gc3c3YzZBcUYyeXlPS3pfdVZLaUhtSjRscGdCYzZyRUQ2WlJMblRkNVVOcEFSWjJxLVUyc0FZdzhZWjlMZERaZWFvMTNsWmY2UDYyT1k5VDZXbGkwdjJrWFJPdVRMbEtHRUU4cU1kcGNBTFlRRURzRFNBSzM3WnItM19NSHQ0bmozSy1fSWZHSWxTWndsd2ZoblE?oc=5",
+   "source": "tmgm.com",
+   "time": 1796283651000,
+   "tone": "positif"
   }
  ]
 }
