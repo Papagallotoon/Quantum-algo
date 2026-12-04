@@ -1,45 +1,45 @@
-*Quantum Algo – jeudi 3 décembre 2026*
+*Quantum Algo – vendredi 4 décembre 2026*
 
-• CAC 40 à 8 382 points : +0,3 % à la dernière séance, +2,5 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
-• Pas d'annonce macroéconomique majeure aujourd'hui.
+• CAC 40 à 8 366 points : +0,1 % à la dernière séance, +2,3 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
+• 5 annonce(s) à fort impact aujourd'hui, la première à 14:30 (Employment Change, Canada) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • 10 opportunité(s) retenue(s), surtout sur 3 mois.
 
-*À venir (fort impact)*
-ven. 04/12 14:30 🇨🇦 Employment Change
-ven. 04/12 14:30 🇨🇦 Taux de chômage
-ven. 04/12 14:30 🇺🇸 Salaire horaire moyen (sur un mois)
-ven. 04/12 14:30 🇺🇸 Créations d'emplois non agricoles (NFP)
-ven. 04/12 14:30 🇺🇸 Taux de chômage
+*Agenda (fort impact)*
+14:30 🇨🇦 Employment Change (prévu 19.2K)
+14:30 🇨🇦 Taux de chômage (prévu 6.7%)
+14:30 🇺🇸 Salaire horaire moyen (sur un mois) (prévu 0.3%)
+14:30 🇺🇸 Créations d'emplois non agricoles (NFP) (prévu 92K)
+14:30 🇺🇸 Taux de chômage (prévu 4.1%)
 
 *Opportunités*
-• Carrefour – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,5 %
-  entrée 13,85-13,92, stop 13,12, objectif 15,87, revoir le 09/03
+• Carrefour – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
+  entrée 13,99-14,06, stop 13,25, objectif 16,03, revoir le 08/03
   ⚠ résultats pendant la position
-• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 25,25-25,47, stop 23,09, objectif 29,05, revoir le 09/03
+• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,7 %
+  entrée 25,17-25,39, stop 22,89, objectif 29,07, revoir le 08/03
   ⚠ résultats pendant la position
-• Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,5 %
-  entrée 64,92-65,64, stop 57,69, objectif 77,39, revoir le 09/03
+• Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,4 %
+  entrée 65,30-66,05, stop 57,81, objectif 77,51, revoir le 08/03
   ⚠ résultats pendant la position
-• Covivio – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,6 %
-  entrée 44,02-44,30, stop 41,18, objectif 48,28, revoir le 09/03
+• Covivio – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
+  entrée 43,86-44,16, stop 40,90, objectif 48,31, revoir le 08/03
   ⚠ résultats pendant la position
-• Ipsos – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,3 %
-  entrée 35,10-35,32, stop 32,86, objectif 38,52, revoir le 09/03
+• Eramet – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +2,4 %
+  entrée 17,22-17,80, stop 11,42, objectif 25,93, revoir le 08/03
   ⚠ résultats pendant la position
 
 *À lire*
-• Accalmie européenne, mais toujours du vert (Boursorama)
-• Paris se maintient, soulagement sur le taux d'emprunt français (Zonebourse)
-• Rebond confirmé du CAC 40 mais un peu trop rapide: les seuils techniques à surveiller pour se placer (Le Figaro Bourse)
+• Donald Trump assure que le patron de la Fed aurait évoqué des "chiffres de l'emploi comme on n'en a jamais vu": à une semaine d’une décision très attendue sur les taux d’intérêt, le président américain affirme avoir reçu un appel de Kevin Warsh (BFM)
+• Plus de 33 000 participants à l'offre d'actionnariat salarié d'AXA (Boursorama)
+• Wall Street se prépare aux échanges 23 heures sur 5 jours : ce que les investisseurs doivent savoir (Zonebourse Suisse)
 
-*🎓 Question du jour* : Entre 47 % et 53 %, Quantum Algo considère que…
-A. c'est un signal d'achat fort
-B. il n'a pas d'avis : rester à l'écart
-C. il faut vendre à découvert
-D. les données sont fausses
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q22
+*🎓 Question du jour* : Pourquoi le modèle est-il testé sur des séances qu'il n'a jamais vues ?
+A. Pour aller plus vite
+B. Pour éviter de surestimer sa fiabilité
+C. C'est imposé par la bourse
+D. Pour économiser des données
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q23
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
