@@ -1,6 +1,6 @@
 *Quantum Algo – vendredi 4 décembre 2026*
 
-• CAC 40 à 8 366 points : +0,1 % à la dernière séance, +2,3 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
+• CAC 40 à 8 349 points : −0,2 % à la dernière séance, +1,8 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • 5 annonce(s) à fort impact aujourd'hui, la première à 14:30 (Employment Change, Canada) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • 10 opportunité(s) retenue(s), surtout sur 3 mois.
@@ -13,26 +13,22 @@
 14:30 🇺🇸 Taux de chômage (prévu 4.1%)
 
 *Opportunités*
-• Carrefour – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
-  entrée 13,99-14,06, stop 13,25, objectif 16,03, revoir le 08/03
+• Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
+  entrée 67,00-67,74, stop 59,59, objectif 79,35, revoir le 10/03
   ⚠ résultats pendant la position
-• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,7 %
-  entrée 25,17-25,39, stop 22,89, objectif 29,07, revoir le 08/03
-  ⚠ résultats pendant la position
-• Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,4 %
-  entrée 65,30-66,05, stop 57,81, objectif 77,51, revoir le 08/03
-  ⚠ résultats pendant la position
-• Covivio – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
-  entrée 43,86-44,16, stop 40,90, objectif 48,31, revoir le 08/03
-  ⚠ résultats pendant la position
-• Eramet – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +2,4 %
-  entrée 17,22-17,80, stop 11,42, objectif 25,93, revoir le 08/03
-  ⚠ résultats pendant la position
+• Pluxee – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
+  entrée 12,38-12,48, stop 11,31, objectif 14,59, revoir le 10/03
+• Soitec – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,2 %
+  entrée 105,52-108,14, stop 79,34, objectif 144,80, revoir le 10/03
+• Microsoft – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
+  entrée 459,16-463,76, stop 413,18, objectif 528,12, revoir le 10/03
+• Nvidia – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,8 %
+  entrée 141,18-144,65, stop 106,51, objectif 193,18, revoir le 10/03
 
 *À lire*
-• Donald Trump assure que le patron de la Fed aurait évoqué des "chiffres de l'emploi comme on n'en a jamais vu": à une semaine d’une décision très attendue sur les taux d’intérêt, le président américain affirme avoir reçu un appel de Kevin Warsh (BFM)
-• Plus de 33 000 participants à l'offre d'actionnariat salarié d'AXA (Boursorama)
-• Wall Street se prépare aux échanges 23 heures sur 5 jours : ce que les investisseurs doivent savoir (Zonebourse Suisse)
+• Dollar canadien : biais neutre face au dollar américain - Scotiabank (www.tmgm.com)
+• La plupart des experts prévoient que la Fed relèvera ses taux d'intérêt en décembre. (Vietnam.vn)
+• Wall Street 23/5 dès décembre : horaires et risques (www.leconseilpatrimoine.fr)
 
 *🎓 Question du jour* : Pourquoi le modèle est-il testé sur des séances qu'il n'a jamais vues ?
 A. Pour aller plus vite
