@@ -16,6 +16,8 @@ export const COMMO_LIST = [
   ["RB=F", "Essence (RBOB)", "energie", "⛽", "$ / gallon"],
   ["GC=F", "Or · once", "precieux", "🥇", "$ / once (31,1 g)"],
   ["LINGOT-OR", "Or · lingot 1 kg", "precieux", "🧱", "€ / lingot de 1 kg"],
+  ["LINGOTIN-OR", "Or · lingotin 100 g", "precieux", "🪙", "€ / lingotin de 100 g"],
+  ["NAPOLEON-OR", "Or · pièce Napoléon 20 F", "precieux", "🪙", "€ / pièce (5,81 g d'or fin)"],
   ["SI=F", "Argent", "precieux", "🥈", "$ / once"],
   ["PL=F", "Platine", "precieux", "⚪", "$ / once"],
   ["PA=F", "Palladium", "precieux", "⚪", "$ / once"],
@@ -38,4 +40,9 @@ export const COMMO_LIST = [
   ["HE=F", "Porcs maigres", "elevage", "🐖", "cents / livre"],
 ];
 // series calculees (pas cotees telles quelles chez Yahoo) : lingot d'or de 1 kg en euros = once en dollars x 32,1507 / (euro en dollars)
-export const COMMO_SYNTH = { "LINGOT-OR": { from: "GC=F", fx: "EURUSD=X", mult: 32.1507466, currency: "EUR" } };
+// 1 once troy = 31,1035 g ; Napoleon 20 F = 6,45 g a 900/1000, soit 5,806 g d'or fin
+export const COMMO_SYNTH = {
+  "LINGOT-OR": { from: "GC=F", fx: "EURUSD=X", mult: 1000 / 31.1034768, currency: "EUR" },
+  "LINGOTIN-OR": { from: "GC=F", fx: "EURUSD=X", mult: 100 / 31.1034768, currency: "EUR" },
+  "NAPOLEON-OR": { from: "GC=F", fx: "EURUSD=X", mult: 5.806 / 31.1034768, currency: "EUR" },
+};
