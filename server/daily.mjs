@@ -18,6 +18,7 @@ import { dayPlan } from "../src/quantum/core/daily.js";
 import { signalAge, radar } from "../src/quantum/core/timing.js";
 import { evaluate } from "../src/quantum/core/model.js";
 import { ETF_LIST, ETF_CATS } from "./lib/etfs.mjs";
+import { COMMO_LIST, COMMO_CATS } from "./lib/commodities.mjs";
 import { buildPgm, encryptJson } from "./lib/pgm.mjs";
 import { rowsAt } from "../src/quantum/core/signals.js";
 import { votes as votesOf, familyContrib } from "../src/quantum/core/model.js";
@@ -55,7 +56,8 @@ for (const def of INDEX_DEFS) for (const s of COMPONENTS[def.id] || []) if (!ind
 for (const s of config.extraSymbols || []) if (!indexOf[s]) indexOf[s] = config.extraIndex?.[s] || "^GSPC";
 const stocks = Object.keys(indexOf);
 const indexSyms = [...new Set(INDEX_DEFS.map((d) => d.symbol))];
-const allSyms = [...new Set([...indexSyms, ...stocks])];
+const commoSyms = COMMO_LIST.map((x) => x[0]);
+const allSyms = [...new Set([...indexSyms, ...stocks, ...commoSyms])];
 
 log(`univers : ${stocks.length} valeurs, ${indexSyms.length} indices${FAKE ? " (donnees synthetiques)" : ""}`);
 let data, failed;
@@ -72,6 +74,7 @@ if (Object.keys(data).length < 10) { console.error("Trop peu de donnees, arret s
 const names = {};
 for (const s of allSyms) names[s] = NEWS_NAMES[s] || data[s]?.name || s;
 for (const d of INDEX_DEFS) names[d.symbol] = d.label;
+for (const x of COMMO_LIST) names[x[0]] = x[1];
 
 // indicateurs (avec force relative vs l'indice de reference)
 const items = [];
@@ -89,7 +92,15 @@ for (const s of indexSyms) {
   if (!c || c.close.length < 260) continue;
   bySym[s] = { sym: s, all: computeAll(c, null), close: c.close, time: c.time, c, isIndex: true };
 }
-log(`indicateurs calcules pour ${items.length} valeurs`);
+// matieres premieres : meme analyse que les actions, mais hors pepites et hors apprentissage du modele
+const commoItems = [];
+for (const [s, , k, e, unit] of COMMO_LIST) {
+  const c = data[s];
+  if (!c || c.close.length < 260) continue;
+  const it = { sym: s, all: computeAll(c, null), close: c.close, time: c.time, c, commo: { k, e, unit } };
+  commoItems.push(it); bySym[s] = it;
+}
+log(`indicateurs calcules pour ${items.length} valeurs et ${commoItems.length} matieres premieres`);
 
 // ---------------------------------------------------------------------------
 // 2. Verification des previsions passees
@@ -441,7 +452,7 @@ try {
   buildSite({
     subscribeApi: process.env.SUBSCRIBE_API || config.subscribeApi || null,
     outDir: path.join(HERE, "..", "docs"), templateDir: path.join(HERE, "site"),
-    items, bySym, indexDefs: INDEX_DEFS, components: COMPONENTS, names, model,
+    items, commoItems, commoCats: COMMO_CATS, bySym, indexDefs: INDEX_DEFS, components: COMPONENTS, names, model,
     signals: { ...signals, watchNews: watch }, track, fundamentals, iso, dateLabel,
   });
   log("site genere dans docs/ (" + (SITE_URL || "adresse non configuree") + ")");

@@ -348,8 +348,8 @@
     .brand { flex: 1; font-size: 15px; } .brand .logo { width: 30px; height: 30px; border-radius: 10px; }
     .navnl { height: 36px; padding: 0 11px; font-size: 12px; border-radius: 12px; order: 2; }
     .search { order: 3; flex-basis: 100%; min-width: 0; } .search input { height: 40px; border-radius: 13px; font-size: 14px; }
-    #nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: grid; grid-template-columns: repeat(7, 1fr); gap: 0; padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); border: 0; border-top: 1px solid var(--line); border-radius: 0; background: rgba(13,17,25,.97); backdrop-filter: blur(12px); }
-    #nav a { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 5px 0; font-size: 9.5px; font-weight: 600; border-radius: 10px; min-width: 0; }
+    #nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: grid; grid-template-columns: repeat(8, 1fr); gap: 0; padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); border: 0; border-top: 1px solid var(--line); border-radius: 0; background: rgba(13,17,25,.97); backdrop-filter: blur(12px); }
+    #nav a { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 5px 0; font-size: 9px; font-weight: 600; border-radius: 10px; min-width: 0; }
     #nav a i { display: block; font-size: 19px; line-height: 1; filter: grayscale(.6); opacity: .8; }
     #nav a.on { background: rgba(139,147,255,.14); color: var(--text); } #nav a.on i { filter: none; opacity: 1; }
     #nav a span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
@@ -408,6 +408,7 @@
       <a href="#/" data-r="today"><i>🏠</i><span>Aujourd'hui</span></a>
       <a href="#/indices" data-r="indices"><i>📈</i><span>Marchés</span></a>
       <a href="#/etf" data-r="etf"><i>🧺</i><span>ETF</span></a>
+      <a href="#/matieres" data-r="matieres"><i>🛢️</i><span>Matières</span></a>
       <a href="#/mes-valeurs" data-r="mes-valeurs"><i>❤️</i><span>Mes valeurs</span></a>
       <a href="#/bilan" data-r="bilan"><i>✅</i><span>Bilan</span></a>
       <a href="#/apprendre" data-r="apprendre"><i>🎓</i><span>Apprendre</span></a>
@@ -540,7 +541,7 @@
   var BASE = {};
   function computeBase() {
     HK.forEach(function (h) {
-      var ps = Object.keys(D.stocks).map(function (k) { var e = D.stocks[k].ev[h]; return e ? e.p : null; }).filter(ok).sort(function (a, b) { return a - b; });
+      var ps = Object.keys(D.stocks).filter(function (k) { return !D.stocks[k].commo; }).map(function (k) { var e = D.stocks[k].ev[h]; return e ? e.p : null; }).filter(ok).sort(function (a, b) { return a - b; });
       BASE[h] = ps.length ? ps[ps.length >> 1] : 0.5;
     });
   }
@@ -575,6 +576,7 @@
   var CNAME = { fr: "France", de: "Allemagne", it: "Italie", jp: "Japon", nl: "Pays-Bas", gb: "Royaume-Uni", ch: "Suisse", es: "Espagne", be: "Belgique", us: "États-Unis" };
   function flagSym(sym, big) {
     var s = String(sym || ""), c = SPEC[s];
+    if (/=F$/.test(s)) { var cm = D && D.stocks[s] && D.stocks[s].commo; return cm ? '<span style="font-size:' + (big ? 20 : 15) + 'px;margin-right:6px">' + cm.e + '</span>' : ""; }
     if (!c) { var m = /\.([A-Z]{1,3})$/.exec(s); c = m ? SUF[m[1]] : (s && s.charAt(0) !== "^" ? "us" : null); }
     if (!c) return "";
     var w = big ? 22 : 16, h = big ? 16 : 12;
@@ -1137,6 +1139,48 @@
     }).join("") + '</div>';
   }
 
+  function pageCommo() {
+    var M = D.commo || { cats: {}, list: [] }, C = M.cats || {}, L = (M.list || []).map(function (s) { return D.stocks[s]; }).filter(Boolean);
+    var h = '<h1 class="fun">🛢️ Les matières premières</h1><p class="sub">' + L.length + ' matières premières cotées dans le monde (pétrole, or, blé, café…), analysées chaque matin avec le même modèle que les actions. Cours des contrats à terme en continu.</p>';
+    if (!L.length) return h + '<div class="card empty">Les matières premières arrivent avec la prochaine mise à jour du matin.</div>';
+    var mk = st.mk || "all", pl = st.pl || "all", mp = st.mp || "p";
+    var A = function (a) { return a.plan ? a.plan.action : ""; };
+    var LF = { all: function () { return true; }, vert: function (a) { return A(a) === "ENTRER"; }, presque: function (a) { return /ATTENDRE/.test(A(a)); }, rouge: function (a) { return A(a) === "EVITER"; }, sans: function (a) { return !/ENTRER|ATTENDRE|EVITER/.test(A(a)); } };
+    // tuiles par categorie
+    var avg = function (arr, k) { var v = arr.map(function (a) { return a.perf[k]; }).filter(ok); return v.length ? v.reduce(function (x, y) { return x + y; }, 0) / v.length : null; };
+    h += '<div class="ctx pgmcats">' + Object.keys(C).map(function (k) {
+      var arr = L.filter(function (a) { return a.commo.k === k; }); if (!arr.length) return "";
+      var m = avg(arr, "m1"), y = avg(arr, "ytd");
+      return '<a class="ctxT ' + cls(m) + 'b" data-mk="' + k + '" style="cursor:pointer"><div class="ctxL">' + C[k].emoji + ' ' + esc(C[k].label) + ' · ' + arr.length + '</div><div class="ctxV ' + cls(m) + '">' + sp(m, 1) + '</div><div class="ctxM">moyenne 1 mois · ' + new Date().getFullYear() + ' ' + sp(y, 1) + '</div></a>';
+    }).join("") + '</div>';
+    // filtre par feu
+    var cnt = function (f) { return L.filter(function (a) { return (mk === "all" || a.commo.k === mk) && f(a); }).length; };
+    h += '<div class="card" style="padding:12px 14px"><b style="font-family:var(--fun);font-size:16px;display:block;margin-bottom:8px">🚦 Avis du modèle</b><div class="chips" style="margin:0">' + [["all", "✨ Tous", ""], ["vert", "🟢 Feu vert", "var(--up)"], ["presque", "🟡 Presque", "var(--amber)"], ["rouge", "🔴 À éviter", "var(--down)"], ["sans", "⚪ Sans signal", ""]].map(function (c) {
+      return '<a class="chip' + (pl === c[0] ? " on" : "") + '" data-pl="' + c[0] + '"' + (c[2] && pl !== c[0] ? ' style="color:' + c[2] + '"' : '') + '>' + c[1] + ' <span class="cnt">' + cnt(LF[c[0]]) + '</span></a>';
+    }).join("") + '</div><div class="small dimmer" style="margin-top:6px">🟡 Presque = le modèle est positif mais attend un repli ou une confirmation avant d\'entrer.</div></div>';
+    h += '<div class="chips catc">' + [["all", "✨", "Toutes"]].concat(Object.keys(C).map(function (k) { return [k, C[k].emoji, C[k].label]; })).map(function (c) {
+      var n = c[0] === "all" ? L.length : L.filter(function (a) { return a.commo.k === c[0]; }).length;
+      return n ? '<a class="chip' + (mk === c[0] ? " on" : "") + '" data-mk="' + c[0] + '">' + c[1] + ' ' + esc(c[2]) + ' <span class="cnt">' + n + '</span></a>' : '';
+    }).join("") + '</div>';
+    var list = L.filter(function (a) { return (mk === "all" || a.commo.k === mk) && LF[pl](a); });
+    // les cartes, comme les pepites du jour
+    var pp = function (a) { var e = a.ev[a.plan.h] || {}; return ok(e.p) ? e.p - (a.plan.timing && a.plan.timing.stage === "tardif" ? 0.02 : 0) : -1; };
+    var cards = list.slice().sort(function (a, b) { return pp(b) - pp(a); });
+    h += secT("🔮", "Ce qu'en pense le modèle", "Même analyse et même présentation que les pépites du jour : le feu dit quoi faire, la barre dit à quel point le modèle y croit.");
+    h += cards.length ? '<div class="pgrid">' + cards.map(function (a) { return pickCard(a, null); }).join("") + '</div>' : '<div class="card empty">Aucune matière première avec ces filtres.</div>';
+    // classement par periode
+    var MP = [["d", "Hier", "chg"], ["w", "1 sem.", "w1"], ["m", "1 mois", "m1"], ["q", "3 mois", "m3"], ["y", "Depuis janv.", "ytd"], ["a", "1 an", "y1"]];
+    if (mp === "p") mp = "m";
+    var kk = (MP.filter(function (x) { return x[0] === mp; })[0] || MP[2])[2], val = function (a) { return kk === "chg" ? a.chg : a.perf[kk]; };
+    var rk = list.filter(function (a) { return ok(val(a)); }).sort(function (a, b) { return val(b) - val(a); });
+    h += secT("🏆", "Le classement", "Qui a le plus monté ou baissé sur la période choisie.");
+    h += '<div class="card"><div class="ptabs">' + MP.map(function (x) { return '<a data-mp="' + x[0] + '" class="' + (mp === x[0] ? "on" : "") + '">' + x[1] + '</a>'; }).join("") + '</div>';
+    if (rk.length >= 3) { var col = function (a, medal, cl) { return '<a class="pod ' + cl + '" href="#/v/' + encodeURIComponent(a.sym) + '"><div class="podM">' + medal + '</div><div class="podE">' + a.commo.e + '</div><div class="podN">' + esc(a.name) + '</div><div class="podV ' + cls(val(a)) + '">' + sp(val(a), 1) + '</div><div class="podB"></div></a>'; }; h += '<div class="podium">' + col(rk[1], "🥈", "p2") + col(rk[0], "🥇", "p1") + col(rk[2], "🥉", "p3") + '</div>'; }
+    var mx = Math.max.apply(null, rk.map(function (a) { return Math.abs(val(a)); }).concat([0.1]));
+    h += rk.map(function (a) { return hbar(val(a), mx, "#/v/" + encodeURIComponent(a.sym), a.commo.e + " " + esc(a.name), esc(a.commo.unit)); }).join("") + '</div>';
+    h += '<p class="note">Cours des contrats à terme les plus proches (Yahoo Finance), en dollars. Le modèle a été entraîné sur des actions : sur les matières premières, ses signaux sont à lire avec prudence. Pour investir, on passe en général par un ETF ou un ETC (onglet ETF, catégorie matières premières). Pas un conseil personnalisé.</p>';
+    return h;
+  }
   var ETFD = null;
   function loadEtfd() {
     if (loadEtfd.busy) return; loadEtfd.busy = 1;
@@ -1223,6 +1267,7 @@
     var h = '<div style="display:flex;align-items:center;margin-top:20px"><a class="back" aria-label="Retour" onclick="history.length>1?history.back():location.hash=\'#/\'"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a><div class="grow"><div style="font-size:24px;font-weight:700">' + flagSym(a.sym, true) + esc(a.name) + '</div><div class="mono dimmer small">' + esc(a.sym) + (a.sector ? ' · ' + esc(a.sector).toUpperCase() : '') + '</div></div>' + (D.stocks[a.sym] ? '<span class="heartbtn' + (isW(a.sym) ? ' on' : '') + '" role="button" tabindex="0" data-watch="' + esc(a.sym) + '">' + HEART_SVG + (isW(a.sym) ? 'Suivie' : 'Suivre') + '</span>' : '') + '</div>';
     h += '<div class="pxline" style="display:flex;align-items:baseline;flex-wrap:wrap;column-gap:12px;row-gap:2px;margin-top:10px"><span class="mono" style="font-size:34px;font-weight:700;letter-spacing:-1.4px;white-space:nowrap">' + f2(a.price) + ' <span style="font-size:16px" class="muted">' + esc(a.cur) + '</span></span><span class="mono ' + cls(a.chg) + '">' + sp(a.chg) + '</span><span class="small dimmer">sur la dernière séance</span></div>';
     h += eligHtml(a);
+    if (a.commo) { var cc = ((D.commo || {}).cats || {})[a.commo.k] || {}; h += '<div class="chips" style="margin:8px 0 0"><a class="chip" href="#/matieres">' + (cc.emoji || "") + ' ' + esc(cc.label || "Matière première") + '</a><span class="chip" style="cursor:default">📏 ' + esc(a.commo.unit || "") + '</span><span class="chip" style="cursor:default">📜 Contrat à terme</span></div>'; }
     h += '<div class="tabs"><a data-tab="est" class="' + (st.tab === "est" ? "on" : "") + '">Estimation</a><a data-tab="tech" class="' + (st.tab === "tech" ? "on" : "") + '">Technique</a></div>';
     if (st.tab === "tech") {
       var cats = ["Tous", "Tendance", "Momentum", "Volatilite", "Volume", "Structure", "Chandeliers"], v = a.votes, e = a.ev[st.h];
@@ -1243,7 +1288,7 @@
     if (D.stocks[a.sym] && a.plan) h += briefHtml(briefFor(a, a.plan.h, { base: BASE[a.plan.h] }), "En bref · horizon " + HL[a.plan.h], false);
     h += '<div class="card"><div class="hz">' + HK.map(function (k) {
       var e = a.ev[k]; return '<div data-h="' + k + '" class="' + (k === st.h ? "on" : "") + '"><div class="mono dimmer" style="font-size:10px">' + k + '</div><div style="font-size:17px;font-weight:800" class="' + pcls(e.p, k) + '">' + Math.round(e.p * 100) + '%</div><div class="mono dimmer" style="font-size:10px">' + sp(e.e, 1) + '</div></div>';
-    }).join("") + '</div><p class="small dimmer" style="margin:8px 0 0">En gros : chances sur 100 que l\'action termine plus haut à cet horizon. En petit : variation moyenne attendue. Exemple : 55 % et +1,2 % = un peu plus d\'une chance sur deux de monter, pour un gain moyen attendu d\'environ 1,2 %. Touche un horizon pour mettre à jour le graphique.</p></div>';
+    }).join("") + '</div><p class="small dimmer" style="margin:8px 0 0">En gros : chances sur 100 que ' + (a.commo ? "le cours" : "l\'action") + ' termine plus haut à cet horizon. En petit : variation moyenne attendue. Exemple : 55 % et +1,2 % = un peu plus d\'une chance sur deux de monter, pour un gain moyen attendu d\'environ 1,2 %. Touche un horizon pour mettre à jour le graphique.</p></div>';
     h += '<div class="card">' + chart(a, st.h) + '</div>';
     h += planCard(a);
     h += valoCard(a);
@@ -1279,6 +1324,7 @@
   // Eligibilite SRD / PEA / PEA-PME (actions de Paris)
   function eligHtml(a, small) {
     var e = a.elig;
+    if (a.commo) return '';
     if (!e) return small ? '' : (/\.PA$/.test(a.sym) ? '' : '<div class="elig"><span class="eb off" title="Le SRD n\'existe que pour les actions cotées à Paris">SRD : non (cotée hors Paris)</span></div>');
     var b = function (on, lab, tip) { return '<span class="eb ' + (on ? "on" : "off") + '" title="' + tip + '">' + (on ? "✓ " : "✗ ") + lab + '</span>'; };
     if (small) return e.srd ? '<span class="eb on sm" title="Éligible au SRD">SRD</span>' : '';
@@ -1562,6 +1608,7 @@
     else if (r === "v") html = pageStock(decodeURIComponent(parts[1] || ""));
     else if (r === "indices") html = pageIndices(parts[1]);
     else if (r === "pgm") html = pagePgm(parts[1] ? decodeURIComponent(parts[1]) : null);
+    else if (r === "matieres") html = pageCommo();
     else if (r === "etf") html = pageEtf(parts[1] ? decodeURIComponent(parts[1]) : null);
     else if (r === "bilan") html = pageBilan();
     else if (r === "mes-valeurs") html = pageWatch();
@@ -1574,10 +1621,12 @@
     if (anchor && document.getElementById(anchor)) document.getElementById(anchor).scrollIntoView(); else window.scrollTo(0, 0);
   }
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-h],[data-tab],[data-cat],[data-ep],[data-ec],[data-pk],[data-ps],[data-pt],[data-pl]");
+    var t = e.target.closest("[data-h],[data-tab],[data-cat],[data-ep],[data-ec],[data-pk],[data-ps],[data-pt],[data-pl],[data-mk],[data-mp]");
     if (!t) return;
     if (t.dataset.pk) st.pk = t.dataset.pk;
     if (t.dataset.pl) st.pl = t.dataset.pl;
+    if (t.dataset.mk) st.mk = t.dataset.mk;
+    if (t.dataset.mp) st.mp = t.dataset.mp;
     if (t.dataset.pt) st.pt = t.dataset.pt;
     if (t.dataset.ps) st.ps = t.dataset.ps;
     if (t.dataset.ep) { st.ep = t.dataset.ep; put("ep", st.ep); }

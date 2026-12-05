@@ -57,7 +57,7 @@ function assetData(it, model, extra) {
   };
 }
 
-export function buildSite({ subscribeApi, outDir, templateDir, items, bySym, indexDefs, components, names, model, signals, track, fundamentals, iso, dateLabel }) {
+export function buildSite({ subscribeApi, outDir, templateDir, items, commoItems, commoCats, bySym, indexDefs, components, names, model, signals, track, fundamentals, iso, dateLabel }) {
   fs.mkdirSync(outDir, { recursive: true });
   const indexOfSym = {};
   for (const d of indexDefs) for (const s of components[d.id] || []) (indexOfSym[s] ||= []).push(d.id);
@@ -73,6 +73,15 @@ export function buildSite({ subscribeApi, outDir, templateDir, items, bySym, ind
       earnings: f?.earnings ? new Date(f.earnings).toISOString() : null,
       news: newsBySym[it.sym] || null,
     });
+  }
+  // matieres premieres : meme fiche que les actions (page #/v/SYMBOLE), liste dans l'onglet Matieres
+  const commo = [];
+  for (const it of commoItems || []) {
+    try {
+      const a = assetData(it, model, { name: names[it.sym] });
+      a.commo = it.commo; a.cur = "USD";
+      stocks[it.sym] = a; commo.push(it.sym);
+    } catch (e) { /* matiere suivante */ }
   }
   const indices = [];
   for (const d of indexDefs) {
@@ -91,16 +100,18 @@ export function buildSite({ subscribeApi, outDir, templateDir, items, bySym, ind
     today: { brief: signals.brief || [], agenda: signals.agenda || null, earnings: signals.earnings || null, context: signals.context || [], movers: signals.movers || null, etfs: signals.etfs || [], radar: signals.radar || null, summary: signals.summary || [], news: signals.news || [], picks: (signals.picks || []).map((p) => p.sym), avoid: (signals.avoid || []).map((p) => p.sym) },
     track, indices, stocks,
     etf: { cats: signals.etfCats || {}, list: signals.etfUniverse || [] },
+    commo: { cats: commoCats || {}, list: commo },
   };
   fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data));
   // fichier leger pour l'appli : fondamentaux + niveau habituel des probabilites par horizon
   const base = {};
   for (const h of HORIZON_KEYS) {
-    const ps = Object.values(stocks).map((a) => a.ev?.[h]?.p).filter((v) => v != null && isFinite(v)).sort((a, b) => a - b);
+    const ps = Object.values(stocks).filter((a) => !a.commo).map((a) => a.ev?.[h]?.p).filter((v) => v != null && isFinite(v)).sort((a, b) => a - b);
     base[h] = ps.length ? +ps[ps.length >> 1].toFixed(4) : 0.5;
   }
   const fund = {};
   for (const [sym, a] of Object.entries(stocks)) {
+    if (a.commo) continue;
     const f = { ...(a.fund || {}) }; delete f.cap; delete f.target;
     if (a.earnings) f.earn = a.earnings;
     for (const k of Object.keys(f)) if (f[k] == null) delete f[k];

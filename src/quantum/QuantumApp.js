@@ -19,11 +19,12 @@ import { loadAsync } from "expo-font";
 import { FONTS, FONT_FILES } from "./theme";
 
 // onglets "web" : pages du site, toujours a jour (pepites du jour, ETF, PGM)
-var WEB = { today: "", etf: "etf", pgm: "pgm" };
+var WEB = { today: "", etf: "etf", matieres: "matieres", pgm: "pgm" };
 var TABS = [
   { id: "today", label: "Aujourd'hui", icon: "home" },
   { id: "market", label: "Marchés", icon: "markets" },
   { id: "etf", label: "ETF", icon: "basket" },
+  { id: "matieres", label: "Matières", icon: "barrel" },
   { id: "pgm", label: "PGM", icon: "lock" },
   { id: "news", label: "Actus", icon: "news" },
   { id: "watch", label: "Mes valeurs", icon: "heart" },
