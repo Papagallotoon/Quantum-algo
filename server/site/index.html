@@ -398,6 +398,33 @@
     .hb { grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) 58px; }
     .bubV { font-size: 13px; }
   }
+  .cbrief { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+  .cbT { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 12px 14px; color: inherit; text-decoration: none; min-width: 0; }
+  a.cbT[href]:hover { border-color: var(--line2); background: var(--card2); }
+  .cbL { font-size: 11.5px; color: var(--soft-t); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cbV { font-family: var(--fun); font-size: 22px; font-weight: 800; margin: 4px 0 2px; white-space: nowrap; }
+  .cbS { font-size: 12.5px; color: var(--soft-t); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ctool { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-top: 14px; }
+  .cfl { display: flex; gap: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 4px; }
+  .cfl a { padding: 7px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; color: var(--soft-t); cursor: pointer; white-space: nowrap; }
+  .cfl a.on { background: var(--card2); color: var(--text); }
+  .cfam { padding: 14px 14px 8px; }
+  .cfH { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+  .cfE { width: 42px; height: 42px; border-radius: 14px; background: var(--card2); display: inline-flex; align-items: center; justify-content: center; font-size: 22px; flex: none; }
+  .cfT { font-family: var(--fun); font-size: 18px; font-weight: 700; }
+  .cfV { font-family: var(--fun); font-size: 18px; font-weight: 800; }
+  .crow { display: grid; grid-template-columns: 30px minmax(0, 1fr) 84px 96px 72px 132px; align-items: center; gap: 10px; padding: 9px 4px; border-top: 1px solid var(--line); color: inherit; text-decoration: none; }
+  a.crow:hover { background: var(--card2); border-radius: 12px; }
+  .crow.chd { font-size: 10.5px; text-transform: uppercase; letter-spacing: .5px; color: var(--soft-t); border-top: 0; padding-top: 4px; padding-bottom: 4px; }
+  .crow .r { text-align: right; white-space: nowrap; } .cPx { text-align: right; } .cPx2 { display: none; }
+  .crow.gold .cE { filter: drop-shadow(0 0 6px rgba(255,209,102,.45)); }
+  .cdiv { height: 6px; }
+  .cE { font-size: 20px; text-align: center; }
+  .cN { display: flex; flex-direction: column; min-width: 0; } .cN b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .cN .small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cLt { display: inline-flex; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; padding: 5px 9px; border-radius: 999px; background: var(--card2); white-space: nowrap; }
+  .cLt i { font-style: normal; } .cLt b { font-family: var(--mono, monospace); margin-left: 3px; }
+  .cLt.lg { background: rgba(52,211,153,.15); color: var(--up); } .cLt.ly { background: rgba(255,209,102,.15); color: #FFD166; } .cLt.lo { background: rgba(245,183,64,.15); color: var(--amber); } .cLt.lr { background: rgba(255,107,91,.15); color: var(--down); }
+  @media (max-width: 760px) { .cbrief { grid-template-columns: repeat(2, minmax(0, 1fr)); } .crow { grid-template-columns: 24px minmax(0, 1fr) 68px 58px; gap: 8px; } .crow .r.mono { font-size: 13px; } .cSp, .cPx { display: none; } .cPx2 { display: inline; } .cLt i { display: none; } .ctool { flex-direction: column; align-items: stretch; } .ctool .ptabs, .cfl { overflow-x: auto; flex-wrap: nowrap; } .ctool .ptabs a { white-space: nowrap; } }
 </style>
 </head>
 <body>
@@ -1142,44 +1169,51 @@
   var GOLD = { "GC=F": "🥇 Once", "LINGOT-OR": "🧱 Lingot 1 kg", "LINGOTIN-OR": "🪙 Lingotin 100 g", "NAPOLEON-OR": "🪙 Napoléon 20 F" };
   function pageCommo() {
     var M = D.commo || { cats: {}, list: [] }, C = M.cats || {}, L = (M.list || []).map(function (s) { return D.stocks[s]; }).filter(Boolean);
-    var h = '<h1 class="fun">🛢️ Les matières premières</h1><p class="sub">' + L.length + ' matières premières cotées dans le monde (pétrole, or, blé, café…), analysées chaque matin avec le même modèle que les actions. Cours des contrats à terme en continu.</p>';
+    var h = '<h1 class="fun">🛢️ Les matières premières</h1><p class="sub">' + L.length + ' matières premières mondiales, rangées par famille et analysées chaque matin avec le même modèle que les actions. Clique sur une ligne pour voir sa fiche complète.</p>';
     if (!L.length) return h + '<div class="card empty">Les matières premières arrivent avec la prochaine mise à jour du matin.</div>';
-    var mk = st.mk || "all", pl = st.pl || "all", mp = st.mp || "p";
-    var A = function (a) { return a.plan ? a.plan.action : ""; };
-    var LF = { all: function () { return true; }, vert: function (a) { return A(a) === "ENTRER"; }, presque: function (a) { return /ATTENDRE/.test(A(a)); }, rouge: function (a) { return A(a) === "EVITER"; }, sans: function (a) { return !/ENTRER|ATTENDRE|EVITER/.test(A(a)); } };
-    // tuiles par categorie
-    var avg = function (arr, k) { var v = arr.map(function (a) { return a.perf[k]; }).filter(ok); return v.length ? v.reduce(function (x, y) { return x + y; }, 0) / v.length : null; };
-    h += '<div class="ctx pgmcats">' + Object.keys(C).map(function (k) {
-      var arr = L.filter(function (a) { return a.commo.k === k; }); if (!arr.length) return "";
-      var m = avg(arr, "m1"), y = avg(arr, "ytd");
-      return '<a class="ctxT ' + cls(m) + 'b" data-mk="' + k + '" style="cursor:pointer"><div class="ctxL">' + C[k].emoji + ' ' + esc(C[k].label) + ' · ' + arr.length + '</div><div class="ctxV ' + cls(m) + '">' + sp(m, 1) + '</div><div class="ctxM">moyenne 1 mois · ' + new Date().getFullYear() + ' ' + sp(y, 1) + '</div></a>';
-    }).join("") + '</div>';
-    // filtre par feu
-    var cnt = function (f) { return L.filter(function (a) { return (mk === "all" || a.commo.k === mk) && f(a); }).length; };
-    h += '<div class="card" style="padding:12px 14px"><b style="font-family:var(--fun);font-size:16px;display:block;margin-bottom:8px">🚦 Avis du modèle</b><div class="chips" style="margin:0">' + [["all", "✨ Tous", ""], ["vert", "🟢 Feu vert", "var(--up)"], ["presque", "🟡 Presque", "var(--amber)"], ["rouge", "🔴 À éviter", "var(--down)"], ["sans", "⚪ Sans signal", ""]].map(function (c) {
-      return '<a class="chip' + (pl === c[0] ? " on" : "") + '" data-pl="' + c[0] + '"' + (c[2] && pl !== c[0] ? ' style="color:' + c[2] + '"' : '') + '>' + c[1] + ' <span class="cnt">' + cnt(LF[c[0]]) + '</span></a>';
-    }).join("") + '</div><div class="small dimmer" style="margin-top:6px">🟡 Presque = le modèle est positif mais attend un repli ou une confirmation avant d\'entrer.</div></div>';
-    h += '<div class="chips catc">' + [["all", "✨", "Toutes"]].concat(Object.keys(C).map(function (k) { return [k, C[k].emoji, C[k].label]; })).map(function (c) {
-      var n = c[0] === "all" ? L.length : L.filter(function (a) { return a.commo.k === c[0]; }).length;
-      return n ? '<a class="chip' + (mk === c[0] ? " on" : "") + '" data-mk="' + c[0] + '">' + c[1] + ' ' + esc(c[2]) + ' <span class="cnt">' + n + '</span></a>' : '';
-    }).join("") + '</div>';
-    var list = L.filter(function (a) { return (mk === "all" || a.commo.k === mk) && LF[pl](a); });
-    // les cartes, comme les pepites du jour
-    var pp = function (a) { var e = a.ev[a.plan.h] || {}; return ok(e.p) ? e.p - (a.plan.timing && a.plan.timing.stage === "tardif" ? 0.02 : 0) : -1; };
-    var cards = list.slice().sort(function (a, b) { return pp(b) - pp(a); });
-    h += secT("🔮", "Ce qu'en pense le modèle", "Même analyse et même présentation que les pépites du jour : le feu dit quoi faire, la barre dit à quel point le modèle y croit.");
-    h += cards.length ? '<div class="pgrid">' + cards.map(function (a) { return pickCard(a, null); }).join("") + '</div>' : '<div class="card empty">Aucune matière première avec ces filtres.</div>';
-    // classement par periode
-    var MP = [["d", "Hier", "chg"], ["w", "1 sem.", "w1"], ["m", "1 mois", "m1"], ["q", "3 mois", "m3"], ["y", "Depuis janv.", "ytd"], ["a", "1 an", "y1"]];
-    if (mp === "p") mp = "m";
-    var kk = (MP.filter(function (x) { return x[0] === mp; })[0] || MP[2])[2], val = function (a) { return kk === "chg" ? a.chg : a.perf[kk]; };
-    var rk = list.filter(function (a) { return ok(val(a)); }).sort(function (a, b) { return val(b) - val(a); });
-    h += secT("🏆", "Le classement", "Qui a le plus monté ou baissé sur la période choisie.");
-    h += '<div class="card"><div class="ptabs">' + MP.map(function (x) { return '<a data-mp="' + x[0] + '" class="' + (mp === x[0] ? "on" : "") + '">' + x[1] + '</a>'; }).join("") + '</div>';
-    if (rk.length >= 3) { var col = function (a, medal, cl) { return '<a class="pod ' + cl + '" href="#/v/' + encodeURIComponent(a.sym) + '"><div class="podM">' + medal + '</div><div class="podE">' + a.commo.e + '</div><div class="podN">' + esc(a.name) + '</div><div class="podV ' + cls(val(a)) + '">' + sp(val(a), 1) + '</div><div class="podB"></div></a>'; }; h += '<div class="podium">' + col(rk[1], "🥈", "p2") + col(rk[0], "🥇", "p1") + col(rk[2], "🥉", "p3") + '</div>'; }
-    var mx = Math.max.apply(null, rk.map(function (a) { return Math.abs(val(a)); }).concat([0.1]));
-    h += rk.map(function (a) { return hbar(val(a), mx, "#/v/" + encodeURIComponent(a.sym), a.commo.e + " " + esc(a.name), esc(a.commo.unit)); }).join("") + '</div>';
-    h += '<p class="note">Cours des contrats à terme les plus proches (Yahoo Finance), en dollars. L\'or est donné à la fois à l\'once (31,1 g, en dollars, la cotation mondiale) et en euros pour le lingot de 1 kg, le lingotin de 100 g et la pièce Napoléon 20 F (5,81 g d\'or fin), calculés d\'après l\'once et le cours de l\'euro : c\'est la valeur de l\'or contenu, hors prime et frais du revendeur (la prime du Napoléon est souvent de quelques %). Le modèle a été entraîné sur des actions : sur les matières premières, ses signaux sont à lire avec prudence. Pour investir, on passe en général par un ETF ou un ETC (onglet ETF, catégorie matières premières). Pas un conseil personnalisé.</p>';
+    var pl = st.pl || "all", mp = st.mp || "m";
+    var MP = [["d", "Hier", "chg"], ["w", "1 sem.", "w1"], ["m", "1 mois", "m1"], ["y", "Depuis janv.", "ytd"], ["a", "1 an", "y1"]];
+    if (!MP.some(function (x) { return x[0] === mp; })) mp = "m";
+    var per = MP.filter(function (x) { return x[0] === mp; })[0], val = function (a) { return per[2] === "chg" ? a.chg : a.perf[per[2]]; };
+    var A = function (a) { return a.plan ? a.plan.action : ""; }, P = function (a) { var e = a.plan && a.ev[a.plan.h]; return e ? e.p : null; };
+    var LF = { all: function () { return true; }, vert: function (a) { return A(a) === "ENTRER"; }, presque: function (a) { return /ATTENDRE/.test(A(a)); }, rouge: function (a) { return A(a) === "EVITER"; } };
+    // 1. en bref
+    var byV = L.filter(function (a) { return ok(val(a)); }).sort(function (x, y) { return val(y) - val(x); });
+    var fav = L.filter(function (a) { return A(a) === "ENTRER" && ok(P(a)); }).sort(function (x, y) { return P(y) - P(x); })[0];
+    var nG = L.filter(LF.vert).length, nW = L.filter(LF.presque).length;
+    var tile = function (lab, a, big, sub, c) { return '<a class="cbT"' + (a ? ' href="#/v/' + encodeURIComponent(a.sym) + '"' : '') + '><div class="cbL">' + lab + '</div><div class="cbV ' + (c || "") + '">' + big + '</div><div class="cbS">' + sub + '</div></a>'; };
+    h += '<div class="cbrief">' +
+      (byV[0] ? tile("🚀 Plus forte hausse · " + per[1], byV[0], sp(val(byV[0]), 1), byV[0].commo.e + " " + esc(byV[0].name), cls(val(byV[0]))) : "") +
+      (byV.length ? tile("🥶 Plus forte baisse · " + per[1], byV[byV.length - 1], sp(val(byV[byV.length - 1]), 1), byV[byV.length - 1].commo.e + " " + esc(byV[byV.length - 1].name), cls(val(byV[byV.length - 1]))) : "") +
+      (fav ? tile("🔮 Préférée du modèle", fav, Math.round(P(fav) * 100) + "/100", fav.commo.e + " " + esc(fav.name), "up") : tile("🔮 Préférée du modèle", null, "—", "aucun feu vert aujourd'hui", "")) +
+      tile("🚦 Avis du modèle", null, nG + " 🟢 · " + nW + " 🟡", "sur " + L.length + " matières premières", "") + '</div>';
+    // 2. reglages : periode + feu
+    h += '<div class="ctool"><div class="ptabs" style="margin:0">' + MP.map(function (x) { return '<a data-mp="' + x[0] + '" class="' + (mp === x[0] ? "on" : "") + '">' + x[1] + '</a>'; }).join("") + '</div>' +
+      '<div class="cfl">' + [["all", "Toutes"], ["vert", "🟢 Feu vert"], ["presque", "🟡 Presque"], ["rouge", "🔴 À éviter"]].map(function (c) { return '<a class="' + (pl === c[0] ? "on" : "") + '" data-pl="' + c[0] + '">' + c[1] + '</a>'; }).join("") + '</div></div>';
+    // 3. une carte par famille
+    var any = false;
+    Object.keys(C).forEach(function (k) {
+      var arr = L.filter(function (a) { return a.commo.k === k; }); if (!arr.length) return;
+      var vis = arr.filter(LF[pl] || LF.all); if (!vis.length) return; any = true;
+      var av = arr.map(val).filter(ok), m = av.length ? av.reduce(function (x, y) { return x + y; }, 0) / av.length : null;
+      h += '<div class="card cfam"><div class="cfH"><span class="cfE">' + C[k].emoji + '</span><div class="grow"><div class="cfT">' + esc(C[k].label) + '</div><div class="small dimmer">' + arr.length + ' suivie' + (arr.length > 1 ? 's' : '') + ' · moyenne ' + esc(per[1].toLowerCase()) + '</div></div><div class="cfV ' + cls(m) + '">' + sp(m, 1) + '</div></div>' +
+        '<div class="crow chd"><span></span><span>Matière</span><span class="cSp">3 mois</span><span class="cPx">Cours</span><span class="r">' + esc(per[1]) + '</span><span class="r">Modèle</span></div>';
+      var lastGold = null;
+      vis.forEach(function (a) {
+        var v = val(a), Lt = lightOf(A(a)), p = P(a), g = !!GOLD[a.sym];
+        if (lastGold && !g) h += '<div class="cdiv"></div>';
+        lastGold = g;
+        h += '<a class="crow' + (g ? " gold" : "") + '" href="#/v/' + encodeURIComponent(a.sym) + '"><span class="cE">' + a.commo.e + '</span>' +
+          '<span class="cN"><b>' + esc(a.name) + '</b><span class="small dimmer">' + esc(a.commo.unit) + '<span class="cPx2"> · ' + f2(a.price) + '</span></span></span>' +
+          '<span class="cSp">' + (a.hist ? spark(a.hist.slice(-63), 76, 24, ok(a.perf.m3) && a.perf.m3 >= 0 ? "#34D399" : "#FF6B5B") : '') + '</span>' +
+          '<span class="cPx mono">' + f2(a.price) + '</span>' +
+          '<span class="r mono ' + cls(v) + '" style="font-weight:700">' + sp(v, 1) + '</span>' +
+          '<span class="r"><span class="cLt ' + Lt.c + '" title="' + esc(Lt.t) + '">' + Lt.e + '<i> ' + esc(Lt.t.replace(" !", "")) + '</i>' + (ok(p) ? ' <b>' + Math.round(p * 100) + '</b>' : '') + '</span></span></a>';
+      });
+      h += '</div>';
+    });
+    if (!any) h += '<div class="card empty">Aucune matière première avec ce filtre aujourd\'hui.</div>';
+    h += '<p class="note">🟢 feu vert · 🟡 presque (on attend une confirmation) · 🟠 patience (on attend un repli) · 🔴 à éviter · ⚪ pas de signal. Le nombre = chances de hausse sur 100 à l\'horizon conseillé. Cours des contrats à terme les plus proches (Yahoo Finance), en dollars ; l\'or est aussi donné en euros pour le lingot de 1 kg, le lingotin de 100 g et la pièce Napoléon 20 F (5,81 g d\'or fin) : c\'est la valeur de l\'or contenu, hors prime et frais du revendeur. Le modèle a été entraîné sur des actions : signaux à lire avec prudence. Pas un conseil personnalisé.</p>';
     return h;
   }
   var ETFD = null;
