@@ -1,41 +1,38 @@
-*Quantum Algo – vendredi 4 décembre 2026*
+*Quantum Algo – samedi 5 décembre 2026*
 
-• CAC 40 à 8 349 points : −0,2 % à la dernière séance, +1,8 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• 5 annonce(s) à fort impact aujourd'hui, la première à 14:30 (Employment Change, Canada) : volatilité possible autour de ces horaires.
+• CAC 40 à 8 347 points : −0,2 % à la dernière séance, +1,7 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • 10 opportunité(s) retenue(s), surtout sur 3 mois.
 
-*Agenda (fort impact)*
-14:30 🇨🇦 Employment Change (prévu 19.2K)
-14:30 🇨🇦 Taux de chômage (prévu 6.7%)
-14:30 🇺🇸 Salaire horaire moyen (sur un mois) (prévu 0.3%)
-14:30 🇺🇸 Créations d'emplois non agricoles (NFP) (prévu 92K)
-14:30 🇺🇸 Taux de chômage (prévu 4.1%)
-
 *Opportunités*
-• Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
-  entrée 67,00-67,74, stop 59,59, objectif 79,35, revoir le 10/03
+• Schneider Electric – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,4 %
+  entrée 238,67-240,99, stop 215,47, objectif 277,75, revoir le 09/03
   ⚠ résultats pendant la position
-• Pluxee – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 12,38-12,48, stop 11,31, objectif 14,59, revoir le 10/03
-• Soitec – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,2 %
-  entrée 105,52-108,14, stop 79,34, objectif 144,80, revoir le 10/03
-• Microsoft – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
-  entrée 459,16-463,76, stop 413,18, objectif 528,12, revoir le 10/03
-• Nvidia – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,8 %
-  entrée 141,18-144,65, stop 106,51, objectif 193,18, revoir le 10/03
+• Carrefour – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
+  entrée 13,85-13,92, stop 13,11, objectif 15,90, revoir le 09/03
+  ⚠ résultats pendant la position
+• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,0 %
+  entrée 25,25-25,48, stop 22,98, objectif 29,06, revoir le 09/03
+  ⚠ résultats pendant la position
+• Safran – Entrer (3 mois) : 55 % de chances de hausse, variation attendue +0,3 %
+  entrée 309,56-316,06, stop 286,34, objectif 356,31, revoir le 02/03
+  ⚠ résultats pendant la position
+• Coface – Entrer (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
+  entrée 15,78-15,95, stop 15,19, objectif 17,52, revoir le 02/03
+  ⚠ résultats pendant la position
 
 *À lire*
-• Dollar canadien : biais neutre face au dollar américain - Scotiabank (www.tmgm.com)
-• La plupart des experts prévoient que la Fed relèvera ses taux d'intérêt en décembre. (Vietnam.vn)
-• Wall Street 23/5 dès décembre : horaires et risques (www.leconseilpatrimoine.fr)
+• La Bourse baisse, mais les actions montent (Le Revenu)
+• Bourse : Wall Street décroche, le monde rebondit (Le Revenu)
+• VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Pourquoi le modèle est-il testé sur des séances qu'il n'a jamais vues ?
-A. Pour aller plus vite
-B. Pour éviter de surestimer sa fiabilité
-C. C'est imposé par la bourse
-D. Pour économiser des données
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q23
+*🎓 Question du jour* : Un outil annonce 80 % de réussite régulière en bourse. La bonne réaction ?
+A. Investir tout son capital
+B. Se méfier : c'est très improbable sur la durée
+C. C'est la norme
+D. Demander 90 %
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q24
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
