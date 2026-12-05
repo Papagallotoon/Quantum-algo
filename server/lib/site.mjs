@@ -79,7 +79,7 @@ export function buildSite({ subscribeApi, outDir, templateDir, items, commoItems
   for (const it of commoItems || []) {
     try {
       const a = assetData(it, model, { name: names[it.sym] });
-      a.commo = it.commo; a.cur = "USD";
+      a.commo = it.commo; a.cur = it.c.currency || "USD";
       stocks[it.sym] = a; commo.push(it.sym);
     } catch (e) { /* matiere suivante */ }
   }

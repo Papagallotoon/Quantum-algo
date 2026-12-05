@@ -14,7 +14,8 @@ export const COMMO_LIST = [
   ["NG=F", "Gaz naturel (US)", "energie", "🔥", "$ / MMBtu"],
   ["HO=F", "Fioul domestique", "energie", "⛽", "$ / gallon"],
   ["RB=F", "Essence (RBOB)", "energie", "⛽", "$ / gallon"],
-  ["GC=F", "Or", "precieux", "🥇", "$ / once"],
+  ["GC=F", "Or · once", "precieux", "🥇", "$ / once (31,1 g)"],
+  ["LINGOT-OR", "Or · lingot 1 kg", "precieux", "🧱", "€ / lingot de 1 kg"],
   ["SI=F", "Argent", "precieux", "🥈", "$ / once"],
   ["PL=F", "Platine", "precieux", "⚪", "$ / once"],
   ["PA=F", "Palladium", "precieux", "⚪", "$ / once"],
@@ -36,3 +37,5 @@ export const COMMO_LIST = [
   ["GF=F", "Bovins d'engraissement", "elevage", "🐂", "cents / livre"],
   ["HE=F", "Porcs maigres", "elevage", "🐖", "cents / livre"],
 ];
+// series calculees (pas cotees telles quelles chez Yahoo) : lingot d'or de 1 kg en euros = once en dollars x 32,1507 / (euro en dollars)
+export const COMMO_SYNTH = { "LINGOT-OR": { from: "GC=F", fx: "EURUSD=X", mult: 32.1507466, currency: "EUR" } };

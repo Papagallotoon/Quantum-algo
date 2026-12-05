@@ -18,7 +18,7 @@ import { dayPlan } from "../src/quantum/core/daily.js";
 import { signalAge, radar } from "../src/quantum/core/timing.js";
 import { evaluate } from "../src/quantum/core/model.js";
 import { ETF_LIST, ETF_CATS } from "./lib/etfs.mjs";
-import { COMMO_LIST, COMMO_CATS } from "./lib/commodities.mjs";
+import { COMMO_LIST, COMMO_CATS, COMMO_SYNTH } from "./lib/commodities.mjs";
 import { buildPgm, encryptJson } from "./lib/pgm.mjs";
 import { rowsAt } from "../src/quantum/core/signals.js";
 import { votes as votesOf, familyContrib } from "../src/quantum/core/model.js";
@@ -56,7 +56,7 @@ for (const def of INDEX_DEFS) for (const s of COMPONENTS[def.id] || []) if (!ind
 for (const s of config.extraSymbols || []) if (!indexOf[s]) indexOf[s] = config.extraIndex?.[s] || "^GSPC";
 const stocks = Object.keys(indexOf);
 const indexSyms = [...new Set(INDEX_DEFS.map((d) => d.symbol))];
-const commoSyms = COMMO_LIST.map((x) => x[0]);
+const commoSyms = [...COMMO_LIST.map((x) => x[0]).filter((s) => !COMMO_SYNTH[s]), ...new Set(Object.values(COMMO_SYNTH).map((d) => d.fx))];
 const allSyms = [...new Set([...indexSyms, ...stocks, ...commoSyms])];
 
 log(`univers : ${stocks.length} valeurs, ${indexSyms.length} indices${FAKE ? " (donnees synthetiques)" : ""}`);
@@ -92,12 +92,30 @@ for (const s of indexSyms) {
   if (!c || c.close.length < 260) continue;
   bySym[s] = { sym: s, all: computeAll(c, null), close: c.close, time: c.time, c, isIndex: true };
 }
+// series calculees (lingot d'or en euros...) a partir de la once en dollars et du cours de l'euro
+for (const [s, d] of Object.entries(COMMO_SYNTH)) {
+  const src = data[d.from], fx = data[d.fx];
+  if (!src || !fx) continue;
+  const day = (t) => new Date(t * 1000).toISOString().slice(0, 10);
+  const fxBy = {}; fx.time.forEach((t, k) => { fxBy[day(t)] = fx.close[k]; });
+  const out = { symbol: s, open: [], high: [], low: [], close: [], volume: [], time: [], currency: d.currency };
+  let last = null;
+  const fxDays = Object.keys(fxBy).sort(); let j = 0;
+  src.time.forEach((t, k) => {
+    const dd = day(t);
+    while (j < fxDays.length && fxDays[j] <= dd) { last = fxBy[fxDays[j]]; j++; }
+    if (!last) return;
+    const m = d.mult / last;
+    out.time.push(t); out.open.push(src.open[k] * m); out.high.push(src.high[k] * m); out.low.push(src.low[k] * m); out.close.push(src.close[k] * m); out.volume.push(src.volume[k]);
+  });
+  if (out.close.length) data[s] = out;
+}
 // matieres premieres : meme analyse que les actions, mais hors pepites et hors apprentissage du modele
 const commoItems = [];
 for (const [s, , k, e, unit] of COMMO_LIST) {
   const c = data[s];
   if (!c || c.close.length < 260) continue;
-  const it = { sym: s, all: computeAll(c, null), close: c.close, time: c.time, c, commo: { k, e, unit } };
+  const it = { sym: s, all: computeAll(c, null), close: c.close, time: c.time, c, commo: COMMO_SYNTH[s] ? { k, e, unit, synth: COMMO_SYNTH[s].from } : { k, e, unit } };
   commoItems.push(it); bySym[s] = it;
 }
 log(`indicateurs calcules pour ${items.length} valeurs et ${commoItems.length} matieres premieres`);
