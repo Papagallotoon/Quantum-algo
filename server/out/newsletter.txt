@@ -6,18 +6,19 @@
 • 10 opportunité(s) retenue(s), surtout sur 3 mois.
 
 *Opportunités*
-• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 25,23-25,45, stop 23,05, objectif 28,98, revoir le 10/03
+• Schneider Electric – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,4 %
+  entrée 233,65-235,98, stop 210,36, objectif 270,18, revoir le 10/03
   ⚠ résultats pendant la position
-• Coface – Entrer (3 mois) : 55 % de chances de hausse, variation attendue +0,4 %
-  entrée 15,85-16,02, stop 15,27, objectif 17,55, revoir le 03/03
+• Covivio – Entrer (3 mois) : 55 % de chances de hausse, variation attendue +0,6 %
+  entrée 43,68-44,35, stop 41,29, objectif 48,47, revoir le 03/03
   ⚠ résultats pendant la position
 • Pluxee – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 12,37-12,48, stop 11,30, objectif 14,57, revoir le 10/03
-• Soitec – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,2 %
-  entrée 105,97-108,59, stop 79,79, objectif 145,25, revoir le 10/03
-• Nvidia – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,7 %
-  entrée 141,18-144,65, stop 106,51, objectif 193,18, revoir le 10/03
+  entrée 12,37-12,48, stop 11,30, objectif 14,47, revoir le 10/03
+• SEB – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
+  entrée 53,80-54,27, stop 49,11, objectif 60,83, revoir le 10/03
+  ⚠ résultats pendant la position
+• Microsoft – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
+  entrée 459,16-463,86, stop 412,18, objectif 529,62, revoir le 10/03
 
 *À lire*
 • L’Arabie saoudite baisse ses prix à l’exportation de pétrole vers l’Asie pour le troisième mois consécutif. (Vietnam.vn)
