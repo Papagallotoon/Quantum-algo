@@ -1,235 +1,350 @@
 {
- "date": "2026-12-05",
- "dateLabel": "samedi 5 décembre 2026",
+ "date": "2026-12-06",
+ "dateLabel": "dimanche 6 décembre 2026",
  "picks": [
   {
-   "sym": "SU.PA",
-   "name": "Schneider Electric",
+   "sym": "EDEN.PA",
+   "name": "Edenred",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "actionLabel": "Attendre la confirmation",
    "pUp": 0.5507001533587054,
-   "expPct": 0.44243501894014603,
-   "start": "Acheter si le cours depasse 233,65 en seance (plus haut d'hier)",
-   "zoneLo": 233.64999389648438,
-   "zoneHi": 235.97948900281256,
-   "stop": 210.35504283320262,
-   "target": 270.1834324404625,
-   "rr": 1.5682985744307194,
-   "pTarget": 0.369,
+   "expPct": 1.0952604006943645,
+   "start": "Acheter si le cours depasse 25,23 en seance (plus haut d'hier)",
+   "zoneLo": 25.232846612136424,
+   "zoneHi": 25.451386906309367,
+   "stop": 23.04744367040701,
+   "target": 28.9224251132804,
+   "rr": 1.6882829389001537,
+   "pTarget": 0.356,
    "holdDays": 63,
    "reviewDate": "2027-03-10T08:00:00.000Z",
    "validUntil": "2026-12-11T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.0011735743050699798,
-   "price": 231.3000030517578,
-   "chg": -2.7742711282280896,
-   "sizePct": 10.030070175368213,
-   "riskPct": 9.97001997509244,
-   "gainPct": 15.635968113983267,
+   "expectancy": 0.4254012620695991,
+   "price": 25.15999984741211,
+   "chg": 1.0441776420283544,
+   "sizePct": 11.54608430798966,
+   "riskPct": 8.660944899804864,
+   "gainPct": 14.622125509094856,
    "perf": {
-    "w1": 5.040874776271997,
-    "m1": 1.514152668784563,
-    "m3": -22.79706330451785,
-    "ytd": -1.5325631921101701
+    "w1": -0.19833097531265498,
+    "m1": -0.039730746331045896,
+    "m3": -12.058723136451754,
+    "ytd": 33.05129587748428
    },
-   "support": 215.5,
-   "resistance": 246.3000030517578,
-   "sma50": 246.80800048828124,
-   "sma200": 266.68050033569335,
-   "rsi": 46.66819041294622,
-   "vol": 37.614499325643024,
-   "rs63": -23.15075398683586,
+   "support": 23.889999389648438,
+   "resistance": 26.260000228881836,
+   "sma50": 26.161799812316893,
+   "sma200": 24.122049984931945,
+   "rsi": 48.00796736616368,
+   "vol": 34.51137353388471,
+   "rs63": -12.412413818769764,
    "pros": [
     "Negative Volume Index",
-    "Force relative 3 mois vs indice (%)",
-    "ADX (14) directionnel"
-   ],
-   "cons": [
     "Croisement SMA 50 / 200",
     "SMA 200"
    ],
+   "cons": [
+    "Momentum 6 mois (%)",
+    "Ease of Movement"
+   ],
    "why": [
     "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,44 %."
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,10 %."
    ],
    "day": {
     "ref": {
-     "high": 233.65,
-     "low": 229.75,
-     "close": 231.3
+     "high": 25.16,
+     "low": 24.78,
+     "close": 25.16
     },
-    "pivot": 231.57,
-    "r1": 233.38,
-    "r2": 235.47,
-    "s1": 229.48,
-    "s2": 227.67,
-    "atr": 7.76,
+    "pivot": 25.03,
+    "r1": 25.29,
+    "r2": 25.41,
+    "s1": 24.91,
+    "s2": 24.65,
+    "atr": 0.73,
     "range": {
-     "lo": 225.48,
-     "hi": 237.12
+     "lo": 24.61,
+     "hi": 25.71
     },
     "up": {
-     "trigger": 233.38,
-     "stop": 231.57,
-     "target": 236.11,
-     "text": "Si le cours dépasse 233,38 en séance : achat possible, stop 231,57, objectif 236,11. Contre la tendance de fond : taille réduite."
+     "trigger": 25.16,
+     "stop": 25.03,
+     "target": 25.41,
+     "text": "Si le cours dépasse 25,16 en séance : achat possible, stop 25,03, objectif 25,41. Contre la tendance de fond : taille réduite."
     },
     "down": {
-     "trigger": 229.75,
-     "stop": 231.57,
-     "target": 227.03,
-     "text": "S'il passe sous 229,75 : pas d'achat, et sortie si tu détiens (objectif bas 227,03, invalidé au-dessus de 231,57)."
+     "trigger": 24.91,
+     "stop": 25.03,
+     "target": 24.65,
+     "text": "S'il passe sous 24,91 : pas d'achat, et sortie si tu détiens (objectif bas 24,65, invalidé au-dessus de 25,03)."
     },
     "trendUp": false,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 229,75 et 233,38 : rien à faire, c'est du bruit."
+    "flat": "Entre 24,91 et 25,16 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
     "since": 1789110000,
-    "gainPct": -20.54,
+    "gainPct": -10.14,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 27.800482,
-    "fpe": 18.367056,
-    "eps": 8.32,
-    "epsFwd": 12.5932,
-    "yield": 1.82,
-    "rating": "1.5 - Buy",
+    "pe": 12.213593,
+    "fpe": 10.453107,
+    "eps": 2.06,
+    "epsFwd": 2.40694,
+    "yield": 5.29,
+    "rating": "2.2 - Buy",
     "target": null,
-    "hi52": 312.3,
-    "lo52": 215.5
+    "hi52": 30.85,
+    "lo52": 15.23
    },
-   "earningsWarning": "Résultats prévus le 18/02/2027 (date estimée) : risque de forte variation pendant la position.",
+   "earningsWarning": "Résultats prévus le 02/03/2027 : risque de forte variation pendant la position.",
+   "news": [],
+   "ctx": null,
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 25,23 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+  },
+  {
+   "sym": "TEP.PA",
+   "name": "Teleperformance",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
+   "pUp": 0.5507001533587054,
+   "expPct": 0.7102288591537498,
+   "start": "Acheter si le cours depasse 67,00 en seance (plus haut d'hier)",
+   "zoneLo": 67,
+   "zoneHi": 67.74070034426433,
+   "stop": 59.59299655735669,
+   "target": 79.39410993744693,
+   "rr": 1.6732960951647526,
+   "pTarget": 0.35975,
+   "holdDays": 63,
+   "reviewDate": "2027-03-10T08:00:00.000Z",
+   "validUntil": "2026-12-11T08:00:00.000Z",
+   "cur": "EUR",
+   "expectancy": 0.4033293020359873,
+   "price": 66.0199966430664,
+   "chg": 3.5120694679232844,
+   "sizePct": 9.045493298176458,
+   "riskPct": 11.055229018870609,
+   "gainPct": 18.49867154842825,
+   "perf": {
+    "w1": -3.9569410899512714,
+    "m1": -18.292086448590627,
+    "m3": -4.3188454448312985,
+    "ytd": 6.759373350848197
+   },
+   "support": 63.70000076293945,
+   "resistance": 73.68000030517578,
+   "sma50": 72.26280059814454,
+   "sma200": 62.97465002059936,
+   "rsi": 42.291412292497974,
+   "vol": 59.845021350240515,
+   "rs63": -4.672536127149307,
+   "pros": [
+    "Croisement SMA 50 / 200",
+    "SMA 200",
+    "Force relative 3 mois vs indice (%)"
+   ],
+   "cons": [
+    "Negative Volume Index",
+    "Chaikin Money Flow"
+   ],
+   "why": [
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,71 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 67,
+     "low": 64.22,
+     "close": 66.02
+    },
+    "pivot": 65.75,
+    "r1": 67.27,
+    "r2": 68.53,
+    "s1": 64.49,
+    "s2": 62.97,
+    "atr": 2.47,
+    "range": {
+     "lo": 64.17,
+     "hi": 67.87
+    },
+    "up": {
+     "trigger": 67,
+     "stop": 65.75,
+     "target": 68.88,
+     "text": "Si le cours dépasse 67,00 en séance : achat possible, stop 65,75, objectif 68,88. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 64.49,
+     "stop": 65.75,
+     "target": 62.61,
+     "text": "S'il passe sous 64,49 : pas d'achat, et sortie si tu détiens (objectif bas 62,61, invalidé au-dessus de 65,75)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [],
+    "flat": "Entre 64,49 et 67,00 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1789110000,
+    "gainPct": -4.4,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 8.346396,
+    "fpe": 4.872227,
+    "eps": 7.91,
+    "epsFwd": 13.55027,
+    "yield": 6.82,
+    "rating": "2.9 - Hold",
+    "target": null,
+    "hi52": 82.7,
+    "lo52": 43.65
+   },
+   "earningsWarning": "Résultats prévus le 25/02/2027 (date estimée) : risque de forte variation pendant la position.",
    "news": [
     {
-     "title": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+     "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
      "source": "Boursorama",
-     "time": 1796467959000,
-     "tone": "neutre"
-    },
-    {
-     "title": "LEGRAND Cours Action LR, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ad1dZVGJtUmR1Q0NOSEl4dHY3akowT25ncm1LcVJEVEVZSGJZRXlVS09Wc1FGMC1rSG9zZlNHTEN5M1c0NnE0cVpWeWhSQUJH?oc=5",
-     "source": "Boursorama",
-     "time": 1796466635000,
+     "time": 1796464537000,
      "tone": "neutre"
     }
    ],
-   "ctx": null,
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 233,65 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+   "ctx": {
+    "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+    "source": "Boursorama",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   },
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 67,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
-   "sym": "COV.PA",
-   "name": "Covivio",
+   "sym": "COFA.PA",
+   "name": "Coface",
    "h": "3M",
    "action": "ENTRER",
    "actionLabel": "Entrer",
    "pUp": 0.5507001533587054,
-   "expPct": 0.574816418537849,
+   "expPct": 0.43131494896613276,
    "start": "Des la prochaine seance",
-   "zoneLo": 43.68085489151257,
-   "zoneHi": 44.35165782977192,
-   "stop": 41.28513011201485,
-   "target": 48.472304450508005,
-   "rr": 1.5000000000000013,
-   "pTarget": 0.287,
+   "zoneLo": 15.853042282964092,
+   "zoneHi": 16.016783460654697,
+   "stop": 15.26825236264051,
+   "target": 17.54439074759747,
+   "rr": 2.243527156580579,
+   "pTarget": 0.307,
    "holdDays": 63,
    "reviewDate": "2027-03-03T08:00:00.000Z",
    "validUntil": "2026-12-08T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.01825427697485088,
-   "price": 44.15999984741211,
-   "chg": 0.22695976169830878,
-   "sizePct": 15.360695931257526,
-   "riskPct": 6.510121705912407,
-   "gainPct": 9.76518255886862,
+   "expectancy": 0.01916469720426256,
+   "price": 15.970000267028809,
+   "chg": 0.44025566149670237,
+   "sizePct": 22.757460574035598,
+   "riskPct": 4.394163385439051,
+   "gainPct": 9.858424885684567,
    "perf": {
-    "w1": 1.2379663657731577,
-    "m1": -2.344098506582337,
-    "m3": -9.914321837958795,
-    "ytd": -22.04766344580079
+    "w1": 0.7570970515519582,
+    "m1": -0.6222739868975702,
+    "m3": -1.0532783708074978,
+    "ytd": 1.7197481595148556
    },
-   "support": 40.400001525878906,
-   "resistance": 46.099998474121094,
-   "sma50": 43.98280014038086,
-   "sma200": 51.14345006942749,
-   "rsi": 51.98494984231667,
-   "vol": 18.512965967524483,
+   "support": 15.5,
+   "resistance": 16.280000686645508,
+   "sma50": 15.823999996185302,
+   "sma200": 15.684500007629394,
+   "rsi": 52.821359896658926,
+   "vol": 12.746927891709623,
    "rs63": null,
    "pros": [
     "Negative Volume Index",
-    "Chaikin Money Flow",
-    "ADX (14) directionnel"
-   ],
-   "cons": [
     "Croisement SMA 50 / 200",
     "SMA 200"
    ],
+   "cons": [
+    "Chaikin Money Flow",
+    "Momentum 6 mois (%)"
+   ],
    "why": [
     "Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,57 %."
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,43 %."
    ],
    "day": {
     "ref": {
-     "high": 44.6,
-     "low": 44.16,
-     "close": 44.16
+     "high": 16.08,
+     "low": 15.89,
+     "close": 15.97
     },
-    "pivot": 44.31,
-    "r1": 44.45,
-    "r2": 44.75,
-    "s1": 44.01,
-    "s2": 43.87,
-    "atr": 0.96,
+    "pivot": 15.98,
+    "r1": 16.07,
+    "r2": 16.17,
+    "s1": 15.88,
+    "s2": 15.79,
+    "atr": 0.23,
     "range": {
-     "lo": 43.44,
-     "hi": 44.88
+     "lo": 15.79,
+     "hi": 16.15
     },
     "up": {
-     "trigger": 44.45,
-     "stop": 44.31,
-     "target": 44.75,
-     "text": "Si le cours dépasse 44,45 en séance : achat possible, stop 44,31, objectif 44,75."
+     "trigger": 16.07,
+     "stop": 15.98,
+     "target": 16.2,
+     "text": "Si le cours dépasse 16,07 en séance : achat possible, stop 15,98, objectif 16,20."
     },
     "down": {
-     "trigger": 44.16,
-     "stop": 44.31,
-     "target": 43.87,
-     "text": "S'il passe sous 44,16 : pas d'achat, et sortie si tu détiens (objectif bas 43,87, invalidé au-dessus de 44,31). Contre la tendance de fond : souvent un simple repli."
+     "trigger": 15.89,
+     "stop": 15.98,
+     "target": 15.76,
+     "text": "S'il passe sous 15,89 : pas d'achat, et sortie si tu détiens (objectif bas 15,76, invalidé au-dessus de 15,98). Contre la tendance de fond : souvent un simple repli."
     },
     "trendUp": true,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 44,16 et 44,45 : rien à faire, c'est du bruit."
+    "flat": "Entre 15,89 et 16,07 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
     "since": 1789110000,
-    "gainPct": -7.38,
+    "gainPct": 0.38,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 7.510204,
-    "fpe": 8.802143,
-    "eps": 5.88,
-    "epsFwd": 5.01696,
-    "yield": 8.49,
-    "rating": "2.3 - Buy",
+    "pe": 11.82963,
+    "fpe": 9.696241,
+    "eps": 1.35,
+    "epsFwd": 1.64703,
+    "yield": 7.83,
+    "rating": "2.0 - Buy",
     "target": null,
-    "hi52": 62.8,
-    "lo52": 40.4
+    "hi52": 17.62,
+    "lo52": 14.19
    },
-   "earningsWarning": "Résultats prévus le 17/02/2027 : risque de forte variation pendant la position.",
-   "news": [],
+   "earningsWarning": "Résultats prévus le 18/02/2027 : risque de forte variation pendant la position.",
+   "news": [
+    {
+     "title": "La cheffe du MI6 appelle à l'action face au \"danger réel\" de l'IA",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWRmQ2kwWXNzZWZHNFRfVElUdXB6TlVOOTI5R0ZVMGZmbHg2ZUJIeW9SbDJzcVk0ZHlvaDRubGNTRlY2a3FFOVFfa0NCQUN2R1p3MktNel9EWmpNblVzeEJqM2V4RkY1cXNVemplX1lPNEMxNHVNbUlYeUFVd2k1aTVBUUtxQzFIVkM2ME5tekw2TUwyLWEzRDJNVTlqdw?oc=5",
+     "source": "Medias24",
+     "time": 1796467860000,
+     "tone": "neutre"
+    }
+   ],
    "ctx": null,
    "summary": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies."
   },
@@ -245,19 +360,19 @@
    "zoneLo": 12.369999885559082,
    "zoneHi": 12.47655801456105,
    "stop": 11.30441859553941,
-   "target": 14.473765938818852,
-   "rr": 1.9742895947628094,
-   "pTarget": 0.3375,
+   "target": 14.62653262046629,
+   "rr": 2.1176542381534778,
+   "pTarget": 0.325,
    "holdDays": 63,
    "reviewDate": "2027-03-10T08:00:00.000Z",
    "validUntil": "2026-12-11T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.3017174038831993,
+   "expectancy": 0.5933918703168102,
    "price": 12.319999694824219,
    "chg": 1.0664488836416464,
    "sizePct": 11.60868720332985,
    "riskPct": 8.614238479206836,
-   "gainPct": 17.007001396303465,
+   "gainPct": 18.241978623957127,
    "perf": {
     "w1": -2.839121464410499,
     "m1": 1.39917762659576,
@@ -315,18 +430,7 @@
     "trendUp": false,
     "state": null,
     "now": null,
-    "alerts": [
-     {
-      "kind": "news",
-      "level": "mid",
-      "title": "Actualité chargée (2 articles, tonalité partagée)",
-      "rules": [
-       "Une grosse actu crée un écart à l'ouverture : regarde où le cours se situe à 10 h.",
-       "Au-dessus de 12,37 → le marché valide la nouvelle : achat possible, stop 12,28.",
-       "Sous 12,20 → le marché la sanctionne : pas d'achat."
-      ]
-     }
-    ],
+    "alerts": [],
     "flat": "Entre 12,20 et 12,37 : rien à faire, c'est du bruit."
    },
    "timing": {
@@ -338,38 +442,17 @@
    },
    "fund": {
     "pe": 10.181818,
-    "fpe": 8.148202,
+    "fpe": 8.164996,
     "eps": 1.21,
-    "epsFwd": 1.51199,
+    "epsFwd": 1.50888,
     "yield": 5.28,
     "rating": "2.8 - Hold",
     "target": null,
     "hi52": 16.37,
     "lo52": 9.905
    },
-   "news": [
-    {
-     "title": "Pluxee à la hausse",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTMwT0pRUzVzT2FPM2U4d2phdndOMVBnRjFDYmNWTmYyMlZLWEdFNWstQi1CTDJxaTRtSC02SGd5bzRQOUIzc3VLWDRKWUVSTndUeFRINEQwcUNrbkVIOV9QMm5Nb1NVcjVyOUl4QWFXd0c0cjZoY05EaElSOXVvNmlMUDU?oc=5",
-     "source": "Boursier.com",
-     "time": 1796402925000,
-     "tone": "positif"
-    },
-    {
-     "title": "Titres-restaurant : nouvelle offensive judiciaire dans l'affaire des 415 millions d'euros d'amendes",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZGgyTnFtbGMzRFBvVVNLRy0wck9EQlVPdWFPNGRLamd1OHRhUWlxNEJRcndwNTRCUkstQVhLMEJRWnA0SVNNbmtxR3NMdjVZZVFkVXR5TWI2RTllTmp2QW1LanhnUm12TXM2V2ZYbE8xY2pUT3BUSUExLTc2c04weHUwdHpERHIySW5pV29hRnRtVUhKQ2VIZWFVR2d3R3RGeWJSajZGVW9SN3ZBSUQ3RThZMDFGTS1hS19qN0RjU0Nxa253cDFNR1FVcXdoVHFOVnVaNUhReGYwNjVyMmpvYXNTVQ?oc=5",
-     "source": "Idéal Investisseur",
-     "time": 1796390580000,
-     "tone": "négatif"
-    }
-   ],
-   "ctx": {
-    "title": "Pluxee à la hausse",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTMwT0pRUzVzT2FPM2U4d2phdndOMVBnRjFDYmNWTmYyMlZLWEdFNWstQi1CTDJxaTRtSC02SGd5bzRQOUIzc3VLWDRKWUVSTndUeFRINEQwcUNrbkVIOV9QMm5Nb1NVcjVyOUl4QWFXd0c0cjZoY05EaElSOXVvNmlMUDU?oc=5",
-    "source": "Boursier.com",
-    "tone": "positif",
-    "verdict": "L'actu va dans le même sens"
-   },
+   "news": [],
+   "ctx": null,
    "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 12,37 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
@@ -386,12 +469,12 @@
    "stop": 49.114770553701604,
    "target": 60.82784226209896,
    "rr": 1.5,
-   "pTarget": 0.34075,
+   "pTarget": 0.3375,
    "holdDays": 63,
    "reviewDate": "2027-03-10T08:00:00.000Z",
    "validUntil": "2026-12-11T08:00:00.000Z",
    "cur": "EUR",
-   "expectancy": 0.0455558937398704,
+   "expectancy": 0.01925462420886609,
    "price": 53.04999923706055,
    "chg": 0.8555147832577381,
    "sizePct": 11.482897180269577,
@@ -465,9 +548,9 @@
     "factor": 1
    },
    "fund": {
-    "pe": 24.334862,
+    "pe": 25.142181,
     "fpe": 7.218669,
-    "eps": 2.18,
+    "eps": 2.11,
     "epsFwd": 7.349,
     "yield": 5.28,
     "rating": null,
@@ -478,24 +561,17 @@
    "earningsWarning": "Résultats prévus le 24/02/2027 : risque de forte variation pendant la position.",
    "news": [
     {
-     "title": "SEB Cours Action SK, Cotation Bourse Euronext Paris",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
-     "source": "Boursorama",
-     "time": 1796451715000,
+     "title": "EBITDA par action de Sebata Holdings Limited – JSE:SEB",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFVtTERQQWhKc1d3d1BmUEd0Q1dpS21Sa01UOFQwTHR1ZUZyaGg2NHJ5LVpPUjVlMUVXQWhEMlc1R3VHWC1BanhiR2c0WmZ6OTMyc0xkajBPZGpjRlBQZkVaRkc0ZF9YbWRMTXFhb2VERFIyTFM1amZKM184NjlxektKLXFJbjU1Wm53ZU1mNTFZU0lveUtpaA?oc=5",
+     "source": "TradingView",
+     "time": 1796463473000,
      "tone": "neutre"
-    },
-    {
-     "title": "Journée en légère hausse pour Seb",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlViUGpXREF4elN0R3ExeGlPYi0ySERCTWFuSFM1azIwempLczE3MFBWRjNoTjh6NWNER1B6UXljWHJrcjdFQkdIVThZa2xEZkItMzVrczg0ajJtem1wZ2FpdGRjWkFEZS1QZjdJRDBMSzUySE5oQ2J0c2g1TG1EQVd4eVBpbW00ZUE?oc=5",
-     "source": "Boursier.com",
-     "time": 1796403010000,
-     "tone": "positif"
     }
    ],
    "ctx": {
-    "title": "SEB Cours Action SK, Cotation Bourse Euronext Paris",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
-    "source": "Boursorama",
+    "title": "EBITDA par action de Sebata Holdings Limited – JSE:SEB",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFVtTERQQWhKc1d3d1BmUEd0Q1dpS21Sa01UOFQwTHR1ZUZyaGg2NHJ5LVpPUjVlMUVXQWhEMlc1R3VHWC1BanhiR2c0WmZ6OTMyc0xkajBPZGpjRlBQZkVaRkc0ZF9YbWRMTXFhb2VERFIyTFM1amZKM184NjlxektKLXFJbjU1Wm53ZU1mNTFZU0lveUtpaA?oc=5",
+    "source": "TradingView",
     "tone": "neutre",
     "verdict": "Actu à lire avant d'acheter"
    },
@@ -515,12 +591,12 @@
    "stop": 412.1840090295894,
    "target": 529.6239956108893,
    "rr": 1.4999999999999993,
-   "pTarget": 0.26925,
+   "pTarget": 0.278,
    "holdDays": 63,
    "reviewDate": "2027-03-10T14:30:00.000Z",
    "validUntil": "2026-12-11T14:30:00.000Z",
    "cur": "USD",
-   "expectancy": 0.03722565930993671,
+   "expectancy": 0.12252161081533691,
    "price": 450,
    "chg": -3.6629457489942063,
    "sizePct": 9.774354055810614,
@@ -595,9 +671,9 @@
    },
    "fund": {
     "pe": 23.486431,
-    "fpe": 18.592152,
+    "fpe": 18.573696,
     "eps": 19.16,
-    "epsFwd": 24.20376,
+    "epsFwd": 24.22781,
     "yield": 0.87,
     "rating": "1.3 - Strong Buy",
     "target": null,
@@ -606,21 +682,27 @@
    },
    "news": [
     {
-     "title": "Au New Jersey, les voisins d’un datacenter disent sentir leurs murs vibrer chaque nuit",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85cXZyOUhXTUFHU243S203dkdoYWV1LTUyZW1MQkIxZXBnWHpzTHpTYkM2YnRwWVRSUUFtLVlGVDZDdnFIMkVWWGg4VjhKaU9mSzZ3TTFtWXVYUGxvZkJWUDJUZmhFSk1MSmFpd3NaRGxKMUgwYW5ZdkdYczM?oc=5",
-     "source": "Pause Hardware",
-     "time": 1796485384000,
+     "title": "Les ambitions de Microsoft en matière d’IA privent ces familles de sommeil, selon une plainte",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlRuUTFKRUZjSm14UDJYOHFRcGQycDNKSHdHdXRsWHJjcEtsNUR4RXJKb2M5UUsxS2E3NXBpdHB1RllDUG1LUnMxaml6U05RME8xUUVZRElwNDlyd2R2Q21OR3lVeXVPSVhsS3hNYTRHZHZ5TlJ0SlJHamxJeDNzenpsY0tiRmhicjNCTkdZa2ZCczIzX0twS2R0bS1WQkhtUlQ3R3l0dzA0LUVGWC1ERXF6ZW1fZzdoLVcxZkFacF9rRFpOc1E0TFJuMURnOE95bWtN?oc=5",
+     "source": "Notebookcheck.fr",
+     "time": 1796530080000,
      "tone": "neutre"
     },
     {
-     "title": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High.",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDVtbVRVUEhNWG9lVTJkRkJ4OXV5SEJFU2poWVA4eG9aQWtjRGt1cGs2aXNzUzgtb3JIWmFNSkVYeXpXaFFnZXRFd2FmeHpjaWppbzc0TEI3dl9aeG9seHU4UVhyTDF3aUtjeXgxa3ZON3BxSkl1VnBtdFEtdEU4Y2U4YjIxQUFVQWpCallBYmxTU0YxT1NZbjB6d1haTzN1cWExLXVUUFNpQkNlSXp3OHZMRXVJYXZabHRxS05n?oc=5",
-     "source": "TIKR.com",
-     "time": 1796474851000,
+     "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+     "source": "Boursorama",
+     "time": 1796529865000,
      "tone": "neutre"
     }
    ],
-   "ctx": null,
+   "ctx": {
+    "title": "Les ambitions de Microsoft en matière d’IA privent ces familles de sommeil, selon une plainte",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlRuUTFKRUZjSm14UDJYOHFRcGQycDNKSHdHdXRsWHJjcEtsNUR4RXJKb2M5UUsxS2E3NXBpdHB1RllDUG1LUnMxaml6U05RME8xUUVZRElwNDlyd2R2Q21OR3lVeXVPSVhsS3hNYTRHZHZ5TlJ0SlJHamxJeDNzenpsY0tiRmhicjNCTkdZa2ZCczIzX0twS2R0bS1WQkhtUlQ3R3l0dzA0LUVGWC1ERXF6ZW1fZzdoLVcxZkFacF9rRFpOc1E0TFJuMURnOE95bWtN?oc=5",
+    "source": "Notebookcheck.fr",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   },
    "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 459,16 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
@@ -637,12 +719,12 @@
    "stop": 106.51386997312949,
    "target": 193.1791767297589,
    "rr": 1.5,
-   "pTarget": 0.306,
+   "pTarget": 0.30875,
    "holdDays": 63,
    "reviewDate": "2027-03-10T14:30:00.000Z",
    "validUntil": "2026-12-11T14:30:00.000Z",
    "cur": "USD",
-   "expectancy": 0.22704526764463512,
+   "expectancy": 0.34343440665284014,
    "price": 138.80999755859375,
    "chg": -7.810326886882891,
    "sizePct": 4.072563692419568,
@@ -728,272 +810,28 @@
    },
    "news": [
     {
-     "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI’s Revenue Stall",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFJ5V2VYOUh6bTNsdmtkcFd3aWJIbUc1dWNwWjdMODV1RDBJRUVIZU05N19scmo4TWlVcjV5U3czUEVnc3hfN2dQNjlTUE5HYWlWVkk3cmJlSTUwa1B6ZzY0aksxdHd5Yi11SWJiSEdDMFJzZ1dMYkQ4a3hlTXIyWXhHWHk1OFpaVk5mdC1xeEs3c2REWThNMXJpV1Y?oc=5",
-     "source": "TIKR.com",
-     "time": 1796483360000,
+     "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+     "source": "Boursorama",
+     "time": 1796536840000,
      "tone": "neutre"
     },
     {
-     "title": "Even Scott Galloway Says Nvidia’s “Underlying Business Is as Strong as It’s Ever Been.” It Trades Near 10x Earnings",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSFBmZkpyYm5yVGNvRU9lS0J6RnVlakw1d0ZrVEpncXFXUm9yNGZvNy1BNHZKMzliRUpVelFUbWcwa0JVb2NpNlpSWm8yNnF2dHQxd3hOemF1QVZ5ZzM4OWFacHl1N0Q0aUh5YjRuYnUySGhCb1kzS214bm0xdTM3Qi1jYjFSdEdLR2tBQVFvbEl4ZzBHbkhwdTZacFJoU2t2UFZiRnk1WjkwNGVQLWZZVnJYMXRUN1cyMTh2YnZyYjhhSF9SWjJGUDNDMHZ2bHhjNzlDSVI1RQ?oc=5",
-     "source": "TIKR.com",
-     "time": 1796479746000,
+     "title": "Nvidia octroie de manière inattendue des options d'achat d'actions généreuses à ses employés.",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZEcwd19IemZmT1ZIRzlFZk5xSHNJbG1NOXF6V2NXWXpmdEZYc2k0dWNRekRTb2NlWUxESklXY1Z4dWw5MVRzNVRfU0w1T0NuM3EwM0dET3lZLXV6N0IzU0hMdlI1SEFQSUdNOW9HZkNkT3FfZjNuTU8tbWQzVUhGZm5tZHpuZw?oc=5",
+     "source": "Vietnam.vn",
+     "time": 1796528910000,
      "tone": "neutre"
     }
    ],
    "ctx": {
-    "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI’s Revenue Stall",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFJ5V2VYOUh6bTNsdmtkcFd3aWJIbUc1dWNwWjdMODV1RDBJRUVIZU05N19scmo4TWlVcjV5U3czUEVnc3hfN2dQNjlTUE5HYWlWVkk3cmJlSTUwa1B6ZzY0aksxdHd5Yi11SWJiSEdDMFJzZ1dMYkQ4a3hlTXIyWXhHWHk1OFpaVk5mdC1xeEs3c2REWThNMXJpV1Y?oc=5",
-    "source": "TIKR.com",
+    "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+    "source": "Boursorama",
     "tone": "neutre",
     "verdict": "Actu à lire avant d'acheter"
    },
    "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 141,18 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
-  },
-  {
-   "sym": "JPM",
-   "name": "JPMorgan",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5507001533587054,
-   "expPct": 0.6823067765824975,
-   "start": "Acheter si le cours depasse 322,51 en seance (plus haut d'hier)",
-   "zoneLo": 322.510009765625,
-   "zoneHi": 324.70821645710873,
-   "stop": 300.5279428507879,
-   "target": 355.48311013788066,
-   "rr": 1.5,
-   "pTarget": 0.32375,
-   "holdDays": 63,
-   "reviewDate": "2027-03-10T14:30:00.000Z",
-   "validUntil": "2026-12-11T14:30:00.000Z",
-   "cur": "USD",
-   "expectancy": 0.037203609374905744,
-   "price": 317.8500061035156,
-   "chg": -0.9535376035879728,
-   "sizePct": 14.671505232655912,
-   "riskPct": 6.8159332266344075,
-   "gainPct": 10.223899839951612,
-   "perf": {
-    "w1": -1.5822347927802904,
-    "m1": -9.72990845852899,
-    "m3": -11.373524113004208,
-    "ytd": -1.3562147292632831
-   },
-   "support": 309.17999267578125,
-   "resistance": 347.20001220703125,
-   "sma50": 332.6519982910156,
-   "sma200": 325.59975021362305,
-   "rsi": 39.64492225866549,
-   "vol": 27.70057749594612,
-   "rs63": -5.91229710157376,
-   "pros": [
-    "Negative Volume Index",
-    "Croisement SMA 50 / 200",
-    "Force relative 3 mois vs indice (%)"
-   ],
-   "cons": [
-    "SMA 200",
-    "Chaikin Money Flow"
-   ],
-   "why": [
-    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,68 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 322.51,
-     "low": 316.5,
-     "close": 317.85
-    },
-    "pivot": 318.95,
-    "r1": 321.41,
-    "r2": 324.96,
-    "s1": 315.4,
-    "s2": 312.94,
-    "atr": 7.33,
-    "range": {
-     "lo": 312.35,
-     "hi": 323.35
-    },
-    "up": {
-     "trigger": 321.41,
-     "stop": 318.95,
-     "target": 325.09,
-     "text": "Si le cours dépasse 321,41 en séance : achat possible, stop 318,95, objectif 325,09. Contre la tendance de fond : taille réduite."
-    },
-    "down": {
-     "trigger": 316.5,
-     "stop": 318.95,
-     "target": 312.82,
-     "text": "S'il passe sous 316,50 : pas d'achat, et sortie si tu détiens (objectif bas 312,82, invalidé au-dessus de 318,95)."
-    },
-    "trendUp": false,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 316,50 et 321,41 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1789047000,
-    "gainPct": -10.1,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": 13.332634,
-    "fpe": 12.38349,
-    "eps": 23.84,
-    "epsFwd": 25.66724,
-    "yield": 2.08,
-    "rating": "2.0 - Buy",
-    "target": null,
-    "hi52": 366.5,
-    "lo52": 279.1
-   },
-   "earningsWarning": "Résultats prévus le 14/01/2027 : risque de forte variation pendant la position.",
-   "news": [
-    {
-     "title": "Revenu net de JPMorgan International Value ETF Shs Unsponsored Brazilian Depositary Receipt Repr 0.1",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaXFIV3pOU29wUWJNamsxUlhUMmNoTXRKcE5xb2hMU1BnaF9Fd084ckhlOTJqRmpVRUVoRVB3c3JpSnFFVnhQaWl5cVN5QXplMUtvVXRGaFBEQmJqN2pUR3JZa0F6bERKOWxUZHhNRjRjdUl6dEphQW96Z2M3N1RLTGFfUnY4MWVaRnNhRWNhUlhSX3JXVnRv?oc=5",
-     "source": "TradingView",
-     "time": 1796455340000,
-     "tone": "neutre"
-    },
-    {
-     "title": "Broadcom Sinks 9% as Report Says OpenAI’s Revenue Stalled at $50 Billion",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2JzVlNsR1VtZHhUTzJTTmtiYUJmamNpeEVUY1BnVHJtdnMtVko2ajc5SkJFTmhQeVVXUjBKZi1rSTBjNmFyLVo0NlV5U2p6dHRvemhrdHVjbVZvcUh4WHJVS2hPeWc3bk9VWUk1d0pxRml1d2l0WUU2a2t1VDh6UWpfV3hPTHZ6MFBqY1JTZVF3U1ZfRlFYVm1TMkdTUkk?oc=5",
-     "source": "TIKR.com",
-     "time": 1796428800000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": {
-    "title": "Revenu net de JPMorgan International Value ETF Shs Unsponsored Brazilian Depositary Receipt Repr 0.1",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaXFIV3pOU29wUWJNamsxUlhUMmNoTXRKcE5xb2hMU1BnaF9Fd084ckhlOTJqRmpVRUVoRVB3c3JpSnFFVnhQaWl5cVN5QXplMUtvVXRGaFBEQmJqN2pUR3JZa0F6bERKOWxUZHhNRjRjdUl6dEphQW96Z2M3N1RLTGFfUnY4MWVaRnNhRWNhUlhSX3JXVnRv?oc=5",
-    "source": "TradingView",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   },
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 322,51 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
-  },
-  {
-   "sym": "XOM",
-   "name": "ExxonMobil",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "actionLabel": "Attendre la confirmation",
-   "pUp": 0.5507001533587054,
-   "expPct": 0.49397836870930245,
-   "start": "Acheter si le cours depasse 162,72 en seance (plus haut d'hier)",
-   "zoneLo": 162.72000122070312,
-   "zoneHi": 163.80745659561236,
-   "stop": 151.84544747161087,
-   "target": 179.9697714382352,
-   "rr": 1.586250858245285,
-   "pTarget": 0.35275,
-   "holdDays": 63,
-   "reviewDate": "2027-03-10T14:30:00.000Z",
-   "validUntil": "2026-12-11T14:30:00.000Z",
-   "cur": "USD",
-   "expectancy": 0.045113159692529214,
-   "price": 162.3000030517578,
-   "chg": 0.5763202346848573,
-   "sizePct": 14.963372748448275,
-   "riskPct": 6.682985292227659,
-   "gainPct": 10.600891155436742,
-   "perf": {
-    "w1": 1.3235175882843508,
-    "m1": -4.117682427350832,
-    "m3": 1.774629591391319,
-    "ytd": 34.86788099615017
-   },
-   "support": 156.6699981689453,
-   "resistance": 171.7100067138672,
-   "sma50": 168.91499938964844,
-   "sma200": 157.2933499145508,
-   "rsi": 44.743945316165714,
-   "vol": 29.808670525917247,
-   "rs63": 7.235856602821766,
-   "pros": [
-    "Negative Volume Index",
-    "Croisement SMA 50 / 200",
-    "SMA 200"
-   ],
-   "cons": [
-    "Chaikin Money Flow",
-    "Force relative 3 mois vs indice (%)"
-   ],
-   "why": [
-    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,49 %."
-   ],
-   "day": {
-    "ref": {
-     "high": 162.72,
-     "low": 160.69,
-     "close": 162.3
-    },
-    "pivot": 161.9,
-    "r1": 163.12,
-    "r2": 163.93,
-    "s1": 161.09,
-    "s2": 159.87,
-    "atr": 3.62,
-    "range": {
-     "lo": 159.58,
-     "hi": 165.02
-    },
-    "up": {
-     "trigger": 162.72,
-     "stop": 161.9,
-     "target": 163.94,
-     "text": "Si le cours dépasse 162,72 en séance : achat possible, stop 161,90, objectif 163,94. Contre la tendance de fond : taille réduite."
-    },
-    "down": {
-     "trigger": 161.09,
-     "stop": 161.9,
-     "target": 159.86,
-     "text": "S'il passe sous 161,09 : pas d'achat, et sortie si tu détiens (objectif bas 159,86, invalidé au-dessus de 161,90)."
-    },
-    "trendUp": false,
-    "state": null,
-    "now": null,
-    "alerts": [],
-    "flat": "Entre 161,09 et 162,72 : rien à faire, c'est du bruit."
-   },
-   "timing": {
-    "age": 60,
-    "since": 1789047000,
-    "gainPct": -1.77,
-    "stage": "frais",
-    "factor": 1
-   },
-   "fund": {
-    "pe": 16.69753,
-    "fpe": 12.99935,
-    "eps": 9.72,
-    "epsFwd": 12.48524,
-    "yield": 2.64,
-    "rating": "2.4 - Buy",
-    "target": null,
-    "hi52": 188.5,
-    "lo52": 114.61
-   },
-   "news": [
-    {
-     "title": "The 3 Highest-Yielding Dividend Stocks Among Ken Fisher’s Top Holdings",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVkVYay1Hck0xajdWR3FuQm02ZlEzeEVzMmlnWVlhMnQzc1h3RUVtbk9LakViUU9rX19vYWY0QkIwYlA0eWNuWmdqRHMwZDBYSm5UeG0xWFFQUklKa0dJUUtYcHRoMnNwdGtTV3ZhTVY3WTJoUklFMFpsTElXNUxWYmkyVWtCajYydjFMRnMyMjJxODlXd0k0Wm0ySGJ6N21VX3pV?oc=5",
-     "source": "TIKR.com",
-     "time": 1796379035000,
-     "tone": "neutre"
-    }
-   ],
-   "ctx": null,
-   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 162,72 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
    "sym": "AMD",
@@ -1009,12 +847,12 @@
    "stop": 342.75204043538963,
    "target": 650.8719393469155,
    "rr": 1.4999999999999996,
-   "pTarget": 0.34375,
+   "pTarget": 0.3415,
    "holdDays": 63,
    "reviewDate": "2027-03-10T14:30:00.000Z",
    "validUntil": "2026-12-11T14:30:00.000Z",
    "cur": "USD",
-   "expectancy": 0.6031510744405322,
+   "expectancy": 0.6869548004233823,
    "price": 451.1400146484375,
    "chg": -8.011332629347978,
    "sizePct": 3.7809956582340694,
@@ -1089,9 +927,9 @@
    },
    "fund": {
     "pe": 96.397446,
-    "fpe": 25.622822,
+    "fpe": 25.577368,
     "eps": 4.68,
-    "epsFwd": 17.60696,
+    "epsFwd": 17.63825,
     "yield": 0,
     "rating": "1.3 - Strong Buy",
     "target": null,
@@ -1100,17 +938,17 @@
    },
    "news": [
     {
+     "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+     "source": "Boursorama",
+     "time": 1796536840000,
+     "tone": "neutre"
+    },
+    {
      "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI’s Revenue Stall",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFJ5V2VYOUh6bTNsdmtkcFd3aWJIbUc1dWNwWjdMODV1RDBJRUVIZU05N19scmo4TWlVcjV5U3czUEVnc3hfN2dQNjlTUE5HYWlWVkk3cmJlSTUwa1B6ZzY0aksxdHd5Yi11SWJiSEdDMFJzZ1dMYkQ4a3hlTXIyWXhHWHk1OFpaVk5mdC1xeEs3c2REWThNMXJpV1Y?oc=5",
      "source": "TIKR.com",
      "time": 1796483360000,
-     "tone": "neutre"
-    },
-    {
-     "title": "Even Scott Galloway Says Nvidia’s “Underlying Business Is as Strong as It’s Ever Been.” It Trades Near 10x Earnings",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSFBmZkpyYm5yVGNvRU9lS0J6RnVlakw1d0ZrVEpncXFXUm9yNGZvNy1BNHZKMzliRUpVelFUbWcwa0JVb2NpNlpSWm8yNnF2dHQxd3hOemF1QVZ5ZzM4OWFacHl1N0Q0aUh5YjRuYnUySGhCb1kzS214bm0xdTM3Qi1jYjFSdEdLR2tBQVFvbEl4ZzBHbkhwdTZacFJoU2t2UFZiRnk1WjkwNGVQLWZZVnJYMXRUN1cyMTh2YnZyYjhhSF9SWjJGUDNDMHZ2bHhjNzlDSVI1RQ?oc=5",
-     "source": "TIKR.com",
-     "time": 1796479746000,
      "tone": "neutre"
     }
    ],
@@ -1118,127 +956,260 @@
    "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 466,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   },
   {
-   "sym": "GM",
-   "name": "General Motors",
+   "sym": "GS",
+   "name": "Goldman Sachs",
    "h": "3M",
-   "action": "ENTRER",
-   "actionLabel": "Entrer",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
    "pUp": 0.5507001533587054,
-   "expPct": 0.8596913662773042,
-   "start": "Des la prochaine seance",
-   "zoneLo": 82.96249427158423,
-   "zoneHi": 84.96100143687411,
-   "stop": 75.82496868126324,
-   "target": 98.78870071058742,
-   "rr": 1.6811032921157663,
-   "pTarget": 0.34475,
+   "expPct": 0.7798684824255941,
+   "start": "Acheter si le cours depasse 839,85 en seance (plus haut d'hier)",
+   "zoneLo": 839.8499755859375,
+   "zoneHi": 848.3058806160748,
+   "stop": 755.2909252845647,
+   "target": 966.6885510379968,
+   "rr": 1.5000000000000007,
+   "pTarget": 0.33375,
    "holdDays": 63,
-   "reviewDate": "2027-03-03T14:30:00.000Z",
-   "validUntil": "2026-12-08T14:30:00.000Z",
+   "reviewDate": "2027-03-10T14:30:00.000Z",
+   "validUntil": "2026-12-11T14:30:00.000Z",
    "cur": "USD",
-   "expectancy": 0.38499243219289886,
-   "price": 84.38999938964844,
-   "chg": 3.4444686142726777,
-   "sizePct": 9.85285427021649,
-   "riskPct": 10.149343251963348,
-   "gainPct": 17.06209435368852,
+   "expectancy": 0.1152875278756938,
+   "price": 819.5,
+   "chg": -2.7380522833328813,
+   "sizePct": 9.932112205525826,
+   "riskPct": 10.068351819904334,
+   "gainPct": 15.10252772985651,
    "perf": {
-    "w1": -0.9507013939047626,
-    "m1": -8.698475483048473,
-    "m3": -3.8400212677191514,
-    "ytd": 3.7752086895539216
+    "w1": 0.8156291808823157,
+    "m1": -11.69181034482759,
+    "m3": -21.096464355423585,
+    "ytd": -6.769055745164964
    },
-   "support": 78.30999755859375,
-   "resistance": 90.11000061035156,
-   "sma50": 83.04260025024413,
-   "sma200": 80.9346501159668,
-   "rsi": 51.22180028744371,
-   "vol": 43.624426349096936,
-   "rs63": 1.6212057437112959,
+   "support": 772.739990234375,
+   "resistance": 932.47998046875,
+   "sma50": 881.7752026367187,
+   "sma200": 949.5072515869141,
+   "rsi": 40.53561893288518,
+   "vol": 43.28269275280457,
+   "rs63": -15.635237343993136,
    "pros": [
     "Negative Volume Index",
+    "Force relative 3 mois vs indice (%)",
+    "ADX (14) directionnel"
+   ],
+   "cons": [
     "Croisement SMA 50 / 200",
     "SMA 200"
    ],
-   "cons": [
-    "Chaikin Money Flow",
-    "Force relative 3 mois vs indice (%)"
-   ],
    "why": [
-    "Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
-    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,86 %."
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +0,78 %."
    ],
    "day": {
     "ref": {
-     "high": 84.97,
-     "low": 82.2,
-     "close": 84.39
+     "high": 839.85,
+     "low": 813.77,
+     "close": 819.5
     },
-    "pivot": 83.85,
-    "r1": 85.51,
-    "r2": 86.62,
-    "s1": 82.74,
-    "s2": 81.08,
-    "atr": 2.86,
+    "pivot": 824.37,
+    "r1": 834.98,
+    "r2": 850.45,
+    "s1": 808.9,
+    "s2": 798.29,
+    "atr": 28.19,
     "range": {
-     "lo": 82.25,
-     "hi": 86.53
+     "lo": 798.36,
+     "hi": 840.64
     },
     "up": {
-     "trigger": 84.97,
-     "stop": 83.85,
-     "target": 86.65,
-     "text": "Si le cours dépasse 84,97 en séance : achat possible, stop 83,85, objectif 86,65."
+     "trigger": 834.98,
+     "stop": 824.37,
+     "target": 850.88,
+     "text": "Si le cours dépasse 834,98 en séance : achat possible, stop 824,37, objectif 850,88. Contre la tendance de fond : taille réduite."
     },
     "down": {
-     "trigger": 82.74,
-     "stop": 83.85,
-     "target": 81.06,
-     "text": "S'il passe sous 82,74 : pas d'achat, et sortie si tu détiens (objectif bas 81,06, invalidé au-dessus de 83,85). Contre la tendance de fond : souvent un simple repli."
+     "trigger": 813.77,
+     "stop": 824.37,
+     "target": 797.87,
+     "text": "S'il passe sous 813,77 : pas d'achat, et sortie si tu détiens (objectif bas 797,87, invalidé au-dessus de 824,37)."
     },
-    "trendUp": true,
+    "trendUp": false,
     "state": null,
     "now": null,
     "alerts": [],
-    "flat": "Entre 82,74 et 84,97 : rien à faire, c'est du bruit."
+    "flat": "Entre 813,77 et 834,98 : rien à faire, c'est du bruit."
    },
    "timing": {
     "age": 60,
     "since": 1789047000,
-    "gainPct": -2.01,
+    "gainPct": -19.64,
     "stage": "frais",
     "factor": 1
    },
    "fund": {
-    "pe": 18.547253,
-    "fpe": 5.732584,
-    "eps": 4.55,
-    "epsFwd": 14.72111,
-    "yield": 0.85,
-    "rating": "1.6 - Buy",
+    "pe": 11.782889,
+    "fpe": 11.022309,
+    "eps": 69.55,
+    "epsFwd": 74.34921,
+    "yield": 2.44,
+    "rating": "2.3 - Buy",
     "target": null,
-    "hi52": 93.7,
-    "lo52": 70.43
+    "hi52": 1153.99,
+    "lo52": 772.74
    },
-   "earningsWarning": "Résultats prévus le 27/01/2027 : risque de forte variation pendant la position.",
+   "earningsWarning": "Résultats prévus le 19/01/2027 : risque de forte variation pendant la position.",
    "news": [
     {
-     "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamJjcWlMdlhhbkpwWnBadGl5QTN2Wkl4b0xsZUtna29kNURKUENZMFdlMUhocGZDdzNnVXhrbnoyWVBJZ3VPemF0NW5ZWjFNdlp1RTU2V2F1dXhYd0c5VDBMdmpCRWE5WTVVZ3lDNHhFX1dEZ3N1Y1hfT0VKX1BNRmhnbW1WbkYyRDVDRkY5T004S19uLVhZc2oxeG1TYURhdFlVWlRXdmcwMVd1SXgxUk5sT210YTNjdVBZbg?oc=5",
-     "source": "TIKR.com",
-     "time": 1796483359000,
+     "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+     "source": "Boursorama",
+     "time": 1796531907000,
      "tone": "neutre"
     },
     {
-     "title": "Tesla Has “1.7 Million Customers” Paying for FSD as China Gives a Partial Nod. Jim Chanos Isn’t Impressed",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNDZQSUZoVWRGNTlMNEZRVGdncFBCNGIxOFl3ZktOU1JtMjZ5RTFGU1VXTHhNeU80dzBwdVlOMHVaYV9pVXJDWnNSNk5vUjNGYjdKVWJ1b2hUV2l0b3ZvR0haNHp0eWJvWnFsdW9jSzBNaXNpWnlSZE9sS2xNNWpUZFAtcjdVaFZybUxXdHFfRzhhS2dkdFpXSkRRQk05eG9COWE4al96cG1YZEpBTEpVN2M1RHF4MXhQU05oeTlhQnB6cXB4NFAzbDFxdw?oc=5",
-     "source": "TIKR.com",
-     "time": 1796477725000,
-     "tone": "neutre"
+     "title": "Stellantis : après une chute de 67 % en Bourse, Antonio Filosa veut serrer encore la vis",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZG5JdXVyWU1oMktHRkI1dTF2WW9GTDNoNmJoUUl2TG43VGlNYVBJQjZMVnhEVmh2NG5YbFlhZ1ZYYWEzUGp0OGRkR0x4WDBsRHJkNWFPaHR3UzVObm9DN1JabnFickpFTkZwZi1DSXdUbktpZGlwS04yMWtqWFB5NG02dFNTU0VrZ0VKc0RhX21uQdIBmgFBVV95cUxPSWNFWnZrcE1TQTVDMnBRWF9zTkNLbVN5cnJtTGVpbmFKSVhvZ2xMMTVQN0w1NEtNdHZMcTJxY0pXcDI2TUZwbmRQOHl0LTQzcXJ4OWdTbWN5THRpc1RhUkhfbGdGUjdNWnotRWpPMFRBM2V0Ql94Z0tCdWxnZF9hNWNiZ3VXbUV6TFc5VjFqX3AwNnVHUlY4ZHV3?oc=5",
+     "source": "MotorsActu",
+     "time": 1796499698000,
+     "tone": "négatif"
     }
    ],
    "ctx": null,
-   "summary": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies."
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 839,85 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
+  },
+  {
+   "sym": "UNH",
+   "name": "UnitedHealth",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "actionLabel": "Attendre la confirmation",
+   "pUp": 0.5507001533587054,
+   "expPct": 1.1038334998066945,
+   "start": "Acheter si le cours depasse 367,14 en seance (plus haut d'hier)",
+   "zoneLo": 367.1400146484375,
+   "zoneHi": 371.04708408785115,
+   "stop": 328.06932025430115,
+   "target": 425.74605623964203,
+   "rr": 1.5,
+   "pTarget": 0.345,
+   "holdDays": 63,
+   "reviewDate": "2027-03-10T14:30:00.000Z",
+   "validUntil": "2026-12-11T14:30:00.000Z",
+   "cur": "USD",
+   "expectancy": 0.5066020703828129,
+   "price": 362.1600036621094,
+   "chg": -0.22315826538547023,
+   "sizePct": 9.396813144522383,
+   "riskPct": 10.641905767626366,
+   "gainPct": 15.962858651439548,
+   "perf": {
+    "w1": 3.0591047175584807,
+    "m1": -11.534515769577002,
+    "m3": -8.807979477286787,
+    "ytd": 9.7088908947768
+   },
+   "support": 319.1300048828125,
+   "resistance": 415.19000244140625,
+   "sma50": 384.3392010498047,
+   "sma200": 371.6231495666504,
+   "rsi": 44.81897823433226,
+   "vol": 44.52526605109314,
+   "rs63": -3.3467524658563397,
+   "pros": [
+    "Negative Volume Index",
+    "Croisement SMA 50 / 200",
+    "Force relative 3 mois vs indice (%)"
+   ],
+   "cons": [
+    "SMA 200",
+    "Ease of Movement"
+   ],
+   "why": [
+    "Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+    "Probabilite de hausse 55 % sur 3 mois, rendement median attendu +1,10 %."
+   ],
+   "day": {
+    "ref": {
+     "high": 370.83,
+     "low": 361.37,
+     "close": 362.16
+    },
+    "pivot": 364.79,
+    "r1": 368.2,
+    "r2": 374.25,
+    "s1": 358.74,
+    "s2": 355.33,
+    "atr": 13.02,
+    "range": {
+     "lo": 352.39,
+     "hi": 371.93
+    },
+    "up": {
+     "trigger": 368.2,
+     "stop": 364.79,
+     "target": 374.25,
+     "text": "Si le cours dépasse 368,20 en séance : achat possible, stop 364,79, objectif 374,25. Contre la tendance de fond : taille réduite."
+    },
+    "down": {
+     "trigger": 361.37,
+     "stop": 364.79,
+     "target": 355.33,
+     "text": "S'il passe sous 361,37 : pas d'achat, et sortie si tu détiens (objectif bas 355,33, invalidé au-dessus de 364,79)."
+    },
+    "trendUp": false,
+    "state": null,
+    "now": null,
+    "alerts": [
+     {
+      "kind": "news",
+      "level": "mid",
+      "title": "Actualité chargée (2 articles, tonalité plutôt négative)",
+      "rules": [
+       "Une grosse actu crée un écart à l'ouverture : regarde où le cours se situe à 10 h.",
+       "Au-dessus de 368,20 → le marché valide la nouvelle : achat possible, stop 364,79.",
+       "Sous 361,37 → le marché la sanctionne : pas d'achat."
+      ]
+     }
+    ],
+    "flat": "Entre 361,37 et 368,20 : rien à faire, c'est du bruit."
+   },
+   "timing": {
+    "age": 60,
+    "since": 1789047000,
+    "gainPct": -6.73,
+    "stage": "frais",
+    "factor": 1
+   },
+   "fund": {
+    "pe": 20.671232,
+    "fpe": 15.432828,
+    "eps": 17.52,
+    "epsFwd": 23.46686,
+    "yield": 2.56,
+    "rating": "1.5 - Buy",
+    "target": null,
+    "hi52": 461.62,
+    "lo52": 255.97
+   },
+   "news": [
+    {
+     "title": "A $400,000 Portfolio in Albertsons Companies, Realty Income and Hormel Pays $22,276 a Year in Dividends. Here’s What Happens if One Cuts",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYXpOTEJlQi1sc0k0dk96N3lUMFU5WEdRY1VzZWt2T0RuZUZRNW5yVGRWZGVhSURiMUU2NkFFSVVVaURhb3czcHZqTmNlNE1rQnJBUk5reC10aFA0SW1HQzVqQUg5UmROdkV6ak90Sm1xY0JvZHJfM3N3cGRjNjhLbk5zSWNTNFpXX1Q4SjA0QVRwUEFIc2pKb2l6ZTNTb1l6OVVnSjZoX3J6dDNDVC03emhoUkNxOHYtM0RZMlJwejBBRV8tN1pWYkpvZGlKTHdxZEZDMVQ0NXlheFJlek5kUEducmt3eHNSdndCcXltQjI?oc=5",
+     "source": "TIKR.com",
+     "time": 1796512382000,
+     "tone": "négatif"
+    },
+    {
+     "title": "A $600,000 Portfolio in Pfizer, Enterprise Products and Verizon Pays $35,621 a Year in Dividends. Here’s What Happens if One Cuts",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQzFPVll5OFN3eHZDSEo0ZnMzNDBRNEVXdzROaF9aYlFnRFZVUlBab3JUZlVPOFJmdnRmUEljTS0yR3BjMGxyMmF2MXdnaEVEU2MyUFcxUTQ4Mkg1THNKblBpRktUcXhnRncwc01OVXZSVGlZOWhDRE5XcGFNZVZxdElzX1I0TFZpRHFJMFE0LVE2ZWtGei1SQUdzeWVrdUR0LV9PUVNZRG85eDFQZHZ6eVNLbmlRUUFmVmhEbDhPYXFZenVzdjkyNkFJTEd0NUZIdk9OOHczUjhKelhOb2NyU3VhNVZXS3c?oc=5",
+     "source": "TIKR.com",
+     "time": 1796512382000,
+     "tone": "négatif"
+    }
+   ],
+   "ctx": null,
+   "summary": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 367,14 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation."
   }
  ],
  "avoid": [],
@@ -1329,8 +1300,304 @@
  ],
  "agenda": {
   "today": [],
-  "tomorrow": [],
-  "week": [],
+  "tomorrow": [
+   {
+    "day": "2026-12-07",
+    "dayLabel": "lun. 07/12",
+    "time": "14:30",
+    "ts": 1796650200000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "ECB President-Designate Hernandez de Cos Speaks",
+    "original": "ECB President-Designate Hernandez de Cos Speaks",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
+  "week": [
+   {
+    "day": "2026-12-07",
+    "dayLabel": "lun. 07/12",
+    "time": "14:30",
+    "ts": 1796650200000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "ECB President-Designate Hernandez de Cos Speaks",
+    "original": "ECB President-Designate Hernandez de Cos Speaks",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-08",
+    "dayLabel": "mar. 08/12",
+    "time": "04:30",
+    "ts": 1796700600000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "Cash Rate",
+    "original": "Cash Rate",
+    "impact": "fort",
+    "forecast": "4.85%",
+    "previous": "4.85%"
+   },
+   {
+    "day": "2026-12-08",
+    "dayLabel": "mar. 08/12",
+    "time": "04:30",
+    "ts": 1796700600000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "RBA Rate Statement",
+    "original": "RBA Rate Statement",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-08",
+    "dayLabel": "mar. 08/12",
+    "time": "05:30",
+    "ts": 1796704200000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "RBA Press Conference",
+    "original": "RBA Press Conference",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-08",
+    "dayLabel": "mar. 08/12",
+    "time": "08:03",
+    "ts": 1796713380000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "Italian Bank Holiday",
+    "original": "Italian Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-09",
+    "dayLabel": "mer. 09/12",
+    "time": "15:45",
+    "ts": 1796827500000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "BOC Rate Statement",
+    "original": "BOC Rate Statement",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-09",
+    "dayLabel": "mer. 09/12",
+    "time": "15:45",
+    "ts": 1796827500000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Overnight Rate",
+    "original": "Overnight Rate",
+    "impact": "fort",
+    "forecast": "2.75%",
+    "previous": "2.50%"
+   },
+   {
+    "day": "2026-12-09",
+    "dayLabel": "mer. 09/12",
+    "time": "16:30",
+    "ts": 1796830200000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "BOC Press Conference",
+    "original": "BOC Press Conference",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-09",
+    "dayLabel": "mer. 09/12",
+    "time": "20:00",
+    "ts": 1796842800000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Décision de taux de la Fed",
+    "original": "Federal Funds Rate",
+    "impact": "fort",
+    "forecast": "4.25%",
+    "previous": "4.00%"
+   },
+   {
+    "day": "2026-12-09",
+    "dayLabel": "mer. 09/12",
+    "time": "20:00",
+    "ts": 1796842800000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "FOMC Economic Projections",
+    "original": "FOMC Economic Projections",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-09",
+    "dayLabel": "mer. 09/12",
+    "time": "20:00",
+    "ts": 1796842800000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Communiqué de la Fed",
+    "original": "FOMC Statement",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-09",
+    "dayLabel": "mer. 09/12",
+    "time": "20:30",
+    "ts": 1796844600000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Conférence de presse de la Fed",
+    "original": "FOMC Press Conference",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-10",
+    "dayLabel": "jeu. 10/12",
+    "time": "09:30",
+    "ts": 1796891400000,
+    "cur": "CHF",
+    "country": "Suisse",
+    "flag": "🇨🇭",
+    "title": "SNB Monetary Policy Assessment",
+    "original": "SNB Monetary Policy Assessment",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-10",
+    "dayLabel": "jeu. 10/12",
+    "time": "09:30",
+    "ts": 1796891400000,
+    "cur": "CHF",
+    "country": "Suisse",
+    "flag": "🇨🇭",
+    "title": "SNB Policy Rate",
+    "original": "SNB Policy Rate",
+    "impact": "fort",
+    "forecast": "0.00%",
+    "previous": "0.00%"
+   },
+   {
+    "day": "2026-12-10",
+    "dayLabel": "jeu. 10/12",
+    "time": "10:00",
+    "ts": 1796893200000,
+    "cur": "CHF",
+    "country": "Suisse",
+    "flag": "🇨🇭",
+    "title": "SNB Press Conference",
+    "original": "SNB Press Conference",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-10",
+    "dayLabel": "jeu. 10/12",
+    "time": "14:30",
+    "ts": 1796909400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Inflation sous-jacente (CPI hors énergie et alimentation) (sur un mois)",
+    "original": "Core CPI m/m",
+    "impact": "fort",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "day": "2026-12-10",
+    "dayLabel": "jeu. 10/12",
+    "time": "14:30",
+    "ts": 1796909400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Inflation sous-jacente (CPI hors énergie et alimentation) (sur un an)",
+    "original": "Core CPI y/y",
+    "impact": "fort",
+    "forecast": "2.9%",
+    "previous": "2.6%"
+   },
+   {
+    "day": "2026-12-10",
+    "dayLabel": "jeu. 10/12",
+    "time": "14:30",
+    "ts": 1796909400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Inflation (indice des prix à la consommation) (sur un mois)",
+    "original": "CPI m/m",
+    "impact": "fort",
+    "forecast": "-0.1%",
+    "previous": "0.4%"
+   },
+   {
+    "day": "2026-12-10",
+    "dayLabel": "jeu. 10/12",
+    "time": "14:30",
+    "ts": 1796909400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Inflation (indice des prix à la consommation) (sur un an)",
+    "original": "CPI y/y",
+    "impact": "fort",
+    "forecast": "3.7%",
+    "previous": "3.7%"
+   },
+   {
+    "day": "2026-12-11",
+    "dayLabel": "ven. 11/12",
+    "time": "08:00",
+    "ts": 1796972400000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Croissance du PIB (sur un mois)",
+    "original": "GDP m/m",
+    "impact": "fort",
+    "forecast": "0.1%",
+    "previous": "0.2%"
+   }
+  ],
   "ok": true
  },
  "earnings": {
@@ -1430,9 +1697,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 42848.87890625,
-   "chg": -5.532418016897067,
-   "m1": -33.18231509575477
+   "last": 43761.78125,
+   "chg": -3.5197707971306946,
+   "m1": -31.75875343649891
   }
  ],
  "movers": {
@@ -14814,16 +15081,30 @@
  },
  "summary": [
   {
-   "sym": "SU.PA",
-   "name": "Schneider Electric",
+   "sym": "EDEN.PA",
+   "name": "Edenred",
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 233,65 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 25,23 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": null
   },
   {
-   "sym": "COV.PA",
-   "name": "Covivio",
+   "sym": "TEP.PA",
+   "name": "Teleperformance",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 67,00 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": {
+    "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+    "source": "Boursorama",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   }
+  },
+  {
+   "sym": "COFA.PA",
+   "name": "Coface",
    "h": "3M",
    "action": "ENTRER",
    "text": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
@@ -14835,13 +15116,7 @@
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 12,37 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "Pluxee à la hausse",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTMwT0pRUzVzT2FPM2U4d2phdndOMVBnRjFDYmNWTmYyMlZLWEdFNWstQi1CTDJxaTRtSC02SGd5bzRQOUIzc3VLWDRKWUVSTndUeFRINEQwcUNrbkVIOV9QMm5Nb1NVcjVyOUl4QWFXd0c0cjZoY05EaElSOXVvNmlMUDU?oc=5",
-    "source": "Boursier.com",
-    "tone": "positif",
-    "verdict": "L'actu va dans le même sens"
-   }
+   "ctx": null
   },
   {
    "sym": "SK.PA",
@@ -14850,9 +15125,9 @@
    "action": "ATTENDRE_CONFIRMATION",
    "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 53,80 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": {
-    "title": "SEB Cours Action SK, Cotation Bourse Euronext Paris",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
-    "source": "Boursorama",
+    "title": "EBITDA par action de Sebata Holdings Limited – JSE:SEB",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFVtTERQQWhKc1d3d1BmUEd0Q1dpS21Sa01UOFQwTHR1ZUZyaGg2NHJ5LVpPUjVlMUVXQWhEMlc1R3VHWC1BanhiR2c0WmZ6OTMyc0xkajBPZGpjRlBQZkVaRkc0ZF9YbWRMTXFhb2VERFIyTFM1amZKM184NjlxektKLXFJbjU1Wm53ZU1mNTFZU0lveUtpaA?oc=5",
+    "source": "TradingView",
     "tone": "neutre",
     "verdict": "Actu à lire avant d'acheter"
    }
@@ -14863,7 +15138,13 @@
    "h": "3M",
    "action": "ATTENDRE_CONFIRMATION",
    "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 459,16 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": null
+   "ctx": {
+    "title": "Les ambitions de Microsoft en matière d’IA privent ces familles de sommeil, selon une plainte",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlRuUTFKRUZjSm14UDJYOHFRcGQycDNKSHdHdXRsWHJjcEtsNUR4RXJKb2M5UUsxS2E3NXBpdHB1RllDUG1LUnMxaml6U05RME8xUUVZRElwNDlyd2R2Q21OR3lVeXVPSVhsS3hNYTRHZHZ5TlJ0SlJHamxJeDNzenpsY0tiRmhicjNCTkdZa2ZCczIzX0twS2R0bS1WQkhtUlQ3R3l0dzA0LUVGWC1ERXF6ZW1fZzdoLVcxZkFacF9rRFpOc1E0TFJuMURnOE95bWtN?oc=5",
+    "source": "Notebookcheck.fr",
+    "tone": "neutre",
+    "verdict": "Actu à lire avant d'acheter"
+   }
   },
   {
    "sym": "NVDA",
@@ -14872,34 +15153,12 @@
    "action": "ATTENDRE_CONFIRMATION",
    "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 141,18 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": {
-    "title": "Forget Nvidia: Cerebras Has More to Lose From OpenAI’s Revenue Stall",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORFJ5V2VYOUh6bTNsdmtkcFd3aWJIbUc1dWNwWjdMODV1RDBJRUVIZU05N19scmo4TWlVcjV5U3czUEVnc3hfN2dQNjlTUE5HYWlWVkk3cmJlSTUwa1B6ZzY0aksxdHd5Yi11SWJiSEdDMFJzZ1dMYkQ4a3hlTXIyWXhHWHk1OFpaVk5mdC1xeEs3c2REWThNMXJpV1Y?oc=5",
-    "source": "TIKR.com",
+    "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+    "source": "Boursorama",
     "tone": "neutre",
     "verdict": "Actu à lire avant d'acheter"
    }
-  },
-  {
-   "sym": "JPM",
-   "name": "JPMorgan",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 322,51 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": {
-    "title": "Revenu net de JPMorgan International Value ETF Shs Unsponsored Brazilian Depositary Receipt Repr 0.1",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaXFIV3pOU29wUWJNamsxUlhUMmNoTXRKcE5xb2hMU1BnaF9Fd084ckhlOTJqRmpVRUVoRVB3c3JpSnFFVnhQaWl5cVN5QXplMUtvVXRGaFBEQmJqN2pUR3JZa0F6bERKOWxUZHhNRjRjdUl6dEphQW96Z2M3N1RLTGFfUnY4MWVaRnNhRWNhUlhSX3JXVnRv?oc=5",
-    "source": "TradingView",
-    "tone": "neutre",
-    "verdict": "Actu à lire avant d'acheter"
-   }
-  },
-  {
-   "sym": "XOM",
-   "name": "ExxonMobil",
-   "h": "3M",
-   "action": "ATTENDRE_CONFIRMATION",
-   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 162,72 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
-   "ctx": null
   },
   {
    "sym": "AMD",
@@ -14910,69 +15169,77 @@
    "ctx": null
   },
   {
-   "sym": "GM",
-   "name": "General Motors",
+   "sym": "GS",
+   "name": "Goldman Sachs",
    "h": "3M",
-   "action": "ENTRER",
-   "text": "3 mois · 55 % de chances de hausse. Des la prochaine seance. Signal positif, tendance compatible et cours non etire : conditions d'entree reunies.",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 839,85 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
+   "ctx": null
+  },
+  {
+   "sym": "UNH",
+   "name": "UnitedHealth",
+   "h": "3M",
+   "action": "ATTENDRE_CONFIRMATION",
+   "text": "3 mois · 55 % de chances de hausse. Acheter si le cours depasse 367,14 en seance (plus haut d'hier). Les indicateurs sont positifs mais la tendance de fond (SMA 50) baisse encore : on attend la confirmation.",
    "ctx": null
   }
  ],
  "news": [
   {
-   "title": "L’Arabie saoudite baisse ses prix à l’exportation de pétrole vers l’Asie pour le troisième mois consécutif.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNelBGRDRLbUZLV1NMWDFRU1ZlM3BkMmt4YkVzRXQ3ZEJfQ3dEZl8teVVOdS1jdENRRzUtRnI4eXlXOTZSU3JlLW9SVlFWemxNbHpQX3Y0MVBVdXdpXzV0Y1RGSlRJZ3MyaFdmdm00Q2V2QTI5RjByejQtczA2LUZybHFEZHZGV09jU2pRb0UzQ0Y?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1796482997000,
-   "tone": "négatif"
-  },
-  {
-   "title": "CAC40 8275TCIOPENV (LP62V) - Cours Turbo | DE000BE60RN6 - Cotation EURONEXT ACCESS PARIS",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0s2ZWNNTFhtajJGT2pYeU5RRm9uSHNybEtoQWJzREdNLW12bU9OQ1U4SVlrWl9vOFpwb0E4aGlKTGFWWlBuaHpGemxiX2xlLUxlNmxBSVV5SnZqOHYwLWhwR09sZ1N1MWZCODI0OGM2VWp0aGZvNUFfTnpETkIzUWhDb3pwRE9vOG83X1kyRHlienRzSkR1MkhnNjk2Qlgza0ZwQW5DeGlvMUg2cnVKaVJJMA?oc=5",
-   "source": "Bourse Direct",
-   "time": 1796475678000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Incertitude entourant la politique de taux d'intérêt de la Fed.",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zU1ZtOG9XQktnLTBObzd6SWZjSUdUclV2allfakpTejZNNHlTWlhnTzViQlJkRDhzaG4yZkNIWXQxbW5iVU5HeHgtMTM2ck91V0dlSl9rMlFyeldiUS1qOFBldjJjNUVYOXRzaGhn?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1796472405000,
-   "tone": "neutre"
-  },
-  {
-   "title": "La Fed s'apprête à relever ses taux d'intérêt malgré des pertes d'emplois inattendues aux États-Unis",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXgtbFRMb3dCYlBOdko3VW0yU21GbDFLLXR2TWN1N1JabTdOaUctQ1BKQVM3WjJZN0tTV0RSNWFmcjdxSXFUbDBabllKN3ZVS3NLWkI0VUFLdTU1R29zUEdGTy1JN2NHSnlIUWU0SWJSYjVuVUlsa2pPbGxlRzR1bHZ3Xy1sMlllejJRNjMyb2t1N0tYMGNZdXBzdUlxQkNkeFhrNldyZ0c5VlVjdm9tdG9TbkVZaC0yOHMwQmNQVVA?oc=5",
-   "source": "Business AM",
-   "time": 1796470980000,
-   "tone": "négatif"
-  },
-  {
-   "title": "actualites CAC40 8800FLO1226B (9OIUB) - Certificat | FRBNPP11CQA0 - Cotation EURONEXT ACCESS PARIS",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnIwOVgxU0JvTjMwcDJZbFdBTl9zTlhhLVowQW1RUFRSakN4elFNYlJkdTI2TlRlWEdJSWwxOTJsNE4xa2x6MFFFa1dsZ0JjdVBMSzRZUzNUOGFZU1kzT05ZU2tMeFptenctVUVKQkVVOUpWZmgtQzRRbFUwZGMwQlM0b09LV21QXzBhVEFFdzhyMnJlRi03R0ZJN0ZldmRWNlYzOWh2UXNsVzNvTjM4bXA4dk5rWHlu?oc=5",
-   "source": "Bourse Direct",
-   "time": 1796470689000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Marché interbancaire : le dinar chute à son plus bas de l’année face au dollar",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTkRmZFhkMzBNdDVvN21PNUhMckNDVW5nTk1Fd3hPT0Nlel9saHdVTi0tcXhqMWhNalBDVHdBQTlJZjB4amZ3M0pCc2ttRVY0N3JNQ2NwV3F0SnVnRXpHMlZpbEFYQnpSajF6RDZZSUE5YzVRZDZxN1BmTERyOVhkT01pTjVsTU1lck9GaTYtOHNBdk5USjUxTjBTNzhsQVkwdlN1QUpQa0MzeUt3?oc=5",
-   "source": "Maghreb Émergent",
-   "time": 1796469909000,
-   "tone": "négatif"
-  },
-  {
-   "title": "EIFFAGE Cours Action FGR, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uMndxMTJ0cDJRRjJjN3o2bld6cHJnU1V6a3Q4d1BGcmQ0U0JXQ25CbWNoVzNaeVprWTRndUlqU0Y3THlEaFpibTlGckhUS1R0Tjc5Sw?oc=5",
+   "title": "EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRU5JRXJEOGFQWk94cFB5TVlIM2xYMG1ZX2NmRGV6dVpnTDZOc0tKWVlFcEVLWG91SjVHZ2RqZEgwNFhpZFNsQ2NlNXprbEc5Tnc?oc=5",
    "source": "Boursorama",
-   "time": 1796469162000,
+   "time": 1796536522000,
    "tone": "neutre"
   },
   {
-   "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+   "title": "STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50aEdVR1RKdDMyaW5mbzVJUlVoSWhzU0d2VUZCZHZkRjdjVlVzQkptT0FVdkp4MVFwUzNwSXFMRS1SNThZSXFkTkxtVDRISkV0Tkh3Ng?oc=5",
    "source": "Boursorama",
-   "time": 1796468802000,
+   "time": 1796536327000,
+   "tone": "neutre"
+  },
+  {
+   "title": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
+   "source": "Boursorama",
+   "time": 1796533155000,
+   "tone": "neutre"
+  },
+  {
+   "title": "VUSION Cours Action VU, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRVk9VaEdOb3IzZVNtajJ2RzAxODg5alJMWlJZU2VxeGpudUpqZXp5dng1SXpKSlQ0bmFucXAteFJDNWtxSTdQdmNZeTJodFRt?oc=5",
+   "source": "Boursorama",
+   "time": 1796532091000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Les données économiques décident de l'orientation du prix de l'or la semaine prochaine",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2NaeVJDbjdxcUFUOWlQSHdfRDEwMjU4N25CSUtaZ2xHX1U0alFvMUxpSmV4cHFoR2RJeWFqa0xPcjBIYnVhSHBnQ0RVNWkxbnhsY1ZOcjBVMHRRNXRIR3NONWtGUnZ5SUJwYzFQYUJBdVlpVXFGaV9oazFnTTJQS1R4dnY1dDRCc0RqT0k4VFUwQjZ3NjEtb2tKY2liRFU2UFYzcW9OTQ?oc=5",
+   "source": "Laodong.vn",
+   "time": 1796531355000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Wall Street fait sa mue et casse les horaires, sans convaincre les investisseurs",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUVJEZ3F4RkRhcUdhR2UtbzJ6MjdORjZCYnV6WmFtNlhOZUdBVVRqMGVfXzRDaWNRZFdIQXNGdFZLVXRVd21ERjM0U3NMSUVRaHoxNFplNFM3SU1XV3Y0bDRjVllOelpSVnpFN1lqMklOYWZzVjh4RGw2NHhjTmpSZE8yWEF2a04ySTAtX2sxUTFILThIcGpwYnhLckItQnhDdDVpY01FMlJsUWVRVGtmRUM1QTFnV05VQUlxdUY0MWJ2dw?oc=5",
+   "source": "Le Journal de Montréal",
+   "time": 1796527618000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Les cours de l'or ont fortement rebondi, l'optimisme est revenu, mais les investisseurs étaient divisés avant la décision de la Fed concernant les taux d'intérêt.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzMwQ1pPcnNSb1h2SVZLcjQzZ01HbXR1M3AwQ3o3RDJmaFNqOVhKaVZSM0pTN01rR0F6RXBzdjlvUnVQeFNNZkRoWmNYNFg0bE5aT2VKTXVWTzVuLXpJaWdLLVVxYlJKMHdpN3g5ZU9adXZKbGwtb20xSHA5OUhlaGk5dndEaUVfcE5NZ2lZSVd3cVlnNFpXTzNOaUJPM3JKVlh4UlpoNDRhYnQ5NWE4T3R0WE9IWkdJSWZNX0JaN0hldUJI?oc=5",
+   "source": "Vietnam.vn",
+   "time": 1796525658000,
+   "tone": "positif"
+  },
+  {
+   "title": "Wall Street Memes (WSM) : prévente, piratage et déclin",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXdxY3lBdHFmTlViT2t1QU9QNlBTODhGbTdleS03T3dmZTZkcHVHWXlOT3E2YUJXenBaLXU2MFhzeXJraF9vN25zREpRTGVRdHNNOGlOSlR3cTFTdDh0VWxZV21YemE3VDE3YlJDeFQ5RHk4WEZPY1FWUFlkemV6akNR?oc=5",
+   "source": "EduBourse",
+   "time": 1796519487000,
    "tone": "neutre"
   }
  ]

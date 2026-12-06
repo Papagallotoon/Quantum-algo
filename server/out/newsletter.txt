@@ -1,36 +1,45 @@
-*Quantum Algo – samedi 5 décembre 2026*
+*Quantum Algo – dimanche 6 décembre 2026*
 
 • CAC 40 à 8 347 points : −0,2 % à la dernière séance, +1,7 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • 10 opportunité(s) retenue(s), surtout sur 3 mois.
 
+*À venir (fort impact)*
+lun. 07/12 14:30 🇪🇺 ECB President-Designate Hernandez de Cos Speaks
+mar. 08/12 04:30 🇦🇺 Cash Rate
+mar. 08/12 04:30 🇦🇺 RBA Rate Statement
+mar. 08/12 05:30 🇦🇺 RBA Press Conference
+mar. 08/12 08:03 🇪🇺 Italian Bank Holiday
+mer. 09/12 15:45 🇨🇦 BOC Rate Statement
+
 *Opportunités*
-• Schneider Electric – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,4 %
-  entrée 233,65-235,98, stop 210,36, objectif 270,18, revoir le 10/03
+• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
+  entrée 25,23-25,45, stop 23,05, objectif 28,92, revoir le 10/03
   ⚠ résultats pendant la position
-• Covivio – Entrer (3 mois) : 55 % de chances de hausse, variation attendue +0,6 %
-  entrée 43,68-44,35, stop 41,29, objectif 48,47, revoir le 03/03
+• Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
+  entrée 67,00-67,74, stop 59,59, objectif 79,39, revoir le 10/03
+  ⚠ résultats pendant la position
+• Coface – Entrer (3 mois) : 55 % de chances de hausse, variation attendue +0,4 %
+  entrée 15,85-16,02, stop 15,27, objectif 17,54, revoir le 03/03
   ⚠ résultats pendant la position
 • Pluxee – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 12,37-12,48, stop 11,30, objectif 14,47, revoir le 10/03
+  entrée 12,37-12,48, stop 11,30, objectif 14,63, revoir le 10/03
 • SEB – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
   entrée 53,80-54,27, stop 49,11, objectif 60,83, revoir le 10/03
   ⚠ résultats pendant la position
-• Microsoft – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
-  entrée 459,16-463,86, stop 412,18, objectif 529,62, revoir le 10/03
 
 *À lire*
-• L’Arabie saoudite baisse ses prix à l’exportation de pétrole vers l’Asie pour le troisième mois consécutif. (Vietnam.vn)
-• CAC40 8275TCIOPENV (LP62V) - Cours Turbo | DE000BE60RN6 - Cotation EURONEXT ACCESS PARIS (Bourse Direct)
-• Incertitude entourant la politique de taux d'intérêt de la Fed. (Vietnam.vn)
+• EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris (Boursorama)
+• STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris (Boursorama)
+• RENAULT Cours Action RNO, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Un outil annonce 80 % de réussite régulière en bourse. La bonne réaction ?
-A. Investir tout son capital
-B. Se méfier : c'est très improbable sur la durée
-C. C'est la norme
-D. Demander 90 %
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q24
+*🎓 Question du jour* : « ATTENDRE UN REPLI » signifie…
+A. acheter tout de suite
+B. le signal est positif mais le cours est étiré : placer un ordre plus bas
+C. vendre immédiatement
+D. l'action va s'effondrer
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q25
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
