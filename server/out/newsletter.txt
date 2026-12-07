@@ -17,24 +17,25 @@ mer. 09/12 15:45 🇨🇦 BOC Rate Statement
 mer. 09/12 15:45 🇨🇦 Overnight Rate
 
 *Opportunités*
+• ArcelorMittal – Entrer (3 mois) : 55 % de chances de hausse, variation attendue +0,3 %
+  entrée 55,64-57,09, stop 50,46, objectif 66,02, revoir le 03/03
 • Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 25,23-25,45, stop 23,05, objectif 29,11, revoir le 10/03
+  entrée 25,23-25,45, stop 23,05, objectif 29,07, revoir le 10/03
+  ⚠ résultats pendant la position
+• STMicroelectronics – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,5 %
+  entrée 40,02-40,67, stop 33,50, objectif 49,80, revoir le 10/03
   ⚠ résultats pendant la position
 • Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
-  entrée 67,00-67,74, stop 59,59, objectif 79,96, revoir le 10/03
+  entrée 67,00-67,74, stop 59,59, objectif 79,69, revoir le 10/03
   ⚠ résultats pendant la position
-• Pluxee – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 12,37-12,48, stop 11,30, objectif 14,66, revoir le 10/03
-• SEB – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
-  entrée 53,80-54,27, stop 49,11, objectif 60,83, revoir le 10/03
+• Eramet – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,4 %
+  entrée 17,53-18,08, stop 12,05, objectif 25,76, revoir le 10/03
   ⚠ résultats pendant la position
-• Microsoft – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,8 %
-  entrée 459,16-463,86, stop 412,18, objectif 529,62, revoir le 10/03
 
 *À lire*
-• Wall Street entre dans l'ère des transactions de nuit. (Vietnam.vn)
-• Les cours de l'or rebondissent fortement, le marché attend les signaux de la Fed. (Vietnam.vn)
-• 6 | Calendrier de l’avent: le dollar continue de grimper (Les Affaires)
+• 2026: l’année de tous les extrêmes (Le Temps)
+• Le Nikkei finit en baisse de 0,54% (Les Echos)
+• Le Brent repasse 93 dollars, les Houthis menacent Aramco (Prix du baril)
 
 *🎓 Question du jour* : « ATTENDRE LA CONFIRMATION » signifie…
 A. acheter seulement si le cours dépasse un seuil
