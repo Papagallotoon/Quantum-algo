@@ -1,9 +1,9 @@
 *Quantum Algo – lundi 7 décembre 2026*
 
-• CAC 40 à 8 347 points : −0,2 % à la dernière séance, +1,7 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• CAC 40 à 8 347 points : −0,0 % à la dernière séance, +2,6 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • 1 annonce(s) à fort impact aujourd'hui, la première à 14:30 (ECB President-Designate Hernandez de Cos Speaks, Zone euro) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
-• 10 opportunité(s) retenue(s), surtout sur 3 mois.
+• Aucune opportunité suffisamment solide aujourd'hui.
 
 *Agenda (fort impact)*
 14:30 🇪🇺 ECB President-Designate Hernandez de Cos Speaks
@@ -17,25 +17,12 @@ mer. 09/12 15:45 🇨🇦 BOC Rate Statement
 mer. 09/12 15:45 🇨🇦 Overnight Rate
 
 *Opportunités*
-• ArcelorMittal – Entrer (3 mois) : 55 % de chances de hausse, variation attendue +0,3 %
-  entrée 55,64-57,09, stop 50,46, objectif 66,02, revoir le 03/03
-• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 25,23-25,45, stop 23,05, objectif 29,07, revoir le 10/03
-  ⚠ résultats pendant la position
-• STMicroelectronics – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,5 %
-  entrée 40,02-40,67, stop 33,50, objectif 49,80, revoir le 10/03
-  ⚠ résultats pendant la position
-• Teleperformance – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,7 %
-  entrée 67,00-67,74, stop 59,59, objectif 79,69, revoir le 10/03
-  ⚠ résultats pendant la position
-• Eramet – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,4 %
-  entrée 17,53-18,08, stop 12,05, objectif 25,76, revoir le 10/03
-  ⚠ résultats pendant la position
+Aucune aujourd'hui.
 
 *À lire*
-• 2026: l’année de tous les extrêmes (Le Temps)
-• Le Nikkei finit en baisse de 0,54% (Les Echos)
-• Le Brent repasse 93 dollars, les Houthis menacent Aramco (Prix du baril)
+• Wall Street termine dans le rouge (La Presse)
+• Les bourses en direct | Plombée par les valeurs tech, Wall Street clôture dans le rouge (L'Echo)
+• Wall Street termine dans le rouge, la pression sur la tech ne faiblit pas (Le Figaro)
 
 *🎓 Question du jour* : « ATTENDRE LA CONFIRMATION » signifie…
 A. acheter seulement si le cours dépasse un seuil
