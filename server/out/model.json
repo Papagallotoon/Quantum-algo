@@ -1,5 +1,5 @@
 {
- "version": "2026-12-06",
+ "version": "2026-12-07",
  "source": "learned",
  "features": [
   "sma20",
@@ -491,9 +491,9 @@
    }
   }
  },
- "createdAt": "2026-12-06T16:47:54.976Z",
+ "createdAt": "2026-12-07T00:00:12.946Z",
  "universe": 260,
- "summary": "Modèle ré-entraîné le 06/12 sur 260 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
+ "summary": "Modèle ré-entraîné le 07/12 sur 260 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
  "report": {
   "1J": {
    "samples": 142214,
@@ -778,7 +778,7 @@
    "BREVO_API_KEY": "absent",
    "CALLMEBOT_PHONE": "absent",
    "CALLMEBOT_APIKEY": "absent",
-   "event": "schedule"
+   "event": "workflow_dispatch"
   }
  }
 }
