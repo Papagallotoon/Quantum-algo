@@ -112,4 +112,33 @@ export const ETF_LIST = [
   ["IBIT", "Bitcoin (iShares)", "crypto", "₿"], ["FBTC", "Bitcoin (Fidelity)", "crypto", "₿"], ["ETHA", "Ethereum (iShares)", "crypto", "💠"],
   ["BITO", "Bitcoin futures", "crypto", "₿"], ["UUP", "Dollar US", "crypto", "💵"], ["FXE", "Euro", "crypto", "💶"],
   ["FXY", "Yen", "crypto", "💴"], ["FXF", "Franc suisse", "crypto", "🇨🇭"], ["FXB", "Livre sterling", "crypto", "💷"],
+  // --- ETF europeens (UCITS) accessibles depuis la France : PEA ou compte-titres ---
+  ["DCAM.PA", "PEA Monde MSCI World (Amundi)", "monde", "🌍"], ["WPEA.PA", "MSCI World Swap PEA (iShares)", "monde", "🌍"],
+  ["EUNL.DE", "Core MSCI World (iShares, Xetra)", "monde", "🌍"], ["XDWD.DE", "MSCI World (Xtrackers)", "monde", "🌍"],
+  ["VWRL.AS", "FTSE All-World distribuant (Vanguard)", "monde", "🌍"], ["IUSN.DE", "MSCI World petites capi. (iShares)", "monde", "🌍"],
+  ["PSP5.PA", "PEA S&P 500 ESG (Amundi)", "usa", "🇺🇸"], ["PANX.PA", "PEA Nasdaq-100 (Amundi)", "usa", "🇺🇸"],
+  ["RS2K.PA", "Russell 2000 PEA (Amundi)", "usa", "🇺🇸"], ["VUSA.AS", "S&P 500 (Vanguard UCITS)", "usa", "🇺🇸"],
+  ["SXRV.DE", "Nasdaq-100 (iShares UCITS)", "usa", "🇺🇸"], ["ZPRV.DE", "Petites capi. value US (SPDR UCITS)", "usa", "🇺🇸"],
+  ["LQQ.PA", "Nasdaq-100 levier x2 PEA (Amundi)", "usa", "🚀"], ["CL2.PA", "MSCI USA levier x2 PEA (Amundi)", "usa", "🚀"],
+  ["C50.PA", "Euro Stoxx 50 (Amundi)", "europe", "🇪🇺"], ["MSE.PA", "Euro Stoxx 50 (Amundi ex-Lyxor)", "europe", "🇪🇺"],
+  ["ETZ.PA", "Stoxx Europe 600 (BNP Easy)", "europe", "🇪🇺"], ["DAX.PA", "DAX (Amundi)", "europe", "🇩🇪"],
+  ["LVC.PA", "CAC 40 levier x2 (Amundi)", "europe", "🚀"], ["BNK.PA", "Banques européennes (Amundi)", "secteur", "🏦"],
+  ["BNKE.PA", "Banques zone euro (Amundi)", "secteur", "🏦"], ["PTPXE.PA", "PEA Japon Topix (Amundi)", "asie", "🇯🇵"],
+  ["PAASI.PA", "PEA Asie émergente (Amundi)", "asie", "🌏"], ["EMIM.AS", "Core MSCI Émergents IMI (iShares)", "asie", "🌏"],
+  ["QDVE.DE", "Technologie US (iShares UCITS)", "secteur", "💻"], ["2B76.DE", "Automatisation & robotique (iShares)", "theme", "🤖"],
+  ["NUKL.DE", "Uranium & nucléaire (VanEck UCITS)", "theme", "☢️"], ["INRG.L", "Énergie propre (iShares UCITS)", "theme", "🌱"],
+  ["IS3Q.DE", "Qualité monde (iShares UCITS)", "style", "🎯"], ["EUNA.DE", "Obligations mondiales (iShares UCITS)", "oblig", "🌍"],
+  ["4GLD.DE", "Or physique Xetra-Gold (ETC)", "matiere", "🥇"], ["BTCE.DE", "Bitcoin (ETC Group, ETN)", "crypto", "₿"],
 ];
+// Acces depuis la France. Les ETF americains (sans suffixe) n'ont pas de DIC/KID europeen (reglement PRIIPs) :
+// un particulier ne peut pas les acheter, ni en PEA ni en compte-titres. Les ETF europeens (UCITS) s'achetent en compte-titres ;
+// certains sont en plus eligibles au PEA (liste ci-dessous, a verifier chez ton courtier).
+export const ETF_PEA = new Set(["CW8.PA", "EWLD.PA", "ESE.PA", "PE500.PA", "PUST.PA", "CAC.PA", "C40.PA", "MEUD.PA", "PCEU.PA", "PAEEM.PA",
+  "EXS1.DE", "EXSA.DE", "SX5EEX.SW", "EXV1.DE", "EXH1.DE", "EXV4.DE", "EXV3.DE", "EXH4.DE", "EXV5.DE", "EXH9.DE", "EXV7.DE", "EXH5.DE", "EXV8.DE",
+  "DCAM.PA", "WPEA.PA", "PSP5.PA", "PANX.PA", "RS2K.PA", "LQQ.PA", "CL2.PA", "C50.PA", "MSE.PA", "ETZ.PA", "DAX.PA", "LVC.PA", "BNK.PA", "BNKE.PA", "PTPXE.PA", "PAASI.PA"]);
+export function etfAccess(sym) { return ETF_PEA.has(sym) ? "pea" : /\.[A-Z]+$/.test(sym) ? "cto" : "us"; }
+// equivalent achetable depuis la France pour les grands ETF americains
+export const ETF_ALT = { SPY: "PE500.PA", VOO: "PE500.PA", IVV: "PE500.PA", QQQ: "PANX.PA", QQQM: "PANX.PA", URTH: "CW8.PA", ACWI: "SSAC.L", VT: "VWCE.DE",
+  EEM: "PAEEM.PA", VWO: "PAEEM.PA", IEMG: "EMIM.AS", FEZ: "C50.PA", VGK: "MEUD.PA", EZU: "C50.PA", EWQ: "CAC.PA", EWG: "DAX.PA", EWJ: "PTPXE.PA", IWM: "RS2K.PA",
+  AAXJ: "PAASI.PA", GLD: "SGLD.L", IAU: "SGLD.L", XLK: "QDVE.DE", ICLN: "INRG.L", URA: "NUKL.DE", NLR: "NUKL.DE", BOTZ: "2B76.DE", ROBO: "2B76.DE",
+  QUAL: "IS3Q.DE", AGG: "EUNA.DE", BND: "EUNA.DE", IBIT: "BTCE.DE", FBTC: "BTCE.DE", ITA: "DFEN.DE", EUAD: "DFEN.DE", SCHD: "VHYL.L", VYM: "VHYL.L", MTUM: "IWMO.L", USMV: "MVOL.L" };

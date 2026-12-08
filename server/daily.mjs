@@ -17,7 +17,7 @@ import { evaluateAll, buildPlan, bestHorizon } from "../src/quantum/core/plan.js
 import { dayPlan } from "../src/quantum/core/daily.js";
 import { signalAge, radar } from "../src/quantum/core/timing.js";
 import { evaluate } from "../src/quantum/core/model.js";
-import { ETF_LIST, ETF_CATS } from "./lib/etfs.mjs";
+import { ETF_LIST, ETF_CATS, etfAccess, ETF_ALT } from "./lib/etfs.mjs";
 import { COMMO_LIST, COMMO_CATS, COMMO_SYNTH } from "./lib/commodities.mjs";
 import { buildPgm, encryptJson } from "./lib/pgm.mjs";
 import { rowsAt } from "../src/quantum/core/signals.js";
@@ -349,7 +349,7 @@ function buildEtfs(er) {
     if (!c || c.close.length < 30) continue;
     const C = c.close, n = C.length - 1;
     let y = c.time.findIndex((t) => t >= y0s); if (y < 1) y = 1;
-    const o = { s: sym, n: label, k: cat, e: emoji, cur: c.currency || "", p: r2(C[n]), d: r2(pct(C[n], C[n - 1])), w: r2(pct(C[n], C[n - 5])),
+    const o = { s: sym, n: label, k: cat, e: emoji, ac: etfAccess(sym), alt: ETF_ALT[sym] || undefined, cur: c.currency || "", p: r2(C[n]), d: r2(pct(C[n], C[n - 1])), w: r2(pct(C[n], C[n - 5])),
       m: r2(pct(C[n], C[Math.max(0, n - 21)])), q: r2(pct(C[n], C[Math.max(0, n - 63)])), y: r2(pct(C[n], C[y - 1])), a: r2(pct(C[n], C[Math.max(0, n - 252)])),
       h: C.slice(-60).filter((_, k) => k % 2 === 1 || k === 59).map((v) => +v.toPrecision(4)) };
     if (C.length >= 260) {
