@@ -1,37 +1,32 @@
-*Quantum Algo – mercredi 9 décembre 2026*
+*Quantum Algo – jeudi 10 décembre 2026*
 
 • CAC 40 à 8 310 points : −0,4 % à la dernière séance, +0,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• 7 annonce(s) à fort impact aujourd'hui, la première à 15:45 (BOC Rate Statement, Canada) : volatilité possible autour de ces horaires.
-• Résultats aujourd'hui : Broadcom, Adobe.
+• 7 annonce(s) à fort impact aujourd'hui, la première à 09:30 (SNB Monetary Policy Assessment, Suisse) : volatilité possible autour de ces horaires.
+• Résultats aujourd'hui : Costco.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
 *Agenda (fort impact)*
-15:45 🇨🇦 BOC Rate Statement
-15:45 🇨🇦 Overnight Rate (prévu 2.75%)
-16:30 🇨🇦 BOC Press Conference
-20:00 🇺🇸 Décision de taux de la Fed (prévu 4.25%)
-20:00 🇺🇸 FOMC Economic Projections
-20:00 🇺🇸 Communiqué de la Fed
-20:30 🇺🇸 Conférence de presse de la Fed
+09:30 🇨🇭 SNB Monetary Policy Assessment
+09:30 🇨🇭 SNB Policy Rate (prévu 0.00%)
+10:00 🇨🇭 SNB Press Conference
+14:30 🇺🇸 Inflation sous-jacente (CPI hors énergie et alimentation) (sur un mois) (prévu 0.2%)
+14:30 🇺🇸 Inflation sous-jacente (CPI hors énergie et alimentation) (sur un an) (prévu 2.9%)
+14:30 🇺🇸 Inflation (indice des prix à la consommation) (sur un mois) (prévu -0.1%)
+14:30 🇺🇸 Inflation (indice des prix à la consommation) (sur un an) (prévu 3.7%)
 
-*Résultats aujourd'hui* : Broadcom, Adobe
+*Résultats aujourd'hui* : Costco
 
 *À venir (fort impact)*
-jeu. 10/12 09:30 🇨🇭 SNB Monetary Policy Assessment
-jeu. 10/12 09:30 🇨🇭 SNB Policy Rate
-jeu. 10/12 10:00 🇨🇭 SNB Press Conference
-jeu. 10/12 14:30 🇺🇸 Inflation sous-jacente (CPI hors énergie et alimentation) (sur un mois)
-jeu. 10/12 14:30 🇺🇸 Inflation sous-jacente (CPI hors énergie et alimentation) (sur un an)
-jeu. 10/12 14:30 🇺🇸 Inflation (indice des prix à la consommation) (sur un mois)
+ven. 11/12 08:00 🇬🇧 Croissance du PIB (sur un mois)
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Wall Street estime que la Fed avance sur une ligne de crête en matière de taux après ses hausses (Zonebourse Suisse)
-• Wall Street estime que la Fed doit trouver un équilibre délicat en matière de taux après les hausses (Boursorama)
-• LE POINT sur les changements de recommandations à Paris (Boursorama)
+• Wall Street termine à l'équilibre, tiraillée entre la Fed et le rebond de la tech (TVA Nouvelles)
+• À REVOIR – La conférence de presse du président de la Fed, Kevin Warsh (Les Affaires)
+• La Fed va de nouveau à l’encontre de Donald Trump en augmentant ses taux d’intérêt d’un quart de point (Le Figaro)
 
 *🎓 Question du jour* : Que mesure le VIX ?
 A. Le cours du pétrole
