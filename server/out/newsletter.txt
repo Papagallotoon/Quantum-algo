@@ -1,37 +1,44 @@
-*Quantum Algo – mardi 8 décembre 2026*
+*Quantum Algo – mercredi 9 décembre 2026*
 
 • CAC 40 à 8 310 points : −0,4 % à la dernière séance, +0,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• 3 annonce(s) à fort impact aujourd'hui, la première à 04:30 (Cash Rate, Australie) : volatilité possible autour de ces horaires.
+• 7 annonce(s) à fort impact aujourd'hui, la première à 15:45 (BOC Rate Statement, Canada) : volatilité possible autour de ces horaires.
+• Résultats aujourd'hui : Broadcom, Adobe.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
 *Agenda (fort impact)*
-04:30 🇦🇺 Cash Rate (prévu 4.85%)
-04:30 🇦🇺 RBA Rate Statement
-05:30 🇦🇺 RBA Press Conference
+15:45 🇨🇦 BOC Rate Statement
+15:45 🇨🇦 Overnight Rate (prévu 2.75%)
+16:30 🇨🇦 BOC Press Conference
+20:00 🇺🇸 Décision de taux de la Fed (prévu 4.25%)
+20:00 🇺🇸 FOMC Economic Projections
+20:00 🇺🇸 Communiqué de la Fed
+20:30 🇺🇸 Conférence de presse de la Fed
+
+*Résultats aujourd'hui* : Broadcom, Adobe
 
 *À venir (fort impact)*
-mer. 09/12 15:45 🇨🇦 BOC Rate Statement
-mer. 09/12 15:45 🇨🇦 Overnight Rate
-mer. 09/12 16:30 🇨🇦 BOC Press Conference
-mer. 09/12 20:00 🇺🇸 Décision de taux de la Fed
-mer. 09/12 20:00 🇺🇸 FOMC Economic Projections
-mer. 09/12 20:00 🇺🇸 Communiqué de la Fed
+jeu. 10/12 09:30 🇨🇭 SNB Monetary Policy Assessment
+jeu. 10/12 09:30 🇨🇭 SNB Policy Rate
+jeu. 10/12 10:00 🇨🇭 SNB Press Conference
+jeu. 10/12 14:30 🇺🇸 Inflation sous-jacente (CPI hors énergie et alimentation) (sur un mois)
+jeu. 10/12 14:30 🇺🇸 Inflation sous-jacente (CPI hors énergie et alimentation) (sur un an)
+jeu. 10/12 14:30 🇺🇸 Inflation (indice des prix à la consommation) (sur un mois)
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• CAC 40 : Une sérénité relative face aux incertitudes (Bourse Direct)
-• REPUBLIÉ - MISE À JOUR N° 2-L'autorité de régulation de Wall Street met en examen 26 personnes et 8 entités da (Boursorama)
-• Du pic au pivot, il y a plus qu’un pas… (agefi.com)
+• Wall Street estime que la Fed avance sur une ligne de crête en matière de taux après ses hausses (Zonebourse Suisse)
+• Wall Street estime que la Fed doit trouver un équilibre délicat en matière de taux après les hausses (Boursorama)
+• LE POINT sur les changements de recommandations à Paris (Boursorama)
 
-*🎓 Question du jour* : Une hausse surprise de l'inflation américaine (CPI) tend souvent à…
-A. faire baisser les taux et monter les actions
-B. faire craindre une hausse des taux et peser sur les actions
-C. n'avoir aucun effet
-D. fermer la bourse
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q27
+*🎓 Question du jour* : Que mesure le VIX ?
+A. Le cours du pétrole
+B. La volatilité attendue sur le S&P 500 (« indice de la peur »)
+C. Le taux de chômage
+D. Le prix de l'or
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q28
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
