@@ -1,6 +1,6 @@
 *Quantum Algo – jeudi 10 décembre 2026*
 
-• CAC 40 à 8 376 points : +0,8 % à la dernière séance, +1,2 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• CAC 40 à 8 339 points : −0,4 % à la dernière séance, +0,1 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • 7 annonce(s) à fort impact aujourd'hui, la première à 09:30 (SNB Monetary Policy Assessment, Suisse) : volatilité possible autour de ces horaires.
 • Résultats aujourd'hui : Costco.
 • Pas de tendance nette des indices à 1 mois.
@@ -24,9 +24,9 @@ ven. 11/12 08:00 🇬🇧 Croissance du PIB (sur un mois)
 Aucune aujourd'hui.
 
 *À lire*
-• Les valeurs à suivre à Paris et en Europe (Boursorama)
-• Sans surprise, la Fed relève ses taux directeurs à 4,25 %, les hausses de taux devraient perdurer en 2027 (FranceTransactions.com)
-• La Fed relève à nouveau ses taux, laisse entendre que d'autres hausses suivront (Boursorama)
+• Les titres des groupes aurifères reculent alors que la Fed laisse entrevoir des taux d'intérêt plus élevés plu (Boursorama)
+• Taux d'intérêt américains en 2027 : continueront-ils d'augmenter ou s'arrêteront-ils ? (Vietnam.vn)
+• La FED relève les taux d'intérêt, la Bourse de Hong Kong se retrouve à court de liquidités. (Vietnam.vn)
 
 *🎓 Question du jour* : La BCE relève ses taux directeurs. Effet le plus fréquent sur les banques européennes ?
 A. Plutôt favorable à leurs marges
