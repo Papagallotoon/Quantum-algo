@@ -338,6 +338,7 @@
   .elig { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
   .eb { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 8px; cursor: help; }
   .eb.on { background: #1E6FD9; color: #fff; } .eb.off { background: var(--card2); color: var(--dimmer); font-weight: 500; }
+  .eb.cto { background: rgba(110,198,255,.18); color: #6EC6FF; }
   .eb.sm { font-size: 10px; padding: 2px 6px; border-radius: 5px; vertical-align: 1px; }
 
   /* ---------- mobile : en-tete compact + barre d'onglets en bas ---------- */
@@ -886,7 +887,7 @@
   function etfPodium(list, k) {
     var top = list.filter(function (o) { return ok(etfVal(o, k)); }).sort(function (a, b) { return etfVal(b, k) - etfVal(a, k); }).slice(0, 3);
     if (top.length < 3) return "";
-    var col = function (o, medal, cl) { return '<a class="pod ' + cl + '" href="#/etf/' + encodeURIComponent(o.s) + '"><div class="podM">' + medal + '</div><div class="podE">' + o.e + '</div><div class="podN">' + esc(o.n) + '</div><div class="podV up">' + sp(etfVal(o, k), 1) + '</div><div class="podB"></div></a>'; };
+    var col = function (o, medal, cl) { return '<a class="pod ' + cl + '" href="#/etf/' + encodeURIComponent(o.s) + '"><div class="podM">' + medal + '</div><div class="podE">' + o.e + '</div><div class="podN">' + esc(o.n) + etfEb(o, true) + '</div><div class="podV up">' + sp(etfVal(o, k), 1) + '</div><div class="podB"></div></a>'; };
     return '<div class="podium">' + col(top[1], "🥈", "p2") + col(top[0], "🥇", "p1") + col(top[2], "🥉", "p3") + '</div>';
   }
   function periodTabs(cur, keys) {
@@ -1110,8 +1111,8 @@
       h += '<div class="card">' + periodTabs(ek, ["d", "w", "m", "q", "y"]) + etfPodium(L, ek);
       var best = L.filter(function (o) { return ok(etfVal(o, ek)); }).sort(function (a, b) { return etfVal(b, ek) - etfVal(a, ek); });
       var top = best.slice(3, 10), flop = best.slice(-5).reverse(), mx = Math.max.apply(null, best.slice(0, 10).concat(flop).map(function (o) { return Math.abs(etfVal(o, ek)); }).concat([0.1]));
-      h += '<div class="grid2 tight"><div><div class="lab up">🚀 LA SUITE DU CLASSEMENT</div>' + top.map(function (o) { return hbar(etfVal(o, ek), mx, "#/etf/" + encodeURIComponent(o.s), o.e + " " + esc(o.n)); }).join("") + '</div>' +
-        '<div><div class="lab down">🥶 LES PLUS EN BAISSE</div>' + flop.map(function (o) { return hbar(etfVal(o, ek), mx, "#/etf/" + encodeURIComponent(o.s), o.e + " " + esc(o.n)); }).join("") + '</div></div>' +
+      h += '<div class="grid2 tight"><div><div class="lab up">🚀 LA SUITE DU CLASSEMENT</div>' + top.map(function (o) { return hbar(etfVal(o, ek), mx, "#/etf/" + encodeURIComponent(o.s), o.e + " " + esc(o.n) + etfEb(o, true)); }).join("") + '</div>' +
+        '<div><div class="lab down">🥶 LES PLUS EN BAISSE</div>' + flop.map(function (o) { return hbar(etfVal(o, ek), mx, "#/etf/" + encodeURIComponent(o.s), o.e + " " + esc(o.n) + etfEb(o, true)); }).join("") + '</div></div>' +
         '<a class="bigbtn" href="#/etf">Voir les ' + L.length + ' ETF par catégorie →</a></div>';
     } else if (t.etfs && t.etfs.length) {
       h += secT("🏆", "Les ETF principaux", "Classés sur la séance d'hier.", "etf");
@@ -1216,6 +1217,17 @@
     h += '<p class="note">🟢 feu vert · 🟡 presque (on attend une confirmation) · 🟠 patience (on attend un repli) · 🔴 à éviter · ⚪ pas de signal. Le nombre = chances de hausse sur 100 à l\'horizon conseillé. Cours des contrats à terme les plus proches (Yahoo Finance), en dollars ; l\'or est aussi donné en euros pour le lingot de 1 kg, le lingotin de 100 g et la pièce Napoléon 20 F (5,81 g d\'or fin) : c\'est la valeur de l\'or contenu, hors prime et frais du revendeur. Le modèle a été entraîné sur des actions : signaux à lire avec prudence. Pas un conseil personnalisé.</p>';
     return h;
   }
+  function etfAc(o) { return o.ac || (/\.[A-Z]+$/.test(o.s) ? "cto" : "us"); }
+  function etfEb(o, small) {
+    var a = etfAc(o);
+    if (small) return a === "pea" ? ' <span class="eb on sm" title="Éligible au PEA et au compte-titres">PEA</span>' : a === "cto" ? ' <span class="eb cto sm" title="Achetable en compte-titres, pas en PEA">CTO</span>' : ' <span class="eb off sm" title="ETF américain : pas achetable par un particulier en France">🇺🇸 non accessible</span>';
+    return '<div class="elig" style="margin-top:0">' + (a === "pea" ? '<span class="eb on">✓ PEA</span><span class="eb cto">✓ Compte-titres</span>' : a === "cto" ? '<span class="eb off">✗ PEA</span><span class="eb cto">✓ Compte-titres</span>' : '<span class="eb off">✗ PEA</span><span class="eb off">✗ Compte-titres</span>') + '</div>';
+  }
+  function etfAccessCard(o) {
+    var a = etfAc(o), L = (D.etf && D.etf.list) || [], alt = o.alt && L.filter(function (x) { return x.s === o.alt; })[0];
+    var txt = a === "pea" ? "✅ Accessible depuis la France : éligible au <b>PEA</b> (et au compte-titres)." : a === "cto" ? "🟦 ETF européen (UCITS) : achetable en <b>compte-titres</b>, mais <b>pas</b> éligible au PEA." : "🇺🇸 <b>ETF américain</b> : un particulier en France ne peut pas l'acheter, ni en PEA ni en compte-titres (pas de document d'information clé européen, règlement PRIIPs). Il est affiché pour suivre la tendance.";
+    return '<div class="card" style="padding:12px 14px">' + etfEb(o) + '<p class="small" style="margin:8px 0 0;line-height:1.5">' + txt + (alt ? ' <br>👉 Équivalent accessible : <a href="#/etf/' + encodeURIComponent(alt.s) + '"><b>' + alt.e + ' ' + esc(alt.n) + '</b></a>' + etfEb(alt, true) : '') + '</p><p class="small dimmer" style="margin:6px 0 0">Éligibilité indicative : vérifie toujours chez ton courtier.</p></div>';
+  }
   var ETFD = null;
   function loadEtfd() {
     if (loadEtfd.busy) return; loadEtfd.busy = 1;
@@ -1235,10 +1247,12 @@
         var tabs = '<div class="tabs">' + [["est", "Estimation"], ["tech", "Technique"], ["fond", "Fondamental"]].map(function (x) { return '<a data-pt="' + x[0] + '" class="' + (et === x[0] ? "on" : "") + '">' + x[1] + '</a>'; }).join("") + '</div>';
         var head = '<div style="display:flex;align-items:center;margin-top:14px"><a class="back" href="#/etf" aria-label="Retour">←</a><span style="font-size:30px;margin-right:10px">' + one.e + '</span><div class="grow"><div style="font-size:22px;font-weight:700">' + esc(one.n) + '</div><div class="mono dimmer small">' + esc(one.s) + ' · ' + (cat.emoji || "") + ' ' + esc(cat.label || "") + '</div></div></div>' +
           '<div class="pxline" style="display:flex;align-items:baseline;flex-wrap:wrap;column-gap:12px;row-gap:2px;margin-top:10px"><span class="mono" style="font-size:32px;font-weight:700;white-space:nowrap">' + f2(one.p) + ' <span class="muted" style="font-size:15px">' + esc(one.cur) + '</span></span><span class="mono ' + cls(one.d) + '">' + sp(one.d) + '</span><span class="small dimmer">clôture du ' + dfr(fo.date) + '</span></div>' + tabs;
+        head += etfAccessCard(one);
         if (et === "tech") return head + pgmTech(fo, oo) + '<a class="chip" href="#/etf" style="margin-top:14px">← Tous les ETF</a>';
         if (et === "fond") return head + pgmFond(fo, oo) + '<a class="chip" href="#/etf" style="margin-top:14px">← Tous les ETF</a>';
         h = head;
       }
+      if (!fo) h += etfAccessCard(one);
       h += '<div class="card etfOne">' + (fo ? '' : '<div class="eoTop"><span class="eoE">' + one.e + '</span><div><div class="eoN">' + esc(one.n) + '</div><div class="small dimmer">' + esc(one.s) + ' · ' + (cat.emoji || "") + ' ' + esc(cat.label || "") + '</div></div></div>' +
         '<div class="eoP"><span class="mono">' + f2(one.p) + ' ' + esc(one.cur) + '</span> <span class="' + cls(one.d) + '">' + sp(one.d, 2) + '</span> <span class="small dimmer">hier</span></div>') +
         (one.h ? '<div style="margin:10px 0">' + spark(fo && fo.hist ? fo.hist : one.h, 600, 90, ok(one.m) && one.m >= 0 ? "#34D399" : "#FF6B5B").replace('width="600"', 'width="100%" viewBox="0 0 600 90" preserveAspectRatio="none"') + '</div>' : '') +
@@ -1248,20 +1262,22 @@
         '<a class="chip" href="#/etf" style="margin-top:14px">← Tous les ETF</a>';
       return h;
     }
-    var ec = st.ec || "all", ep = st.ep || "m";
+    var ec = st.ec || "all", ep = st.ep || "m", ea = st.ea || "all";
+    var EA = { all: function () { return true; }, pea: function (o) { return etfAc(o) === "pea"; }, cto: function (o) { return etfAc(o) !== "us"; }, us: function (o) { return etfAc(o) === "us"; } };
+    h += '<div class="card" style="padding:12px 14px"><b style="font-family:var(--fun);font-size:16px;display:block;margin-bottom:8px">🇫🇷 Accessible depuis la France ?</b><div class="chips" style="margin:0">' + [["all", "Tous"], ["pea", "✅ PEA"], ["cto", "🟦 PEA ou compte-titres"], ["us", "🇺🇸 ETF américains"]].map(function (c) { return '<a class="chip' + (ea === c[0] ? " on" : "") + '" data-ea="' + c[0] + '">' + c[1] + ' <span class="cnt">' + L.filter(EA[c[0]]).length + '</span></a>'; }).join("") + '</div><div class="small dimmer" style="margin-top:6px">Les ETF américains (sans suffixe .PA, .DE, .AS, .L…) ne peuvent pas être achetés par un particulier en France ; ils restent affichés pour suivre les marchés.</div></div>';
     h += '<div class="chips catc">' + [["all", "✨", "Tous"]].concat(Object.keys(C).map(function (k) { return [k, C[k].emoji, C[k].label]; })).map(function (c) {
       var n = c[0] === "all" ? L.length : L.filter(function (o) { return o.k === c[0]; }).length;
       return '<a class="chip' + (ec === c[0] ? " on" : "") + '" data-ec="' + c[0] + '">' + c[1] + ' ' + esc(c[2]) + ' <span class="cnt">' + n + '</span></a>';
     }).join("") + '</div>';
     h += periodTabs(ep, ["d", "w", "m", "q", "y", "a", "p"]);
-    var list = L.filter(function (o) { return ec === "all" || o.k === ec; });
+    var list = L.filter(function (o) { return (ec === "all" || o.k === ec) && EA[ea](o); });
     var key = function (o) { return ep === "p" ? (ok(o.p3) ? o.p3 - (o.t && o.t.st === "tardif" ? 0.02 : 0) : -1) : etfVal(o, ep); };
     list = list.filter(function (o) { return ok(key(o)) && key(o) > -1; }).sort(function (a, b) { return key(b) - key(a); });
     if (ep !== "p") h += etfPodium(list, ep);
     var mx = Math.max.apply(null, list.map(function (o) { return Math.abs(etfVal(o, ep === "p" ? "q" : ep)); }).concat([0.1]));
     h += '<div class="card">' + list.map(function (o, i) {
       var v = etfVal(o, ep === "p" ? "q" : ep), medal = i === 0 ? "🥇" : i === 1 ? "🥈" : i === 2 ? "🥉" : (i + 1);
-      return '<a class="erow" href="#/etf/' + encodeURIComponent(o.s) + '"><span class="erk">' + medal + '</span><span class="erE">' + o.e + '</span><div class="grow"><div class="name">' + esc(o.n) + '</div><div class="small dimmer">' + esc(o.s) + (ok(o.p3) ? ' · 🔮 ' + Math.round(o.p3 * 100) + '/100' : '') + (o.t ? ' · ' + (o.t.st === "frais" ? "⚡ frais" : o.t.st === "en cours" ? "🏃 en route" : "🐢 en retard") : '') + '</div></div>' +
+      return '<a class="erow" href="#/etf/' + encodeURIComponent(o.s) + '"><span class="erk">' + medal + '</span><span class="erE">' + o.e + '</span><div class="grow"><div class="name">' + esc(o.n) + '</div><div class="small dimmer">' + esc(o.s) + etfEb(o, true) + (ok(o.p3) ? ' · 🔮 ' + Math.round(o.p3 * 100) + '/100' : '') + (o.t ? ' · ' + (o.t.st === "frais" ? "⚡ frais" : o.t.st === "en cours" ? "🏃 en route" : "🐢 en retard") : '') + '</div></div>' +
         (o.h ? spark(o.h, 60, 24, ok(o.m) && o.m >= 0 ? "#34D399" : "#FF6B5B") : '') +
         '<div class="erBar"><div class="hbT"><i class="' + cls(v) + 'g" style="width:' + Math.max(2, Math.min(100, Math.abs(v) / mx * 100)) + '%"></i></div><div class="hbV ' + cls(v) + '">' + sp(v, 1) + '</div></div></a>';
     }).join("") + '</div>';
@@ -1656,11 +1672,12 @@
     if (anchor && document.getElementById(anchor)) document.getElementById(anchor).scrollIntoView(); else window.scrollTo(0, 0);
   }
   document.addEventListener("click", function (e) {
-    var t = e.target.closest("[data-h],[data-tab],[data-cat],[data-ep],[data-ec],[data-pk],[data-ps],[data-pt],[data-pl],[data-mk],[data-mp]");
+    var t = e.target.closest("[data-h],[data-tab],[data-cat],[data-ep],[data-ec],[data-pk],[data-ps],[data-pt],[data-pl],[data-mk],[data-mp],[data-ea]");
     if (!t) return;
     if (t.dataset.pk) st.pk = t.dataset.pk;
     if (t.dataset.pl) st.pl = t.dataset.pl;
     if (t.dataset.mk) st.mk = t.dataset.mk;
+    if (t.dataset.ea) st.ea = t.dataset.ea;
     if (t.dataset.mp) st.mp = t.dataset.mp;
     if (t.dataset.pt) st.pt = t.dataset.pt;
     if (t.dataset.ps) st.ps = t.dataset.ps;
