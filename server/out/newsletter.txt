@@ -1,6 +1,6 @@
 *Quantum Algo – jeudi 10 décembre 2026*
 
-• CAC 40 à 8 310 points : −0,4 % à la dernière séance, +0,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• CAC 40 à 8 376 points : +0,8 % à la dernière séance, +1,2 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • 7 annonce(s) à fort impact aujourd'hui, la première à 09:30 (SNB Monetary Policy Assessment, Suisse) : volatilité possible autour de ces horaires.
 • Résultats aujourd'hui : Costco.
 • Pas de tendance nette des indices à 1 mois.
@@ -24,16 +24,16 @@ ven. 11/12 08:00 🇬🇧 Croissance du PIB (sur un mois)
 Aucune aujourd'hui.
 
 *À lire*
-• Wall Street termine à l'équilibre, tiraillée entre la Fed et le rebond de la tech (TVA Nouvelles)
-• À REVOIR – La conférence de presse du président de la Fed, Kevin Warsh (Les Affaires)
-• La Fed va de nouveau à l’encontre de Donald Trump en augmentant ses taux d’intérêt d’un quart de point (Le Figaro)
+• Les valeurs à suivre à Paris et en Europe (Boursorama)
+• Sans surprise, la Fed relève ses taux directeurs à 4,25 %, les hausses de taux devraient perdurer en 2027 (FranceTransactions.com)
+• La Fed relève à nouveau ses taux, laisse entendre que d'autres hausses suivront (Boursorama)
 
-*🎓 Question du jour* : Que mesure le VIX ?
-A. Le cours du pétrole
-B. La volatilité attendue sur le S&P 500 (« indice de la peur »)
-C. Le taux de chômage
-D. Le prix de l'or
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q28
+*🎓 Question du jour* : La BCE relève ses taux directeurs. Effet le plus fréquent sur les banques européennes ?
+A. Plutôt favorable à leurs marges
+B. Toujours très négatif
+C. Aucun lien
+D. Elles ferment
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q29
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
