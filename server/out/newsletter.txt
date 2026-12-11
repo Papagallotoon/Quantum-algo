@@ -1,39 +1,27 @@
-*Quantum Algo – jeudi 10 décembre 2026*
+*Quantum Algo – vendredi 11 décembre 2026*
 
-• CAC 40 à 8 334 points : −0,5 % à la dernière séance, +0,0 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• 7 annonce(s) à fort impact aujourd'hui, la première à 09:30 (SNB Monetary Policy Assessment, Suisse) : volatilité possible autour de ces horaires.
-• Résultats aujourd'hui : Costco.
+• CAC 40 à 8 376 points : +0,8 % à la dernière séance, +1,2 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• 1 annonce(s) à fort impact aujourd'hui, la première à 08:00 (Croissance du PIB (sur un mois), Royaume-Uni) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
 *Agenda (fort impact)*
-09:30 🇨🇭 SNB Monetary Policy Assessment
-09:30 🇨🇭 SNB Policy Rate (prévu 0.00%)
-10:00 🇨🇭 SNB Press Conference
-14:30 🇺🇸 Inflation sous-jacente (CPI hors énergie et alimentation) (sur un mois) (prévu 0.2%)
-14:30 🇺🇸 Inflation sous-jacente (CPI hors énergie et alimentation) (sur un an) (prévu 2.9%)
-14:30 🇺🇸 Inflation (indice des prix à la consommation) (sur un mois) (prévu -0.1%)
-14:30 🇺🇸 Inflation (indice des prix à la consommation) (sur un an) (prévu 3.7%)
-
-*Résultats aujourd'hui* : Costco
-
-*À venir (fort impact)*
-ven. 11/12 08:00 🇬🇧 Croissance du PIB (sur un mois)
+08:00 🇬🇧 Croissance du PIB (sur un mois) (prévu 0.1%)
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Les titres des groupes aurifères reculent alors que la Fed laisse entrevoir des taux d'intérêt plus élevés plu (Boursorama)
-• Taux d'intérêt américains en 2027 : continueront-ils d'augmenter ou s'arrêteront-ils ? (Vietnam.vn)
-• La FED relève les taux d'intérêt, la Bourse de Hong Kong se retrouve à court de liquidités. (Vietnam.vn)
+• Les Bourses asiatiques plongent dans le sillage de Wall Street, la tech décroche (Le Figaro)
+• Taux de change du dollar américain aujourd'hui, 11 décembre : le DXY dépasse les 105,7 points, le dollar américain sur le marché libre continue de baisser. (Vietnam.vn)
+• VIVENDI Cours Action VIV, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : La BCE relève ses taux directeurs. Effet le plus fréquent sur les banques européennes ?
-A. Plutôt favorable à leurs marges
-B. Toujours très négatif
-C. Aucun lien
-D. Elles ferment
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q29
+*🎓 Question du jour* : Le PER (price earnings ratio) compare…
+A. le cours au bénéfice par action
+B. le dividende au cours
+C. le volume au cours
+D. la dette au capital
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q30
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
