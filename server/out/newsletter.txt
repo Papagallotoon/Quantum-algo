@@ -1,27 +1,24 @@
-*Quantum Algo – vendredi 11 décembre 2026*
+*Quantum Algo – samedi 12 décembre 2026*
 
 • CAC 40 à 8 261 points : −1,4 % à la dernière séance, −0,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• 1 annonce(s) à fort impact aujourd'hui, la première à 08:00 (Croissance du PIB (sur un mois), Royaume-Uni) : volatilité possible autour de ces horaires.
+• Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
-
-*Agenda (fort impact)*
-08:00 🇬🇧 Croissance du PIB (sur un mois) (prévu 0.1%)
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• La hausse des taux d'intérêt de la Fed aggrave le fardeau de la dette des cartes de crédit. (Vietnam.vn)
-• La décision de la Fed de relever les taux d'intérêt et son message au marché. (Vietnam.vn)
-• Les valeurs à suivre à Paris et en Europe (Boursorama)
+• THALES Cours Action HO, Cotation Bourse Euronext Paris (Boursorama)
+• Bourse: le secteur des puces à la rescousse de Wall Street (Les Affaires)
+• VEOLIA Cours Action VIE, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Le PER (price earnings ratio) compare…
-A. le cours au bénéfice par action
-B. le dividende au cours
-C. le volume au cours
-D. la dette au capital
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q30
+*🎓 Question du jour* : Sur quel marché l'entreprise reçoit-elle l'argent des investisseurs ?
+A. Le marché secondaire
+B. Le marché primaire
+C. Le marché des changes
+D. Aucun
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q31
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
