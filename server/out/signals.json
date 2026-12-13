@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "dateLabel": "dimanche 13 décembre 2026",
  "picks": [],
  "avoid": [],
@@ -90,8 +90,332 @@
  ],
  "agenda": {
   "today": [],
-  "tomorrow": [],
-  "week": [],
+  "tomorrow": [
+   {
+    "day": "2026-12-14",
+    "dayLabel": "lun. 14/12",
+    "time": "14:30",
+    "ts": 1797255000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Inflation (indice des prix à la consommation) (sur un mois)",
+    "original": "CPI m/m",
+    "impact": "fort",
+    "forecast": "-0.4%",
+    "previous": "0.2%"
+   },
+   {
+    "day": "2026-12-14",
+    "dayLabel": "lun. 14/12",
+    "time": "14:30",
+    "ts": 1797255000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Median CPI y/y",
+    "original": "Median CPI y/y",
+    "impact": "fort",
+    "forecast": "2.1%",
+    "previous": "2.0%"
+   },
+   {
+    "day": "2026-12-14",
+    "dayLabel": "lun. 14/12",
+    "time": "14:30",
+    "ts": 1797255000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Trimmed CPI y/y",
+    "original": "Trimmed CPI y/y",
+    "impact": "fort",
+    "forecast": "1.9%",
+    "previous": "1.8%"
+   }
+  ],
+  "week": [
+   {
+    "day": "2026-12-14",
+    "dayLabel": "lun. 14/12",
+    "time": "14:30",
+    "ts": 1797255000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Inflation (indice des prix à la consommation) (sur un mois)",
+    "original": "CPI m/m",
+    "impact": "fort",
+    "forecast": "-0.4%",
+    "previous": "0.2%"
+   },
+   {
+    "day": "2026-12-14",
+    "dayLabel": "lun. 14/12",
+    "time": "14:30",
+    "ts": 1797255000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Median CPI y/y",
+    "original": "Median CPI y/y",
+    "impact": "fort",
+    "forecast": "2.1%",
+    "previous": "2.0%"
+   },
+   {
+    "day": "2026-12-14",
+    "dayLabel": "lun. 14/12",
+    "time": "14:30",
+    "ts": 1797255000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Trimmed CPI y/y",
+    "original": "Trimmed CPI y/y",
+    "impact": "fort",
+    "forecast": "1.9%",
+    "previous": "1.8%"
+   },
+   {
+    "day": "2026-12-15",
+    "dayLabel": "mar. 15/12",
+    "time": "08:00",
+    "ts": 1797318000000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Taux de chômage",
+    "original": "Unemployment Rate",
+    "impact": "fort",
+    "forecast": "4.6%",
+    "previous": "4.6%"
+   },
+   {
+    "day": "2026-12-15",
+    "dayLabel": "mar. 15/12",
+    "time": "14:30",
+    "ts": 1797341400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Prix à la production (sur un mois)",
+    "original": "Core PPI m/m",
+    "impact": "fort",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "day": "2026-12-15",
+    "dayLabel": "mar. 15/12",
+    "time": "14:30",
+    "ts": 1797341400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Prix à la production (sur un mois)",
+    "original": "PPI m/m",
+    "impact": "fort",
+    "forecast": "-0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "day": "2026-12-16",
+    "dayLabel": "mer. 16/12",
+    "time": "08:00",
+    "ts": 1797404400000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Inflation (indice des prix à la consommation) (sur un an)",
+    "original": "CPI y/y",
+    "impact": "fort",
+    "forecast": "3.7%",
+    "previous": "3.6%"
+   },
+   {
+    "day": "2026-12-16",
+    "dayLabel": "mer. 16/12",
+    "time": "14:30",
+    "ts": 1797427800000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Ventes au détail hors automobile (sur un mois)",
+    "original": "Core Retail Sales m/m",
+    "impact": "fort",
+    "forecast": "-0.1%",
+    "previous": "0.6%"
+   },
+   {
+    "day": "2026-12-16",
+    "dayLabel": "mer. 16/12",
+    "time": "14:30",
+    "ts": 1797427800000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Ventes au détail (sur un mois)",
+    "original": "Retail Sales m/m",
+    "impact": "fort",
+    "forecast": "0.0%",
+    "previous": "0.2%"
+   },
+   {
+    "day": "2026-12-17",
+    "dayLabel": "jeu. 17/12",
+    "time": "01:30",
+    "ts": 1797467400000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "Employment Change",
+    "original": "Employment Change",
+    "impact": "fort",
+    "forecast": "20.5K",
+    "previous": "-43.5K"
+   },
+   {
+    "day": "2026-12-17",
+    "dayLabel": "jeu. 17/12",
+    "time": "01:30",
+    "ts": 1797467400000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "Taux de chômage",
+    "original": "Unemployment Rate",
+    "impact": "fort",
+    "forecast": "4.9%",
+    "previous": "4.9%"
+   },
+   {
+    "day": "2026-12-17",
+    "dayLabel": "jeu. 17/12",
+    "time": "13:00",
+    "ts": 1797508800000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Monetary Policy Summary",
+    "original": "Monetary Policy Summary",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-17",
+    "dayLabel": "jeu. 17/12",
+    "time": "13:00",
+    "ts": 1797508800000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "MPC Official Bank Rate Votes",
+    "original": "MPC Official Bank Rate Votes",
+    "impact": "fort",
+    "forecast": "6-0-3",
+    "previous": "9-0-0"
+   },
+   {
+    "day": "2026-12-17",
+    "dayLabel": "jeu. 17/12",
+    "time": "13:00",
+    "ts": 1797508800000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Décision de taux de la Banque d'Angleterre",
+    "original": "Official Bank Rate",
+    "impact": "fort",
+    "forecast": "4.25%",
+    "previous": "4.00%"
+   },
+   {
+    "day": "2026-12-17",
+    "dayLabel": "jeu. 17/12",
+    "time": "14:15",
+    "ts": 1797513300000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "Décision de taux de la BCE",
+    "original": "Main Refinancing Rate",
+    "impact": "fort",
+    "forecast": "2.90%",
+    "previous": "2.65%"
+   },
+   {
+    "day": "2026-12-17",
+    "dayLabel": "jeu. 17/12",
+    "time": "14:15",
+    "ts": 1797513300000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "Communiqué de politique monétaire",
+    "original": "Monetary Policy Statement",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-17",
+    "dayLabel": "jeu. 17/12",
+    "time": "14:45",
+    "ts": 1797515100000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "Conférence de presse de la BCE",
+    "original": "ECB Press Conference",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-18",
+    "dayLabel": "ven. 18/12",
+    "time": "04:30",
+    "ts": 1797564600000,
+    "cur": "JPY",
+    "country": "Japon",
+    "flag": "🇯🇵",
+    "title": "Décision de taux de la Banque du Japon",
+    "original": "BOJ Policy Rate",
+    "impact": "fort",
+    "forecast": "<1.50%",
+    "previous": "<1.25%"
+   },
+   {
+    "day": "2026-12-18",
+    "dayLabel": "ven. 18/12",
+    "time": "04:30",
+    "ts": 1797564600000,
+    "cur": "JPY",
+    "country": "Japon",
+    "flag": "🇯🇵",
+    "title": "Communiqué de politique monétaire",
+    "original": "Monetary Policy Statement",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-18",
+    "dayLabel": "ven. 18/12",
+    "time": "07:30",
+    "ts": 1797575400000,
+    "cur": "JPY",
+    "country": "Japon",
+    "flag": "🇯🇵",
+    "title": "BOJ Press Conference",
+    "original": "BOJ Press Conference",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "ok": true
  },
  "earnings": {
@@ -170,9 +494,9 @@
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 84.7699966430664,
-   "chg": -5.999116925927616,
-   "m1": -8.613632286715212
+   "last": 83.04000091552734,
+   "chg": -7.917497633051839,
+   "m1": -10.478655667157067
   },
   {
    "sym": "GC=F",
@@ -191,9 +515,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 47577.1796875,
-   "chg": 1.3780699729003976,
-   "m1": -20.828853866986062
+   "last": 48509.5390625,
+   "chg": 3.3647533908641725,
+   "m1": -19.27735458074308
   }
  ],
  "movers": {
@@ -14139,59 +14463,59 @@
  "summary": [],
  "news": [
   {
-   "title": "actualites GSEI-GSAEEEIAUE 10DLD (GQEI) - Tracker | IE000DO580S2 - Cotation EURONEXT PARIS",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTRZdlNzU2ltenBVaUs5b05ibUU4dWt0Y0IxT2dBc0trcE1hR29sbGdDdnhmTUdvOWl0cGFkMlZzWHBCZS14RTlVMF9kbEVkSUlUTFR4YkdEWXI1eGhUekVSWGVKSXdhM0JvTElmOS1iWU4xMmgwZEpCM1lOZ2ZUUzc1VmJVYVVxU2J4SmY1M0ZTaVE2dmQzVTFYRFhRdS1JbmRuNzFFLXBYWG14RjFwTE1n?oc=5",
-   "source": "Bourse Direct",
-   "time": 1797113054000,
+   "title": "THALES Cours Action HO, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpRFpKYkphLVVKSlV6Z1NNTUNMdXlwV0lwQ2NOUm93YXNaOTVRcWtmSDN5ZmE3cmVGcDdPeE54aG9KQUs1NFplU19ZZ2Qyc0VZ?oc=5",
+   "source": "Boursorama",
+   "time": 1797139493000,
    "tone": "neutre"
   },
   {
-   "title": "GSEI-GSAEEEIAUE 10DLD (GQEI) - Cours Tracker | IE000DO580S2 - Cotation EURONEXT PARIS",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeUdIc1VKMnNYMWc1V0lmVm04NDBPV0RpalZJQTYxcThNR2FmdUw3RlVWcWNvQVJYQkFYVlFWOFlGYlVsUE95VDVRbjB6cU95cW96WkY2OVBRb1hqTkRQdDIwN1RsdlhXU1FVdVIwQUhBd2hyTHFUU2lOOFk2WFYyVG1VWG4wdWFtUktoU1BpQ3M3c211TE9RZVRNMGhkclZqVGFBT1BlajMwZ0ZC?oc=5",
-   "source": "Bourse Direct",
-   "time": 1797112934000,
+   "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+   "source": "Boursorama",
+   "time": 1797137775000,
    "tone": "neutre"
   },
   {
-   "title": "Natalie Harp, assistante de la Maison Blanche, a fait pression sur la Fed pour qu'elle baisse les taux d'intérêt au nom de Trump",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWmZldmRZdERJa3JfN3RRZkNrNGw2NnNWdWEta19DZGhBNlBJcDdhWTF2bHM3clBsY3cyWUxHQXRmMWo0LTlvRW9GVEVscGc4VllRakN3dFlYVlF1M25FQ0M4bG1Pc29oYzQ3NTJsR2EtcUZBMVotd1h2VG9KMFRzM0JEbXRNUGI1Q3Y1elpzZDFWc2FjYS1IZUMtWktPOWs2aS0zaEotdS1WUHZFOW95T1ZTS3VOektPQUZjeFZIdmllVVZRcThVbVV3V0lLZEFpMVZ3Zm5wZkRhaWg2WHNwYVdWTVhzbGthb0ow?oc=5",
-   "source": "Fraternité",
-   "time": 1797112620000,
+   "title": "Wall Street se montre prudente quant aux cours de l'or la semaine prochaine.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KMnFjd1Z5ZXV3SDRxY2JpQ1BlblhWRUlPTmltNG91ekt0cW0xTkJuVGtDdVdnRWw0VkY1MmRhdS0tRU5ZMkdqczVfc01NTUxicXNxazZpUGNweV9UZ1p0TGtuVTJlR0dDLWc0UnA4SzN4WTlobWc?oc=5",
+   "source": "Vietnam.vn",
+   "time": 1797137371000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Le prix des lingots d'or SJC a chuté de 2 millions de VND/once après la hausse des taux d'intérêt décidée cette semaine par la Fed.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGJrdExoNEJJZS1oWHoxa0JUU3dtSXp3ZkU5RDkzUTRMcHEtaWYycHJ0bGhNcXdxRTBhZUdEcEU0RGxRUlJSZE5iYmU1MzE5Mm1HYzNUdW0zbDdkdGUxRS13TDVJOXozNHB2ck1XbVVVMTV1Yk9HYmpLd3lmMHdoN3dUejNxUUNqSVRKUmp4SC1ubTBncDN0QjhR?oc=5",
+   "source": "Vietnam.vn",
+   "time": 1797132424000,
+   "tone": "positif"
+  },
+  {
+   "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+   "source": "Boursorama",
+   "time": 1797132359000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Le prix de l'or se redresse mais il est toujours difficile de percer",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm95Q1FJcDVOSXh2anAtU2lob2F0YlVoeXU5c1JNZXdtS0t4amlSQ0NtUEJST1R0bXdSWEpVTkJXakFpT1htOXVOaWpHOUVDOFVEdEh5RFl4SjdXNlZZY0puQzB1VVNtdlpaRlBRdS16SzF0dVB4Qk85NlRVOXczUnJ1OWJOc0ZSZklUSktKY21EZw?oc=5",
+   "source": "Laodong.vn",
+   "time": 1797132128000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Le prix de l'or SJC atteint 136 millions de VND, tandis que celui du pétrole brut Brent chute de plus de 6 % | NewZMoney",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWUxWQi0tMjFiVWduRHZocm5ubDZaa1NybENoS1l4MWlnQWN3UGgzejNnTG1vbGhkMkZUYkI2blhRcTh2TEN4MGRpSE5wN180Q0YzUGV5TVBLU21SRUIyV1BYcjJQdnItQnkyOUxrTHp1eE1qNFQ0T25SX3I3OGdKOU1LYjFKM3hZenF1Z1dpNTFwSFZYa3hWRUJGSHA?oc=5",
+   "source": "Vietnam.vn",
+   "time": 1797128340000,
    "tone": "négatif"
   },
   {
-   "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGdIUU1mc3E2ZURELTRuajl3VlR0TlNBLV8zVDFpeVRlWkVIXzltSEJpMzN5YXBrcXFBRmtXWEozbWdSbVpmUHRfc2hrTzluWWpIVGJBMzNYS3JuTFg3STRwMXgydjJqckJtN1pQN1RwSU1pamxtVTltRGl4Yy1pc1gyZzhlRmZpQmxRbVZmaEFkMjM1WHZFOURrX0hvNzQwRENIejB5ejdYemhFcS1aakY1bkN4VHBnRWF0eHYwZHk0OU9TZEVJLXhSOXJOUVZRa0diaWw1eWVuTW5Ia3c?oc=5",
-   "source": "TIKR.com",
-   "time": 1797092325000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Vers un « marché darwinien » sous l’effet de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0RsWU55OXd5VEMyWVdaZVp1TjZha1phTk5uNFpiZHJnT1RmSG1qemhOOWMxRGw4c0dZeXgwOUNEZzdtbGRhdGhWR1dFcDlpbDFmSm5RUlR0TTNmVGZhVmJ0RFBReWV3UC1LTFlna21SNnN3cnE3UGdEZGZXNlRGQmxFSTdsa2VjWGZDbGQxT3NqeDdzUmQ1WDdXOFlsdw?oc=5",
-   "source": "CoinDesk",
-   "time": 1797087600000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Le cours mondial du cuivre touche son plus bas niveau depuis deux semaines",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeklRaFFWdGRBeDRNWkZYY0hRQ01TYVNfNEpzb2FUMTZLbGdZQmgtTnBCVjJhSWZNTjk0andSbVVLLTRPNTBtNTJRVXkta3BaSFBEYXMtOEdjdVl6eF9yQVRwMUEtNTV2ZmpTT2VuVUlwNm81NVNxbUEzX0c1LUdqY2pmelFmcUx1QlRCTVpOaUQ4NzJJZ2lfVW9CRXJDY1g4SVp6MWw0STZYMXJlLWNKblptR285SXloVFE?oc=5",
-   "source": "IDNFinancials",
-   "time": 1797087600000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Bourse de Paris : la BCE et les indicateurs économiques au cœur de la semaine",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPakNtZ2x0Z1RTeThOSDJyV3lTdmxIdHF3QUVyWTcwMzZiR3NJSUVIUXNsd3NlY1VnYnFoam5MRWtJOGNqYTQ5QzRTeGVLREdmcmxMMmt3SEZJMmxfcGtWUmMtZXZ2d3FQdGVNdkJMdDdTUlRSbmYwWTVkMHJoNC01WWFhTVBiY2wtMlFkNlhBQS1uS0lvQ280WHR4VXNSVm92VzBpd0VMVGpIdEJwYk1LQkpmaWlLcS0wdGpxbm1YY3RVSVpJX0YzbTZadw?oc=5",
-   "source": "Le Revenu",
-   "time": 1797064560000,
-   "tone": "neutre"
-  },
-  {
-   "title": "CAC 40, Thales, Pernod-Ricard, TF1, Palantir… les actions en Bourse au programme de Momentum",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1ozLUJ3ZTZkT1ZJZ0dES0RBeFFhV3dXX1d5LTI2ZWxpWXJSNTVIbU13WTdHU0lPUEdJRXA3Ul91NlhJZGU3UW10WWZ2TWpnTDdZYW5aOTVfQVBhbWY1Sm4tajItaGxFTEhGSzNwMFJuejZGLVBDajVhNEdZS1RsSHZWMjh1R3VITEVDa1ZlMmZpTU9zRUtLdENxRlEzaDFnS3kteE5NSk5ycFY1UjJFbkZUMHJMclRoaTQ1dWtIRzNDNFBuUlRsOGM5ZGw1ZjZJQXV3TQ?oc=5",
-   "source": "Capital.fr",
-   "time": 1797060600000,
+   "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
+   "source": "Boursorama",
+   "time": 1797125119000,
    "tone": "neutre"
   }
  ]

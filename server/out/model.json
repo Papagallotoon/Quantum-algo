@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12",
+ "version": "2026-12-13",
  "source": "learned",
  "features": [
   "sma20",
@@ -491,9 +491,9 @@
    }
   }
  },
- "createdAt": "2026-12-12T23:40:21.430Z",
+ "createdAt": "2026-12-13T06:46:40.319Z",
  "universe": 260,
- "summary": "Modèle ré-entraîné le 12/12 sur 260 valeurs et ~3 ans d'historique ; 1 amélioration(s) adoptée(s) aujourd'hui.",
+ "summary": "Modèle ré-entraîné le 13/12 sur 260 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
  "report": {
   "1J": {
    "samples": 142219,
@@ -700,11 +700,11 @@
    "samples": 126099,
    "train": 80033,
    "val": 29964,
-   "configChanged": true,
-   "from": 0.05,
+   "configChanged": false,
+   "from": 0.0005,
    "to": 0.0005,
    "bestIc": -0.0072,
-   "championIc": -0.0103,
+   "championIc": -0.0072,
    "configs": [
     {
      "alpha": "vote",
@@ -778,12 +778,12 @@
    "BREVO_API_KEY": "absent",
    "CALLMEBOT_PHONE": "absent",
    "CALLMEBOT_APIKEY": "absent",
-   "event": "schedule"
+   "event": "workflow_dispatch"
   },
   "subscribers": 4,
   "subs": {
    "configured": true,
-   "at": "2026-12-12T23:43:22.021Z",
+   "at": "2026-12-13T06:49:22.950Z",
    "count": 4,
    "sameAsOwner": 0,
    "sent": 4,

@@ -5,20 +5,28 @@
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
+*À venir (fort impact)*
+lun. 14/12 14:30 🇨🇦 Inflation (indice des prix à la consommation) (sur un mois)
+lun. 14/12 14:30 🇨🇦 Median CPI y/y
+lun. 14/12 14:30 🇨🇦 Trimmed CPI y/y
+mar. 15/12 08:00 🇬🇧 Taux de chômage
+mar. 15/12 14:30 🇺🇸 Prix à la production (sur un mois)
+mar. 15/12 14:30 🇺🇸 Prix à la production (sur un mois)
+
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• actualites GSEI-GSAEEEIAUE 10DLD (GQEI) - Tracker | IE000DO580S2 - Cotation EURONEXT PARIS (Bourse Direct)
-• GSEI-GSAEEEIAUE 10DLD (GQEI) - Cours Tracker | IE000DO580S2 - Cotation EURONEXT PARIS (Bourse Direct)
-• Natalie Harp, assistante de la Maison Blanche, a fait pression sur la Fed pour qu'elle baisse les taux d'intérêt au nom de Trump (Fraternité)
+• THALES Cours Action HO, Cotation Bourse Euronext Paris (Boursorama)
+• SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris (Boursorama)
+• Wall Street se montre prudente quant aux cours de l'or la semaine prochaine. (Vietnam.vn)
 
-*🎓 Question du jour* : Sur quel marché l'entreprise reçoit-elle l'argent des investisseurs ?
-A. Le marché secondaire
-B. Le marché primaire
-C. Le marché des changes
-D. Aucun
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q31
+*🎓 Question du jour* : Que représente un ETF ?
+A. Une action d'une seule entreprise
+B. Un fonds coté qui réplique un indice
+C. Un prêt à un État
+D. Un produit à effet de levier obligatoire
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q32
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
