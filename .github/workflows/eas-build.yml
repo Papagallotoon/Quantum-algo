@@ -1,0 +1,43 @@
+name: Appli - build EAS
+
+on:
+  workflow_dispatch:       # bouton "Run workflow"
+    inputs:
+      platform:
+        description: "Plateforme"
+        type: choice
+        options: [android, ios, all]
+        default: android
+      profile:
+        description: "Profil (preview = APK a installer directement, production = pour le Play Store / App Store)"
+        type: choice
+        options: [preview, production]
+        default: preview
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Verifier le jeton Expo
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          if [ -z "$EXPO_TOKEN" ]; then
+            echo "::error::Secret EXPO_TOKEN absent : cree un jeton sur https://expo.dev/settings/access-tokens puis ajoute-le dans Settings > Secrets and variables > Actions du depot GitHub."
+            exit 1
+          fi
+      - uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+      - run: npm ci
+      - name: Lancer le build sur les serveurs Expo
+        run: eas build --platform ${{ inputs.platform }} --profile ${{ inputs.profile }} --non-interactive --no-wait --json > build.json && cat build.json
+      - name: Lien du build
+        run: |
+          node -e 'const b=JSON.parse(require("fs").readFileSync("build.json","utf8"));for(const x of [].concat(b)){const u="https://expo.dev/accounts/"+x.project.ownerAccount.name+"/projects/"+x.project.slug+"/builds/"+x.id;console.log(x.platform,u);require("fs").appendFileSync(process.env.GITHUB_STEP_SUMMARY,"- "+x.platform+" : "+u+"\n")}' || true
