@@ -1,25 +1,33 @@
-*Quantum Algo – dimanche 13 décembre 2026*
+*Quantum Algo – lundi 14 décembre 2026*
 
 • CAC 40 à 8 230 points : −0,4 % à la dernière séance, −1,6 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• Pas d'annonce macroéconomique majeure aujourd'hui.
+• 3 annonce(s) à fort impact aujourd'hui, la première à 14:30 (Inflation (indice des prix à la consommation) (sur un mois), Canada) : volatilité possible autour de ces horaires.
+• Résultats aujourd'hui : Oracle.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
+*Agenda (fort impact)*
+14:30 🇨🇦 Inflation (indice des prix à la consommation) (sur un mois) (prévu -0.4%)
+14:30 🇨🇦 Median CPI y/y (prévu 2.1%)
+14:30 🇨🇦 Trimmed CPI y/y (prévu 1.9%)
+
+*Résultats aujourd'hui* : Oracle
+
 *À venir (fort impact)*
-lun. 14/12 14:30 🇨🇦 Inflation (indice des prix à la consommation) (sur un mois)
-lun. 14/12 14:30 🇨🇦 Median CPI y/y
-lun. 14/12 14:30 🇨🇦 Trimmed CPI y/y
 mar. 15/12 08:00 🇬🇧 Taux de chômage
 mar. 15/12 14:30 🇺🇸 Prix à la production (sur un mois)
 mar. 15/12 14:30 🇺🇸 Prix à la production (sur un mois)
+mer. 16/12 08:00 🇬🇧 Inflation (indice des prix à la consommation) (sur un an)
+mer. 16/12 14:30 🇺🇸 Ventes au détail hors automobile (sur un mois)
+mer. 16/12 14:30 🇺🇸 Ventes au détail (sur un mois)
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• THALES Cours Action HO, Cotation Bourse Euronext Paris (Boursorama)
-• SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris (Boursorama)
-• Wall Street se montre prudente quant aux cours de l'or la semaine prochaine. (Vietnam.vn)
+• Une pénurie mondiale de pétroliers pourrait-elle freiner la production de pétrole ? (Investing.com France)
+• Panorama de l'économie mondiale: la Fed laisse entrevoir de nouvelles hausses des taux d'intérêt en 2027 (Business AM)
+• ETF PEA : BlackRock casse les prix avec trois nouveaux ETF iShares, à partir de 0,15 % de frais annuels (FranceTransactions.com)
 
 *🎓 Question du jour* : Que représente un ETF ?
 A. Une action d'une seule entreprise

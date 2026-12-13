@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "dateLabel": "dimanche 13 décembre 2026",
+ "dateLabel": "lundi 14 décembre 2026",
  "picks": [],
  "avoid": [],
  "indices": [
@@ -84,13 +84,13 @@
  ],
  "brief": [
   "CAC 40 à 8 230 points : −0,4 % à la dernière séance, −1,6 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.",
-  "Pas d'annonce macroéconomique majeure aujourd'hui.",
+  "3 annonce(s) à fort impact aujourd'hui, la première à 14:30 (Inflation (indice des prix à la consommation) (sur un mois), Canada) : volatilité possible autour de ces horaires.",
+  "Résultats aujourd'hui : Oracle.",
   "Pas de tendance nette des indices à 1 mois.",
   "Aucune opportunité suffisamment solide aujourd'hui."
  ],
  "agenda": {
-  "today": [],
-  "tomorrow": [
+  "today": [
    {
     "day": "2026-12-14",
     "dayLabel": "lun. 14/12",
@@ -132,51 +132,67 @@
     "impact": "fort",
     "forecast": "1.9%",
     "previous": "1.8%"
+   },
+   {
+    "day": "2026-12-14",
+    "dayLabel": "lun. 14/12",
+    "time": "14:30",
+    "ts": 1797255000000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Common CPI y/y",
+    "original": "Common CPI y/y",
+    "impact": "moyen",
+    "forecast": "2.6%",
+    "previous": "2.5%"
+   }
+  ],
+  "tomorrow": [
+   {
+    "day": "2026-12-15",
+    "dayLabel": "mar. 15/12",
+    "time": "08:00",
+    "ts": 1797318000000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Taux de chômage",
+    "original": "Unemployment Rate",
+    "impact": "fort",
+    "forecast": "4.6%",
+    "previous": "4.6%"
+   },
+   {
+    "day": "2026-12-15",
+    "dayLabel": "mar. 15/12",
+    "time": "14:30",
+    "ts": 1797341400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Prix à la production (sur un mois)",
+    "original": "Core PPI m/m",
+    "impact": "fort",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "day": "2026-12-15",
+    "dayLabel": "mar. 15/12",
+    "time": "14:30",
+    "ts": 1797341400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Prix à la production (sur un mois)",
+    "original": "PPI m/m",
+    "impact": "fort",
+    "forecast": "-0.2%",
+    "previous": "0.3%"
    }
   ],
   "week": [
-   {
-    "day": "2026-12-14",
-    "dayLabel": "lun. 14/12",
-    "time": "14:30",
-    "ts": 1797255000000,
-    "cur": "CAD",
-    "country": "Canada",
-    "flag": "🇨🇦",
-    "title": "Inflation (indice des prix à la consommation) (sur un mois)",
-    "original": "CPI m/m",
-    "impact": "fort",
-    "forecast": "-0.4%",
-    "previous": "0.2%"
-   },
-   {
-    "day": "2026-12-14",
-    "dayLabel": "lun. 14/12",
-    "time": "14:30",
-    "ts": 1797255000000,
-    "cur": "CAD",
-    "country": "Canada",
-    "flag": "🇨🇦",
-    "title": "Median CPI y/y",
-    "original": "Median CPI y/y",
-    "impact": "fort",
-    "forecast": "2.1%",
-    "previous": "2.0%"
-   },
-   {
-    "day": "2026-12-14",
-    "dayLabel": "lun. 14/12",
-    "time": "14:30",
-    "ts": 1797255000000,
-    "cur": "CAD",
-    "country": "Canada",
-    "flag": "🇨🇦",
-    "title": "Trimmed CPI y/y",
-    "original": "Trimmed CPI y/y",
-    "impact": "fort",
-    "forecast": "1.9%",
-    "previous": "1.8%"
-   },
    {
     "day": "2026-12-15",
     "dayLabel": "mar. 15/12",
@@ -419,14 +435,15 @@
   "ok": true
  },
  "earnings": {
-  "today": [],
-  "week": [
+  "today": [
    {
     "sym": "ORCL",
     "name": "Oracle",
     "date": 1797282000000,
     "estimate": false
-   },
+   }
+  ],
+  "week": [
    {
     "sym": "NKE",
     "name": "Nike",
@@ -487,23 +504,23 @@
   {
    "sym": "EURUSD=X",
    "label": "Euro / dollar",
-   "last": 1.0761945247650146,
-   "chg": -1.1945817201898024,
-   "m1": -3.003663239799581
+   "last": 1.0786322355270386,
+   "chg": 0.22651209478659062,
+   "m1": -2.388099150016343
   },
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 83.04000091552734,
-   "chg": -7.917497633051839,
-   "m1": -10.478655667157067
+   "last": 83.0999984741211,
+   "chg": -1.9700344875286824,
+   "m1": -13.274891735770067
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3743.699951171875,
-   "chg": -0.05606539668092658,
-   "m1": -6.4191988208505135
+   "last": 3752.89990234375,
+   "chg": 0.24574488585804577,
+   "m1": -3.407719991260627
   },
   {
    "sym": "^TNX",
@@ -515,9 +532,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 48509.5390625,
-   "chg": 3.3647533908641725,
-   "m1": -19.27735458074308
+   "last": 47709.55859375,
+   "chg": 0.2258223448826424,
+   "m1": -21.994655706686316
   }
  ],
  "movers": {
@@ -14463,59 +14480,59 @@
  "summary": [],
  "news": [
   {
-   "title": "THALES Cours Action HO, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpRFpKYkphLVVKSlV6Z1NNTUNMdXlwV0lwQ2NOUm93YXNaOTVRcWtmSDN5ZmE3cmVGcDdPeE54aG9KQUs1NFplU19ZZ2Qyc0VZ?oc=5",
-   "source": "Boursorama",
-   "time": 1797139493000,
+   "title": "Une pénurie mondiale de pétroliers pourrait-elle freiner la production de pétrole ?",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU2hHTWVCenhGVzJhdFk1M0VyMkphbjhQZ2Jnc0JaQmhWeVd2eEZGX3FjVjQ4LXZ2b2FXOUg0bm1vajZjQVNHUVhaUTFhMXFDTXF6c1d3OWt2VFplMl9HbXdzLW1feXZQRmFtdFpSWWNOczMzZ3M3b3lKZFpLUzk3b0xVbks2cXo2T0tVT0h5U0FJNVMyel9sMTVBUmRUYl9hT3Y2dG0zcmpKaFFYZGNENGtRX1lYbDNPRnRwcHJSMHVfdzhVcERvYXNGV2NkLVZmYmc?oc=5",
+   "source": "Investing.com France",
+   "time": 1797198480000,
    "tone": "neutre"
   },
   {
-   "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-   "source": "Boursorama",
-   "time": 1797137775000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Wall Street se montre prudente quant aux cours de l'or la semaine prochaine.",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KMnFjd1Z5ZXV3SDRxY2JpQ1BlblhWRUlPTmltNG91ekt0cW0xTkJuVGtDdVdnRWw0VkY1MmRhdS0tRU5ZMkdqczVfc01NTUxicXNxazZpUGNweV9UZ1p0TGtuVTJlR0dDLWc0UnA4SzN4WTlobWc?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797137371000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Le prix des lingots d'or SJC a chuté de 2 millions de VND/once après la hausse des taux d'intérêt décidée cette semaine par la Fed.",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGJrdExoNEJJZS1oWHoxa0JUU3dtSXp3ZkU5RDkzUTRMcHEtaWYycHJ0bGhNcXdxRTBhZUdEcEU0RGxRUlJSZE5iYmU1MzE5Mm1HYzNUdW0zbDdkdGUxRS13TDVJOXozNHB2ck1XbVVVMTV1Yk9HYmpLd3lmMHdoN3dUejNxUUNqSVRKUmp4SC1ubTBncDN0QjhR?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797132424000,
+   "title": "Panorama de l'économie mondiale: la Fed laisse entrevoir de nouvelles hausses des taux d'intérêt en 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTk9EVHJLMFhXbWR4TDk4N0dLUERSalRZUjFNMjRaNzVGQzhLbXZNbFF3d0d3TEhPcGVNa3RnTmVsSkZNR29VZUluMHZMTU9tcXV5Rk0tSDdqelU3dUJkR2RpbjdXQ3l3dm8wQ3V4eEZtMFBSMWNrWkhnMG1xZUVOTE5CcDBoMEZvcXJyVmt6Q0h5aktrMmRraTBya0JRenc0SVctcGZkRlBmX182ckVsdktoc2xwLTA5SEFqcjc1b2NBOEttX3c?oc=5",
+   "source": "Business AM",
+   "time": 1797194820000,
    "tone": "positif"
   },
   {
-   "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-   "source": "Boursorama",
-   "time": 1797132359000,
+   "title": "ETF PEA : BlackRock casse les prix avec trois nouveaux ETF iShares, à partir de 0,15 % de frais annuels",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODFKU0dkQ1dQdlllRUlHNHpQQVV6Um5XZUtTSU4xaE9aSC1IeUVoTHVSWEctaW5VWWZzVnQxdE9wenQ3MjhxUUlxbktPeGc2V1ItbDlOT3ZkUE9ZcjBZT3VqSlNmMkQ2REpQWWp6MG9MMFh4WEY1M0JIaGpGZjZFYTZpc2hEV3VMYkpzYVhUNEZMUEl6aVJaZTV4RWZCdEE?oc=5",
+   "source": "FranceTransactions.com",
+   "time": 1797189490000,
    "tone": "neutre"
   },
   {
-   "title": "Le prix de l'or se redresse mais il est toujours difficile de percer",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm95Q1FJcDVOSXh2anAtU2lob2F0YlVoeXU5c1JNZXdtS0t4amlSQ0NtUEJST1R0bXdSWEpVTkJXakFpT1htOXVOaWpHOUVDOFVEdEh5RFl4SjdXNlZZY0puQzB1VVNtdlpaRlBRdS16SzF0dVB4Qk85NlRVOXczUnJ1OWJOc0ZSZklUSktKY21EZw?oc=5",
-   "source": "Laodong.vn",
-   "time": 1797132128000,
+   "title": "L'Irak maintient son ancrage dans l'Opep malgré la guerre régionale",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHFYV0FxWjlNMWxYc2ItemRjS1I5ZXN0M0NYejItT0NzQ2pHNFJHai1rbkJWY3FPY0VrdS1hZi1QZFdPMEJZUHQxeDNqUm1od3hwVzFVZlAxa0tWbjctRkhhVk9pbHplOXNVa1Zkb3p3S3ZJUzlhTUIxdFVpUzd5YlhlYU1ucXpma3hJbDR1Y1N5WHEwMUhoalZqUWZNa2V3d0Y1Y1RTSmVMX3hhdDdpeV9xalhQb2gzWTJnbg?oc=5",
+   "source": "Prix du baril",
+   "time": 1797187717000,
    "tone": "neutre"
   },
   {
-   "title": "Le prix de l'or SJC atteint 136 millions de VND, tandis que celui du pétrole brut Brent chute de plus de 6 % | NewZMoney",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWUxWQi0tMjFiVWduRHZocm5ubDZaa1NybENoS1l4MWlnQWN3UGgzejNnTG1vbGhkMkZUYkI2blhRcTh2TEN4MGRpSE5wN180Q0YzUGV5TVBLU21SRUIyV1BYcjJQdnItQnkyOUxrTHp1eE1qNFQ0T25SX3I3OGdKOU1LYjFKM3hZenF1Z1dpNTFwSFZYa3hWRUJGSHA?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797128340000,
+   "title": "Citi anticipe des baisses de taux de la Fed avant fin 2027 après une hausse hawkish - Actualités et statistiques",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTVuUFI4bU5MR1dWV0FRUXFoSFZ1TFgwZkFsMW83RVRJOXVDYlBoVmYxREc0bC1kTHZMck9GWUlYRWdMTHVmMThtQWNlNVJveE1WZU9rbjhwZFVaeWw4ZjRLSE9GbncwTl9ZT2ZnQXpxZS1reHVadE9HTVJtZkRMVkJwcDVScEdCYkdDZGJ4bXBEUFJmN1MweWpoUnBEZEZ1VkE?oc=5",
+   "source": "IndexBox",
+   "time": 1797186018000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Le CAC 40 recule de 1,4 % sur la semaine, pénalisé par le pétrole et les inquiétudes sur l’IA",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONDJqdnk0Nms2SzNRTFZuRVBleFNUdjk2TTdqaHpXUU04Y2VacVNkay1DTFZVb0xUajMzUEZncXBEZWMyTjY1cHFmVkxuQnJpekItMjVFTVVnUDF4RlNuUDZSWjBoMjlYcmVZTzJ6RkMxX3VHY29ZcFZ4TjJnYk8teVNtR0Z0SlNtbVpVOWl2RjFhaVBFSVlIQWdNc2ZsYlRxczNUZWtXcGNiQmpma0hhUlZQTG9PdGpkMzg3b1lON2xRbklxamE2SkI2X2hwdWdJVkNIUQ?oc=5",
+   "source": "Zoom Invest",
+   "time": 1797184860000,
    "tone": "négatif"
   },
   {
-   "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
-   "source": "Boursorama",
-   "time": 1797125119000,
+   "title": "La banque ING prévoit que le prix de l'or atteindra 4 500 dollars l'once au quatrième trimestre 2027, tandis que l'argent dispose d'un potentiel de reprise plus important.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVURobFE2anN2M3NyZktXVHlRTDMybENzLXZrcmMxSjJ3NjNsdkYtb3hIalZ5TGZmcjB0LW5SY2ZuT3BTRHNOaVNkenBtcFhIdTdaYS1BRmVlNjQyUG56eEoxaEJLWE15Z3IwbWRQNGk1d0tPUWtiTndLZTVSLU1GeTduR0JzTzVKNGFEV2plWEoyaXg3Sm02OHhJUWdkZG1JMW9vOF91Qll2OGNENXowTUFnekZ2ckZGS2tPVi1JRlI?oc=5",
+   "source": "Vietnam.vn",
+   "time": 1797181316000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Marché des changes : le franc congolais s’établit à 2.258,33 CDF à l’interbancaire",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGE0dlgxOGpjdmMzRFdfTjcyU3ljN09Ealhram5JTjctakRUUjVDcVcyVlU2eTViaXZNc241a0ljLUZsbzZPMnBqaU91eC02d3dORkZnR1c5MllRMEFIRGVyXzNRSDJoZmQ4NWFlMGlyZWpvOHNYWXhocGNjaDFRVTNXUmV4V20xRkxZbjJSOWthVFpBVXFMb09Ma05ndGZaSVpmQg?oc=5",
+   "source": "ACP | Agence Congolaise de Presse",
+   "time": 1797180135000,
    "tone": "neutre"
   }
  ]
