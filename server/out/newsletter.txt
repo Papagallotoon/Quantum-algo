@@ -1,35 +1,32 @@
-*Quantum Algo – samedi 5 décembre 2026*
+*Quantum Algo – dimanche 13 décembre 2026*
 
-• CAC 40 à 8 347 points : −0,2 % à la dernière séance, +1,7 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• CAC 40 à 8 230 points : −0,4 % à la dernière séance, −1,6 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
-• 10 opportunité(s) retenue(s), surtout sur 3 mois.
+• Aucune opportunité suffisamment solide aujourd'hui.
+
+*À venir (fort impact)*
+lun. 14/12 14:30 🇨🇦 Inflation (indice des prix à la consommation) (sur un mois)
+lun. 14/12 14:30 🇨🇦 Median CPI y/y
+lun. 14/12 14:30 🇨🇦 Trimmed CPI y/y
+mar. 15/12 08:00 🇬🇧 Taux de chômage
+mar. 15/12 14:30 🇺🇸 Prix à la production (sur un mois)
+mar. 15/12 14:30 🇺🇸 Prix à la production (sur un mois)
 
 *Opportunités*
-• Edenred – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 25,23-25,45, stop 23,05, objectif 28,97, revoir le 10/03
-  ⚠ résultats pendant la position
-• Eramet – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,4 %
-  entrée 17,53-18,08, stop 12,05, objectif 25,76, revoir le 10/03
-  ⚠ résultats pendant la position
-• Pluxee – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,1 %
-  entrée 12,37-12,48, stop 11,30, objectif 14,54, revoir le 10/03
-• Nvidia – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +1,7 %
-  entrée 141,18-144,65, stop 106,51, objectif 193,18, revoir le 10/03
-• Google Alphabet – Attendre la confirmation (3 mois) : 55 % de chances de hausse, variation attendue +0,5 %
-  entrée 294,42-297,77, stop 260,90, objectif 344,70, revoir le 10/03
+Aucune aujourd'hui.
 
 *À lire*
-• CAC40 8275TCIOPENV (LP62V) - Cours Turbo | DE000BE60RN6 - Cotation EURONEXT ACCESS PARIS (Bourse Direct)
-• Incertitude entourant la politique de taux d'intérêt de la Fed. (Vietnam.vn)
-• UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris (Boursorama)
+• THALES Cours Action HO, Cotation Bourse Euronext Paris (Boursorama)
+• SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris (Boursorama)
+• Wall Street se montre prudente quant aux cours de l'or la semaine prochaine. (Vietnam.vn)
 
-*🎓 Question du jour* : Un outil annonce 80 % de réussite régulière en bourse. La bonne réaction ?
-A. Investir tout son capital
-B. Se méfier : c'est très improbable sur la durée
-C. C'est la norme
-D. Demander 90 %
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q24
+*🎓 Question du jour* : Que représente un ETF ?
+A. Une action d'une seule entreprise
+B. Un fonds coté qui réplique un indice
+C. Un prêt à un État
+D. Un produit à effet de levier obligatoire
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q32
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 

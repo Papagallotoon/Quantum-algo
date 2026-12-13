@@ -64,4 +64,6 @@ jobs:
           git config user.email "quantum-bot@users.noreply.github.com"
           git add server/out docs
           git diff --cached --quiet || git commit -m "routine du $(date -u +%F)"
+          # si du code a ete envoye pendant la routine, on le recupere avant de publier
+          git pull --rebase -X theirs origin main || (git rebase --abort; git pull --no-rebase -X ours origin main)
           git push
