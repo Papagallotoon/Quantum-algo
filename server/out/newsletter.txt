@@ -25,16 +25,16 @@ mer. 16/12 14:30 🇺🇸 Ventes au détail (sur un mois)
 Aucune aujourd'hui.
 
 *À lire*
-• Une pénurie mondiale de pétroliers pourrait-elle freiner la production de pétrole ? (Investing.com France)
-• Panorama de l'économie mondiale: la Fed laisse entrevoir de nouvelles hausses des taux d'intérêt en 2027 (Business AM)
-• ETF PEA : BlackRock casse les prix avec trois nouveaux ETF iShares, à partir de 0,15 % de frais annuels (FranceTransactions.com)
+• Le boom de l’IA devient le talon d’Achille économique américain (www.linformatique.org)
+• Les Bourses asiatiques rebondissent, portées par les valeurs technologiques (Zonebourse Suisse)
+• Résultats cliniques pour le Breyanzi et le Zenbexus de Bristol Myers Squibb (Bourse Direct)
 
-*🎓 Question du jour* : Que représente un ETF ?
-A. Une action d'une seule entreprise
-B. Un fonds coté qui réplique un indice
-C. Un prêt à un État
-D. Un produit à effet de levier obligatoire
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q32
+*🎓 Question du jour* : Le jour du détachement du dividende, le cours…
+A. monte du montant du dividende
+B. baisse mécaniquement du montant du dividende
+C. ne bouge pas
+D. est suspendu
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q33
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 

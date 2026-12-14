@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "dateLabel": "lundi 14 décembre 2026",
  "picks": [],
  "avoid": [],
@@ -73,13 +73,13 @@
   {
    "id": "nkx",
    "label": "NIKKEI 225",
-   "price": 57564.609375,
-   "chg": -3.760705216963456,
+   "price": 58683.55859375,
+   "chg": 1.9438144910542077,
    "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": -3.9705259747406685,
-   "m1": -6.014800468301596
+   "w1": -1.5762291677312912,
+   "m1": -3.511712065365702
   }
  ],
  "brief": [
@@ -490,9 +490,9 @@
   {
    "sym": "^N225",
    "label": "Nikkei 225",
-   "last": 57564.609375,
-   "chg": -3.760705216963456,
-   "m1": -6.014800468301596
+   "last": 58683.55859375,
+   "chg": 1.9438144910542077,
+   "m1": -3.511712065365702
   },
   {
    "sym": "^STOXX50E",
@@ -504,23 +504,23 @@
   {
    "sym": "EURUSD=X",
    "label": "Euro / dollar",
-   "last": 1.0786322355270386,
-   "chg": 0.22651209478659062,
-   "m1": -2.388099150016343
+   "last": 1.078515887260437,
+   "chg": 0.21570101333949765,
+   "m1": -2.3986282025418637
   },
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 83.0999984741211,
-   "chg": -1.9700344875286824,
-   "m1": -13.274891735770067
+   "last": 83.88999938964844,
+   "chg": -1.0380999035818017,
+   "m1": -12.450428243760669
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3752.89990234375,
-   "chg": 0.24574488585804577,
-   "m1": -3.407719991260627
+   "last": 3728.60009765625,
+   "chg": -0.40334037750270335,
+   "m1": -4.0331492858354245
   },
   {
    "sym": "^TNX",
@@ -532,9 +532,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 47709.55859375,
-   "chg": 0.2258223448826424,
-   "m1": -21.994655706686316
+   "last": 47491.51953125,
+   "chg": -0.23222306543965177,
+   "m1": -22.351150560988575
   }
  ],
  "movers": {
@@ -567,21 +567,6 @@
   ],
   "down": [
    {
-    "sym": "6098.T",
-    "name": "Recruit",
-    "chg": -9.229466553767995
-   },
-   {
-    "sym": "6981.T",
-    "name": "Murata",
-    "chg": -6.3497889521012985
-   },
-   {
-    "sym": "9983.T",
-    "name": "Fast Retailing (Uniqlo)",
-    "chg": -5.723947895791581
-   },
-   {
     "sym": "CVX",
     "name": "Chevron",
     "chg": -5.526466350513582
@@ -590,6 +575,21 @@
     "sym": "XOM",
     "name": "ExxonMobil",
     "chg": -5.260543761054237
+   },
+   {
+    "sym": "VK.PA",
+    "name": "Vallourec",
+    "chg": -4.6875
+   },
+   {
+    "sym": "TEN.MI",
+    "name": "Tenaris",
+    "chg": -4.609292998004467
+   },
+   {
+    "sym": "TTE.PA",
+    "name": "TotalEnergies",
+    "chg": -4.5631183939191295
    }
   ]
  },
@@ -14480,59 +14480,59 @@
  "summary": [],
  "news": [
   {
-   "title": "Une pénurie mondiale de pétroliers pourrait-elle freiner la production de pétrole ?",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU2hHTWVCenhGVzJhdFk1M0VyMkphbjhQZ2Jnc0JaQmhWeVd2eEZGX3FjVjQ4LXZ2b2FXOUg0bm1vajZjQVNHUVhaUTFhMXFDTXF6c1d3OWt2VFplMl9HbXdzLW1feXZQRmFtdFpSWWNOczMzZ3M3b3lKZFpLUzk3b0xVbks2cXo2T0tVT0h5U0FJNVMyel9sMTVBUmRUYl9hT3Y2dG0zcmpKaFFYZGNENGtRX1lYbDNPRnRwcHJSMHVfdzhVcERvYXNGV2NkLVZmYmc?oc=5",
-   "source": "Investing.com France",
-   "time": 1797198480000,
+   "title": "Le boom de l’IA devient le talon d’Achille économique américain",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NYWRDSXpqblYzb2xOOFYtXzRuUnVkaFFyZGh5UkRaeXhqQlFpd3Q1Vkc0QVM1Y1BpM2o1N3NXd2FZS3pmbGNWT0wxYmdQRFVkQ1ZJUW1hNW1qbE9sMTR6WXhia2E5VVU0am9Rb1VyckVZY21rRzJoaEpqeWU?oc=5",
+   "source": "www.linformatique.org",
+   "time": 1797229911000,
    "tone": "neutre"
   },
   {
-   "title": "Panorama de l'économie mondiale: la Fed laisse entrevoir de nouvelles hausses des taux d'intérêt en 2027",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTk9EVHJLMFhXbWR4TDk4N0dLUERSalRZUjFNMjRaNzVGQzhLbXZNbFF3d0d3TEhPcGVNa3RnTmVsSkZNR29VZUluMHZMTU9tcXV5Rk0tSDdqelU3dUJkR2RpbjdXQ3l3dm8wQ3V4eEZtMFBSMWNrWkhnMG1xZUVOTE5CcDBoMEZvcXJyVmt6Q0h5aktrMmRraTBya0JRenc0SVctcGZkRlBmX182ckVsdktoc2xwLTA5SEFqcjc1b2NBOEttX3c?oc=5",
-   "source": "Business AM",
-   "time": 1797194820000,
+   "title": "Les Bourses asiatiques rebondissent, portées par les valeurs technologiques",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaldhUGlJZUdTNTZIWVNHYlFkSUF4ZnA4Tmp5WFBUQkJFOEFBZy13RkpzV3I0QUJicWE5Z2tWQ3h0bXBDMTBsSW9OcnprVkpfVlE2V0JtSV9aeTVZY18wZVBkc1E3RlE1SHZ3ZGY4dHZESG8wejFXTFp1c2QxOEFpcDQ4R2dCbXJrV2NvaVFYX2FNSVpzeXo2ZWZ6b2R1LUgzOWhUaDB3RlRSLXVTTjhfX2YyZVljY3N0eXczU3RNRVJ5N3IzTkFJUjl6TlozSEk?oc=5",
+   "source": "Zonebourse Suisse",
+   "time": 1797229417000,
    "tone": "positif"
   },
   {
-   "title": "ETF PEA : BlackRock casse les prix avec trois nouveaux ETF iShares, à partir de 0,15 % de frais annuels",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODFKU0dkQ1dQdlllRUlHNHpQQVV6Um5XZUtTSU4xaE9aSC1IeUVoTHVSWEctaW5VWWZzVnQxdE9wenQ3MjhxUUlxbktPeGc2V1ItbDlOT3ZkUE9ZcjBZT3VqSlNmMkQ2REpQWWp6MG9MMFh4WEY1M0JIaGpGZjZFYTZpc2hEV3VMYkpzYVhUNEZMUEl6aVJaZTV4RWZCdEE?oc=5",
-   "source": "FranceTransactions.com",
-   "time": 1797189490000,
+   "title": "Résultats cliniques pour le Breyanzi et le Zenbexus de Bristol Myers Squibb",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQUWxtWndUTkhsTUxNMHg0UHFnbC1QemhzS1hJdHY3V21kb0JVWnNJOVpVQmRMZGZaUEZJZW00WHNJUVRMdkxJcldCaU1LaHZONFZtWjhZbTlSeTdOVFl1bGdqRl9wbUljZTdtXzZEaWlCZWZZbnZhaUZVQ2ZPbGI5Tl9vLUVpMHJIY2NxVDE0YnBYSEVhY0N2SDA5ekZRWmJsTk01dW9vUjFwbXRYSGFCZDQ5cGZlMGZQN1BreVNtODVZTUpPVlhSc2V0b2FuclpNV1pfMDFzRzRQOTNsY0NWaW5RN2FyUXRQbmFnVi1XR3dZaXlJWHlqckRRamh0eEpkTGxQY1RjdEk5LTFXQldIYkZWem1GVkg1ZHo2VDY5ZUJlMlpIdm1laEJUaw?oc=5",
+   "source": "Bourse Direct",
+   "time": 1797228480000,
    "tone": "neutre"
   },
   {
-   "title": "L'Irak maintient son ancrage dans l'Opep malgré la guerre régionale",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHFYV0FxWjlNMWxYc2ItemRjS1I5ZXN0M0NYejItT0NzQ2pHNFJHai1rbkJWY3FPY0VrdS1hZi1QZFdPMEJZUHQxeDNqUm1od3hwVzFVZlAxa0tWbjctRkhhVk9pbHplOXNVa1Zkb3p3S3ZJUzlhTUIxdFVpUzd5YlhlYU1ucXpma3hJbDR1Y1N5WHEwMUhoalZqUWZNa2V3d0Y1Y1RTSmVMX3hhdDdpeV9xalhQb2gzWTJnbg?oc=5",
-   "source": "Prix du baril",
-   "time": 1797187717000,
+   "title": "La Fed «fait le pari d’un boom de la productivité, qui favorise des taux plus élevés dans un premier temps",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb0N6ZjRkZWRVMmRGVG11YlY2ZGkyQWxxeXBnSXBKbHZyUFRtWEVDX05YT1lyVzhXTEZGUVU3cDhkelF6dGliaFZiMmZNMTZ6THJxanlVRGFoRzNBYlFFWi03VDhxcWlaR1hUU2xnT3FRcV9LdThxeTY0LXp5SmFpXzROamgyQXRWVm1IcDdZWHdJdTNBNHZ2M1RpLWpXcGVDSGhqSjd2dXVmRF9zTzdsMHdJMGIzNWRnVS1OM1BzLXZ1SGpLakkxYmR6dHh6RFRKeGxuM2FIdVlwX1REX3JWM1NUYXkwQjVWd3c?oc=5",
+   "source": "Capital.fr",
+   "time": 1797228000000,
    "tone": "neutre"
   },
   {
-   "title": "Citi anticipe des baisses de taux de la Fed avant fin 2027 après une hausse hawkish - Actualités et statistiques",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTVuUFI4bU5MR1dWV0FRUXFoSFZ1TFgwZkFsMW83RVRJOXVDYlBoVmYxREc0bC1kTHZMck9GWUlYRWdMTHVmMThtQWNlNVJveE1WZU9rbjhwZFVaeWw4ZjRLSE9GbncwTl9ZT2ZnQXpxZS1reHVadE9HTVJtZkRMVkJwcDVScEdCYkdDZGJ4bXBEUFJmN1MweWpoUnBEZEZ1VkE?oc=5",
-   "source": "IndexBox",
-   "time": 1797186018000,
+   "title": "RÉSUMÉ DE PRESSE-Wall Street Journal - 14 décembre",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHd0WlZac1BLQnF3WldUTzlBRE8ybmdzelVpYTF4T1VmSDVXenlkd1VDbWpNWXBkaFpBUTlxaDhRWWhVWnd0WDRzMU1BcVhtUFUzbVlNTEU0RGF5S1NFRklYSDBfQXRLVWJqRUlPd2pMc3RTZktDeWVwcjhTZDA4RzRHaDVvQ2R6UVJNWGJVOFUyX3M1Y1ZMd2oxV0xCUUdoZ3Q3OHlSa3lfNl9xT29vamtkNUZsdWxVYnFOQWZiUjBaSmQ40gHKAUFVX3lxTE92cGhwNXAtLTEwR1ZxQlVWMTdjQ2xfV19raFlONk03dEFIeWZoR3NKZDlzYWk5R2NyNWV3ZjNhWmk0aE5vOGNrNkhKeHNEXzh3OGdQOXBUVmNoblJjLVFucTdaN014SjZucmN3Z3V1b0hTTVUybE9weUlnWlNPM3NmOGxxaXZ5V1VuVFJqczl1V29CQ3ZkdkZJX1EwS0hoNnZCTjVKZlpfZGM2SzJIX2ctMHR1akVOUl9VTHM4aHVoejdkVENRUWtlZEE?oc=5",
+   "source": "Boursorama",
+   "time": 1797227289000,
    "tone": "neutre"
   },
   {
-   "title": "Le CAC 40 recule de 1,4 % sur la semaine, pénalisé par le pétrole et les inquiétudes sur l’IA",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONDJqdnk0Nms2SzNRTFZuRVBleFNUdjk2TTdqaHpXUU04Y2VacVNkay1DTFZVb0xUajMzUEZncXBEZWMyTjY1cHFmVkxuQnJpekItMjVFTVVnUDF4RlNuUDZSWjBoMjlYcmVZTzJ6RkMxX3VHY29ZcFZ4TjJnYk8teVNtR0Z0SlNtbVpVOWl2RjFhaVBFSVlIQWdNc2ZsYlRxczNUZWtXcGNiQmpma0hhUlZQTG9PdGpkMzg3b1lON2xRbklxamE2SkI2X2hwdWdJVkNIUQ?oc=5",
-   "source": "Zoom Invest",
-   "time": 1797184860000,
+   "title": "Les valeurs à suivre à Paris et en Europe",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSWhzUUNNOTF0NTZNeXFldTQ0c1RJT3Z1T0FfS3ZDVW9COWtITFNBZVJfbzZJZDZZc2Y1Q25ldGJxZXhHRkxkMHFZd1dtNVFFRGIzb0NlbzRnbkdQVmYzb0pfOTJ2RGJ5TWxoTnFfLTI4aUV6RU5IaU5UcVVmZm9QYW1iUWZ5eDF6eTJrOWVsTXdmZ29FZUlqSlRMck00SGhmd214c1Bsd0JkR09telZOdVpYeFp1Qm5kRU1n0gHAAUFVX3lxTE0yQ1kzVzQwc1lJeWg0QlRvcUdtQlE5QWI2VlVEekthWjZKQWVRTF9nWC1BdUR1aElPZEU2a3RQRVRPMm9rc01YU2YtSlhNRmhHdC1GdW9LbmJGNlpRM1BCclVyVEtYVHdaU0R0UFV6UVpHTEZQUTBra0YwNmM1OWJDWmRyODhhTnhtYUpqOEhleXBuVkljTEZUNl9CLXR0cXoxQlJPYzlvRFZxUFhHOThFY25jN192ZHEzZE5VdmhIQQ?oc=5",
+   "source": "Boursorama",
+   "time": 1797226913000,
+   "tone": "neutre"
+  },
+  {
+   "title": "L’or recule vers les 3 700 dollars l’once sous la pression des taux d’intérêt américains",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYzNsdm5FTVRWNWNuOFdMQTVmUmNBRkVMWHRTejkwOV93NVhTSFZTZnQtSXI0b3B1cExsR1VhZ3JNLXhwWVA2X3VRaWh1UTFyMl9DcW00QzZiQUZRRkhFMDkyT3EySGRoX1V0bFlESy1yQTBfWmpjZ2dXU2tUbjFDNDN5Njk5dEFkY0g4TWMxWDFSTWJib2tuSnlsMUg5WkhGSTNVQTI0WW00S2FmVVAwU3d4T1R2UEs3dzk0?oc=5",
+   "source": "Tunisie Numerique",
+   "time": 1797226840000,
    "tone": "négatif"
   },
   {
-   "title": "La banque ING prévoit que le prix de l'or atteindra 4 500 dollars l'once au quatrième trimestre 2027, tandis que l'argent dispose d'un potentiel de reprise plus important.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVURobFE2anN2M3NyZktXVHlRTDMybENzLXZrcmMxSjJ3NjNsdkYtb3hIalZ5TGZmcjB0LW5SY2ZuT3BTRHNOaVNkenBtcFhIdTdaYS1BRmVlNjQyUG56eEoxaEJLWE15Z3IwbWRQNGk1d0tPUWtiTndLZTVSLU1GeTduR0JzTzVKNGFEV2plWEoyaXg3Sm02OHhJUWdkZG1JMW9vOF91Qll2OGNENXowTUFnekZ2ckZGS2tPVi1JRlI?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797181316000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Marché des changes : le franc congolais s’établit à 2.258,33 CDF à l’interbancaire",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGE0dlgxOGpjdmMzRFdfTjcyU3ljN09Ealhram5JTjctakRUUjVDcVcyVlU2eTViaXZNc241a0ljLUZsbzZPMnBqaU91eC02d3dORkZnR1c5MllRMEFIRGVyXzNRSDJoZmQ4NWFlMGlyZWpvOHNYWXhocGNjaDFRVTNXUmV4V20xRkxZbjJSOWthVFpBVXFMb09Ma05ndGZaSVpmQg?oc=5",
-   "source": "ACP | Agence Congolaise de Presse",
-   "time": 1797180135000,
+   "title": "Investissements dans l’IA et taux d’intérêt américains: les deux inconnues qui vont façonner 2027",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQTgxdXVESFJTSEh6bTIwc1k0TkQ3dFFPWTE4S1F2NWVVSE9OdHVxTGpDLTJwb0xCR0JaZVJoOUl3Y1ppUVUxQkVmeWxBZ2RLZ0hQRDFhZ2RXWHZHampuQzZDWHpCZTZvcm1vRTJBdmdCMjVORE1QWXVkYU1ldkMxUmJXRTdXeFNxcjRvN1NKOHE5VWVPZm1YS0Fqc1pEQXpGVmZGV29tU0U3UWZ6S1dLc2FQYzZiT3ZLUTlBQTN0S2xTYTR4amxjMXZibVFwRUpVNmc?oc=5",
+   "source": "Le Temps",
+   "time": 1797222629000,
    "tone": "neutre"
   }
  ]
