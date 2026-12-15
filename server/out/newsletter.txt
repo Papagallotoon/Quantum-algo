@@ -1,40 +1,37 @@
-*Quantum Algo – lundi 14 décembre 2026*
+*Quantum Algo – mardi 15 décembre 2026*
 
-• CAC 40 à 8 230 points : −0,4 % à la dernière séance, −1,6 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• 3 annonce(s) à fort impact aujourd'hui, la première à 14:30 (Inflation (indice des prix à la consommation) (sur un mois), Canada) : volatilité possible autour de ces horaires.
-• Résultats aujourd'hui : Oracle.
+• CAC 40 à 8 216 points : −0,2 % à la dernière séance, −1,8 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• 3 annonce(s) à fort impact aujourd'hui, la première à 08:00 (Taux de chômage, Royaume-Uni) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
 *Agenda (fort impact)*
-14:30 🇨🇦 Inflation (indice des prix à la consommation) (sur un mois) (prévu -0.4%)
-14:30 🇨🇦 Median CPI y/y (prévu 2.1%)
-14:30 🇨🇦 Trimmed CPI y/y (prévu 1.9%)
-
-*Résultats aujourd'hui* : Oracle
+08:00 🇬🇧 Taux de chômage (prévu 4.6%)
+14:30 🇺🇸 Prix à la production (sur un mois) (prévu 0.2%)
+14:30 🇺🇸 Prix à la production (sur un mois) (prévu -0.1%)
 
 *À venir (fort impact)*
-mar. 15/12 08:00 🇬🇧 Taux de chômage
-mar. 15/12 14:30 🇺🇸 Prix à la production (sur un mois)
-mar. 15/12 14:30 🇺🇸 Prix à la production (sur un mois)
 mer. 16/12 08:00 🇬🇧 Inflation (indice des prix à la consommation) (sur un an)
 mer. 16/12 14:30 🇺🇸 Ventes au détail hors automobile (sur un mois)
 mer. 16/12 14:30 🇺🇸 Ventes au détail (sur un mois)
+jeu. 17/12 01:30 🇦🇺 Employment Change
+jeu. 17/12 01:30 🇦🇺 Taux de chômage
+jeu. 17/12 13:00 🇬🇧 Monetary Policy Summary
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Le boom de l’IA devient le talon d’Achille économique américain (www.linformatique.org)
-• Les Bourses asiatiques rebondissent, portées par les valeurs technologiques (Zonebourse Suisse)
-• Résultats cliniques pour le Breyanzi et le Zenbexus de Bristol Myers Squibb (Bourse Direct)
+• Les cours de l'or ont chuté d'environ 2 % en raison du renforcement du dollar américain. (Vietnam.vn)
+• Le prix de l'or pourrait revenir à 5 600 dollars l'once d'ici 2028. (Vietnam.vn)
+• United States Dollar Index hits 21-month highs amid hawkish Fed policy (tmgm.com)
 
-*🎓 Question du jour* : Le jour du détachement du dividende, le cours…
-A. monte du montant du dividende
-B. baisse mécaniquement du montant du dividende
-C. ne bouge pas
-D. est suspendu
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q33
+*🎓 Question du jour* : Quel est l'avantage principal du PEA après 5 ans ?
+A. Aucun impôt ni prélèvement
+B. Les gains échappent à l'impôt sur le revenu (prélèvements sociaux seulement)
+C. On peut y acheter des actions américaines
+D. Il n'a pas de plafond
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q34
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
