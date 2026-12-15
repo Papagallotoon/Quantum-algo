@@ -40,13 +40,13 @@
   {
    "id": "dji",
    "label": "DOW JONES",
-   "price": 48499.6015625,
-   "chg": -1.0088552994462874,
+   "price": 48499.55078125,
+   "chg": -1.0089589475981264,
    "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": -3.809965481005251,
-   "m1": -7.261375905611378
+   "w1": -3.810066196269568,
+   "m1": -7.261473007094754
   },
   {
    "id": "dax",
@@ -73,13 +73,13 @@
   {
    "id": "nkx",
    "label": "NIKKEI 225",
-   "price": 58085.73046875,
-   "chg": -1.0187318890093167,
+   "price": 58198.2109375,
+   "chg": -0.8270590057599003,
    "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": -3.210336469928443,
-   "m1": -4.999187986130216
+   "w1": -3.0229075328012,
+   "m1": -4.815223081484666
   }
  ],
  "brief": [
@@ -440,9 +440,9 @@
   {
    "sym": "^DJI",
    "label": "Dow Jones",
-   "last": 48499.6015625,
-   "chg": -1.0088552994462874,
-   "m1": -7.261375905611378
+   "last": 48499.55078125,
+   "chg": -1.0089589475981264,
+   "m1": -7.261473007094754
   },
   {
    "sym": "^IXIC",
@@ -454,9 +454,9 @@
   {
    "sym": "^N225",
    "label": "Nikkei 225",
-   "last": 58058.94921875,
-   "chg": -1.064368606757471,
-   "m1": -5.042989458130553
+   "last": 58198.2109375,
+   "chg": -0.8270590057599003,
+   "m1": -4.815223081484666
   },
   {
    "sym": "^STOXX50E",
@@ -468,23 +468,23 @@
   {
    "sym": "EURUSD=X",
    "label": "Euro / dollar",
-   "last": 1.0741138458251953,
-   "chg": -0.4060217177903169,
-   "m1": -2.5735773138791607
+   "last": 1.0731916427612305,
+   "chg": -0.4915302253673093,
+   "m1": -2.6572248209488114
   },
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 84.5999984741211,
-   "chg": -0.21231458807208226,
-   "m1": -11.727878018841043
+   "last": 85,
+   "chg": 0.2594966075381011,
+   "m1": -11.31051414033183
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3716.199951171875,
-   "chg": 0.7209413706521284,
-   "m1": -4.376916231867945
+   "last": 3717.60009765625,
+   "chg": 0.7588898324722537,
+   "m1": -4.340888481391058
   },
   {
    "sym": "^TNX",
@@ -496,9 +496,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 44776.671875,
-   "chg": -5.903238215071827,
-   "m1": -26.848632917447667
+   "last": 43755.21875,
+   "chg": -8.04978969718989,
+   "m1": -28.51737446021101
   }
  ],
  "movers": {
@@ -14444,59 +14444,59 @@
  "summary": [],
  "news": [
   {
-   "title": "Les cours de l'or ont chuté d'environ 2 % en raison du renforcement du dollar américain.",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrMGdIOHNzWkFJY29JRHBsVXlXWVc4dGlXWXZ1bHJZRTNrZGRqc0VfWlBOZThUb0oxV2V1MGd1aTNnc2pxT0tOeFRnVDNieEJaMzY2VWw1U0RiZGpUczVTU2RidDcxRjBReTVfal9vdkVZQ05ocFVWdg?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797307916000,
+   "title": "A Wall Street, Oracle fait le job mais peine à fédérer",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRkVfTWlZU05tLWZBMDF3S3VTa0RpdmI5MjRiSzJ1blpJUVpIRWx1TW0ydmEtTy1LQ082dTBZYlBjYmFfU0FWWENTb1FVWC1scGNwNmxZV1hKM3pwX25SaUFPMzdwamRMNmxabTYtMTBiZWxpWHRQRVpNVUlSRndaYlQ5cW5yb0xWQklNZXE3STQ3REd6VnNNZ0lGdi1EeXVvYmNqa1g0OGJhaGNRUTYtZkxYdw?oc=5",
+   "source": "Zonebourse Suisse",
+   "time": 1797316980000,
    "tone": "neutre"
   },
   {
-   "title": "Le prix de l'or pourrait revenir à 5 600 dollars l'once d'ici 2028.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTndmWkpGX3UyelVjR1VOUHN1UVo5TnVhTjFib25iYnd0Y2NLV0ZFdUotRFBzejdCXzRheXRtUzFUNHVDVUZvNFZnNnRJcGtLTHAxbHBtRGtaZFRkdXg5NENGXzdUS0I5WUE5NVo2eHoxQVNvdnhKMmhoNkJGVTFsSkNwdEZKVWZMaEE?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797307193000,
-   "tone": "neutre"
-  },
-  {
-   "title": "United States Dollar Index hits 21-month highs amid hawkish Fed policy",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZEdONTNMdWZvbU1tVlFtNTlpcGlScDFlc3VNekNQVkkyQVJGZGhiOUkyUkMyeGJ4T0ZmSE95akRmZkpEM2w3bmIxRlVNUEZEX1kwUDFmamZqeGd5SFQ5czZ0Rjg1WGRkQlA1MExTLUhNdEh6WG5lM2F6dXc5UUs1eWVrRnlDeGJDMUt4eG5VZzV1VWRvVUQyaWF3VnJiOGptMHFlTmhiTGdnbGxfX0t1LWE3REZhWWpWTXBaYnZQZmdRcnJ3akJrMVNPN2l6aXhIVXc?oc=5",
+   "title": "Euro: Downside risks persist against US Dollar – UOB",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkNIUEFUZmNPX1hJQ1N6MkUzbDBKNUN4ZmI2VzNLV3FhRTA0T2hMWUNBTmE0Vi1YVjZMOWNpbThoQkdoQmpmVWh0dnZjVHNFQldnbHVTcDZUUWtOMTVLNG54Zm9vOEo4NnQxcjB4ZlVNV3lwNW5Nd2lQbEhmM2RWWG8yS25Tak5Lb2g4amNuZ2xMazk1Ujc1ZEhRMXg0ODhfc19OWDQwbUVGUHdFNUl3ejdJVFVaQQ?oc=5",
    "source": "tmgm.com",
-   "time": 1797306347000,
-   "tone": "neutre"
+   "time": 1797316956000,
+   "tone": "positif"
   },
   {
-   "title": "Taux de change du dollar américain aujourd'hui, 15 décembre : Le dollar américain se maintient à son plus haut niveau depuis 21 mois.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1Aza3QzZWs1Z2VNLW1WaGtLejRBTkNfdzhqOUwyQUh1RkFhVnViWmZ3aXNBZ0tDVWM1bEh2STc3YjliQ0MwdGdmYVRjcFl1blM1MzVRRXZyU3VpaWwxZHB2OF9DOWI2WVFvMFBWc2RrV250MzNOZVNJQmlvMzZITzVKVnV5ZnVWaDdMakhNQnJacXZIQVE?oc=5",
+   "title": "Les prix de l'argent ont chuté brutalement, entraînant un repli de l'indice MXV à 2 443 points.",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aNWRmazFZZjV5ZDVneko2SlNDYVBZeGJNM256a0FxYUZydFhjZ1VDcnJVXzdYcjBKQmRuZnB2QUlVZVJBMlVZdzJVcmQxM0dWU0FlNEpKUDgwdGFDLU9zeTcyakdGeWtzSVhkZnVWVTJEY3BfMnhoZERn?oc=5",
    "source": "Vietnam.vn",
-   "time": 1797305395000,
+   "time": 1797316642000,
    "tone": "neutre"
   },
   {
-   "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+   "title": "LE POINT sur les changements de recommandations à Paris",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcnp0dDZiMnEyN2xtZF9TMENNb3QyZ2J1R1czcjc5ODFIZFNfOGdlY2FVSktkeHIxOW5kSVltbVVnbEFfdU10S0w5V09xM0FuRzhBS3lEMFE2RWthVjEwNFQ0SG11MHU4U1hVZGlSbWV0cUtKYkZIV254Z1JWVmNRWGNoeV9NVDRWWEVWSi00RE9fTFUxRjZpLW5QSm5pVVRxcnZRUkZpSldjS3FIb3JsWUFoamdWbzNQLVNOd0poQ2g3ZEdDLXZHOWNpMHdvZ9IB0wFBVV95cUxNZ3ZRbmNyem9GZGxuRWlaYW9NVDFmSHUzaVVVclpJS0Rmd3VFT05OTnBId3F3aGNHZGIzN2taU3BYT2NyUG80aFV6cUVSa0hHNE02RGZnUnh5alhYUEIwVlVUZm9jQWJhaVFxY254VGRHNEhJSVhUN3FHajhia2VEOHJETW9OUzZNMjZZREZKWHowc3JPbEs0ck1RS2JZdVgySmdWdGdtQ05nVkxaTGlSTTRaSHlxRkxVNzFBUERHVlFSZzJjeE5QMEVaWHktZUp3U1ln?oc=5",
    "source": "Boursorama",
-   "time": 1797305344000,
+   "time": 1797315826000,
    "tone": "neutre"
   },
   {
-   "title": "Une rafale d'initiations de brokers propulse Anthropic dans le vert",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQeDFsMzZwVmx3c19QbFluUG1GNXVOcF9PMFBlRnkyUTRabkk5RTlncEFLeTBPZEJ5M2stbE1KWkh2QlYxUFpaZThUZGdHQkh5QWlDSHFuUUpkc1hNdEQxOEd0Zlc0bktxT1hHel9fdzlrWDh0YlhRbzlpZi05NzJTZVZ4S0Ixc1VzZkdUejNNdW96d0xMRHNtcWluRUpKMnlQdkFleXJZeDlhRm1aeFZiMnA1bk1EMUtYcWo3Y1BoVVhVcmxKNEhZUmdpLWNaSElSX0ZtNzdmZV8zcTRMQ1I3OGxMSEhPbzRrVGpNYkdSakhzZ2gyRVBpOUE4OUlmT0pRWHY2TEU4UDhicl8xUXQ1TVdsSTVmc3hOc2dmY2FoUFMybWpISW1LWVJMNnNhemNPVHZ6eW0yeHk?oc=5",
-   "source": "Bourse Direct",
-   "time": 1797304980000,
+   "title": "Wall Street termine en baisse, les semi-conducteurs et l'IA pèsent encore",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNampSWHZ3RHg5STNVYU9xWjhCZFJSQzdCenVzYTNPcEV2cV9CY21Gc1IwUkVjOXNDRnlELUVGSGxLbzhMT0R2Z2Rpb0hCM3dYZmJ5LVQ2TjF0NkFYMzdITnctdFVuMVZCYWxxelJoMjd5OGxVZTZtX29ObUFKcHFYOUgxTnRkSnlLUXNoZHlHZkgxWUlUM2RBWFloQjVIOERwTVY5dkRXSFBYUmVhNE5KQnpUU3ljMU1jQTVfdTAxVXRycXdwTlhHa2hnNU9Hdw?oc=5",
+   "source": "Zonebourse",
+   "time": 1797315554000,
+   "tone": "négatif"
+  },
+  {
+   "title": "La BCE va relever ses taux d’intérêt jeudi : quelles seront les conséquences sur votre quotidien ?",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWlRVmNIMUF6WWlYS0FrVk01Z3BiMktLUHdrdEVFdHFSeEVmdy1yRnUxaklOVXJNYlFXRUhaaXlUZ1JpUFBnend5NEtQMHJqRU1kTllRM0p1V1VXMzlyQnN1TWdrcF9DMGpXSHVTNWw1aEZOeS05SFpDTjVncjRqZzQ0T2xpZkdJN1VBNkZTMnlQWHhZeWs4OHNsdURuTEpVNy1jblZCdEI1dUg3YWRwajMwNmNYYWZTaGFPNXlZWFNQZw?oc=5",
+   "source": "Presse-citron",
+   "time": 1797314438000,
    "tone": "neutre"
   },
   {
-   "title": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
+   "title": "Bitcoin Price Forecast: BTC extends losses as US Dollar Index hits 21-month high amid hawkish Fed outlook",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObVp6SGFfWnkzRnBYYjA2djUxOGpnS0p6dFh3bXdvM3hCbFRSLW5Yc1E3eWw1TXNxbFlZTlBnTTBhZURNRDlCRlY2MW9qMmpFY2d4dWlzVC1vZVI3bEpLRk1CR2c5R3Z3N0ZLRnBxMDhFbnQxQmh5SGZtWnRaRWkxbTlsazVoUEhVRFhzTk54aUdMRFJCZHM2RXJXYXlnWU9xeXA0Y3N1QkY0VEM1Qm9OMmd3WlZBTjdtMkd0dzk2akVsdTZvTDFCVjNLX2M3bE9ldHBsS1VmTk9oMDEtOF9qTHkzQ2RfUFVKU216NUtjRXhxX2p6dmZWdXJJa0pYVW8?oc=5",
+   "source": "tmgm.com",
+   "time": 1797314416000,
+   "tone": "neutre"
+  },
+  {
+   "title": "NEXANS Cours Action NEX, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82djB1RmVXWUNtdjFXVlVMVzFrdWlPUldOUnY5bnc1UWNHZ3VYTmNaM3lLdkIxTFFzNG4tWjZ6Q0p3dzZxZUFiUDdidHh1Rmpkc0E?oc=5",
    "source": "Boursorama",
-   "time": 1797304769000,
-   "tone": "neutre"
-  },
-  {
-   "title": "SCOR Cours Action SCR, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAway10LTE4U0ZjYmpnYm5yRnNGV3dBR1ktQzRHa1oxSDJsTzNTM3BtMHJQaXg0cDkwbFI2T2ZtRVozM0Z5d3U0Yy0za0lQZEVRbXc?oc=5",
-   "source": "Boursorama",
-   "time": 1797304666000,
+   "time": 1797314345000,
    "tone": "neutre"
   }
  ]
