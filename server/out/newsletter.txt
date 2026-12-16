@@ -1,6 +1,6 @@
 *Quantum Algo – mercredi 16 décembre 2026*
 
-• CAC 40 à 8 216 points : −0,2 % à la dernière séance, −1,8 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
+• CAC 40 à 8 013 points : −1,4 % à la dernière séance, −2,5 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
 • 3 annonce(s) à fort impact aujourd'hui, la première à 08:00 (Inflation (indice des prix à la consommation) (sur un an), Royaume-Uni) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
@@ -22,9 +22,9 @@ jeu. 17/12 14:15 🇪🇺 Décision de taux de la BCE
 Aucune aujourd'hui.
 
 *À lire*
-• Comment la hausse 2026 de Wall Street s'est évaporée (Zonebourse)
-• Les cours de l'or ont chuté suite aux prévisions selon lesquelles la Fed continuera à relever ses taux d'intérêt. (Vietnam.vn)
-• Je perds le compte : la composition du CAC 40 a-t-elle changé en 2026 ? Et quelle est la dernière action qui y est entrée ? (Le Figaro Bourse)
+• Semaine difficile pour le CAC 40, qui a enfoncé plusieurs supports : sur quels seuils techniques se positionner ? (Le Figaro Bourse)
+• CAC 40 : la moitié du capital des sociétés est détenue par des investisseurs hors de France (Boursorama)
+• Pasqal, le champion français du quantique qui mise sur Wall Street (Les Echos)
 
 *🎓 Question du jour* : Une action à 10 € est-elle moins chère qu'une action à 500 € ?
 A. Oui, toujours
