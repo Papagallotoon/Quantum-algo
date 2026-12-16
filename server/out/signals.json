@@ -18,35 +18,35 @@
   {
    "id": "spx",
    "label": "S&P 500",
-   "price": 6893.4599609375,
-   "chg": -1.3045897701549625,
+   "price": 6984.580078125,
+   "chg": -1.1546544259772085,
    "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": -5.010556770395292,
-   "m1": -8.83680414301673
+   "w1": -3.294685244394824,
+   "m1": -8.005635003908552
   },
   {
    "id": "ndx",
    "label": "NASDAQ 100",
-   "price": 25728.478515625,
-   "chg": -0.8598779204251339,
+   "price": 25951.630859375,
+   "chg": -1.372784610418254,
    "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": -3.6075403847523058,
-   "m1": -7.927577697794708
+   "w1": -1.8996953754058854,
+   "m1": -8.263080840910341
   },
   {
    "id": "dji",
    "label": "DOW JONES",
-   "price": 47713.51171875,
-   "chg": -1.6207141093848687,
+   "price": 48499.55078125,
+   "chg": -1.0089589475981264,
    "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": -5.962476479377033,
-   "m1": -8.852446758903254
+   "w1": -3.810066196269568,
+   "m1": -7.261473007094754
   },
   {
    "id": "dax",
@@ -73,13 +73,13 @@
   {
    "id": "nkx",
    "label": "NIKKEI 225",
-   "price": 57484.78125,
-   "chg": -2.0427822928203887,
+   "price": 58033.109375,
+   "chg": -1.1084011166617835,
    "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": -4.211712749645969,
-   "m1": -5.982056985101747
+   "w1": -3.298020276562963,
+   "m1": -5.0852512342802525
   }
  ],
  "brief": [
@@ -524,23 +524,23 @@
   {
    "sym": "^DJI",
    "label": "Dow Jones",
-   "last": 47713.51171875,
-   "chg": -1.6207141093848687,
-   "m1": -8.852446758903254
+   "last": 48499.55078125,
+   "chg": -1.0089589475981264,
+   "m1": -7.261473007094754
   },
   {
    "sym": "^IXIC",
    "label": "Nasdaq",
-   "last": 23106.427734375,
-   "chg": -0.8680099345739212,
-   "m1": -8.075350219933997
+   "last": 23308.75,
+   "chg": -1.1837010339291854,
+   "m1": -8.11059117279328
   },
   {
    "sym": "^N225",
    "label": "Nikkei 225",
-   "last": 57484.78125,
-   "chg": -2.0427822928203887,
-   "m1": -5.982056985101747
+   "last": 58033.109375,
+   "chg": -1.1084011166617835,
+   "m1": -5.0852512342802525
   },
   {
    "sym": "^STOXX50E",
@@ -552,37 +552,37 @@
   {
    "sym": "EURUSD=X",
    "label": "Euro / dollar",
-   "last": 1.0746910572052002,
-   "chg": 0.034387242965339126,
-   "m1": -2.284793033914312
+   "last": 1.0739984512329102,
+   "chg": -0.03008190244564446,
+   "m1": -2.347767537586354
   },
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 82.5,
-   "chg": -0.8055767508667322,
-   "m1": -10.752923170579521
+   "last": 82.30999755859375,
+   "chg": -1.034027448942132,
+   "m1": -10.95846453404572
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3710.199951171875,
-   "chg": -0.7463723751503615,
-   "m1": -3.706204226008958
+   "last": 3699,
+   "chg": -1.0459885138112135,
+   "m1": -3.9968855437321538
   },
   {
    "sym": "^TNX",
    "label": "Taux US 10 ans",
-   "last": 4.8389997482299805,
-   "chg": -0.4116167301042917,
-   "m1": -6.111759198891342
+   "last": 4.859000205993652,
+   "chg": -0.4914948088418081,
+   "m1": -4.781500101805614
   },
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 44645.8984375,
-   "chg": -2.2993860667410937,
-   "m1": -25.27603673463731
+   "last": 44357.78125,
+   "chg": -2.9298857786660304,
+   "m1": -25.75825926544847
   }
  ],
  "movers": {
@@ -593,14 +593,14 @@
     "chg": 8.422070590364106
    },
    {
+    "sym": "9984.T",
+    "name": "SoftBank",
+    "chg": 7.232346241457854
+   },
+   {
     "sym": "BAYN.DE",
     "name": "Bayer",
     "chg": 4.8350786859940875
-   },
-   {
-    "sym": "9984.T",
-    "name": "SoftBank",
-    "chg": 4.41343963553531
    },
    {
     "sym": "P911.DE",
@@ -14528,59 +14528,59 @@
  "summary": [],
  "news": [
   {
-   "title": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmZDVm1NbXVVZ2J4c29BRXk4cmVOVnpCZWY5SlBnZjY2REpNdk41RGc1Z2RybmJVOTlpc2F6UmRjZDlrTVl5a0ZXNzROTjZpVEVBYi1IU0dOUHdqeU9GOVJXaFFzaHJKY1Z0X1pRTmNFX0hMQUZkWDJvT3JyX2c2eHVuY2xxRE5SeXZ6dFh0aDhETWlEWEVZUnJfSzNYWWlSdFYwcFlBdGxVcDQ1M1dneFlHZG5WQlhtU3c3UVpzMjdsQmZER0h5STZDUHNCemNkeFdaWmRMb2pVdEJzT09ZY2ZocDU?oc=5",
-   "source": "tmgm.com",
-   "time": 1797390142000,
+   "title": "Comment la hausse 2026 de Wall Street s'est évaporée",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTm91MHliSF9BMGcxSVZUTkJsRDlzVmFXTm5TdmQ1S0UtSEV2aWJaOXQzVlFqWHlMYWM5cXVlYjV3bmhHSXVDWDZYYjBZOEZkQmdYUUxoSVc1VTFVX3liLXF1RFk2Ri1xR2R5SV9DVmVHQms5WTFLenVyUFNVSFlfSmx5UUZBZXhsbW1XUUtKU3J5WXkzMzY4VDZEVjJUYVlsMlFScVlYZmZHT0F1elRrTDd1aw?oc=5",
+   "source": "Zonebourse",
+   "time": 1797403200000,
    "tone": "positif"
   },
   {
-   "title": "Prix ​​des carburants aujourd'hui (16 décembre) : Les prix mondiaux du pétrole baissent de près de 2 %.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFIweFVSRWtDUlJyc2R4SHdSX0RNT2RwQmVoV3NyUnd4ZGI4VUwxdGwxLXdVdDN4V1lDOVhJYUw0dVRMUG9PMDZUNHROVlNzNE93aS1zRFc1UmxGTGdma3B4X2djVzdtUzJGYkJrTTFjaHNyVGhhWGh1TExtRFRHNjh4MVVkSm8?oc=5",
+   "title": "Les cours de l'or ont chuté suite aux prévisions selon lesquelles la Fed continuera à relever ses taux d'intérêt.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFFzVmNKSDBDYjFOTHl5ZkVnVG5VaV9JMHFpVDVSb2k5OUF6WHh1dHZyQzdrd0VZdV9kQ3h0WlRUelJNYVQxZWEydDJYQUJBTVc3b19ORTRsWUFnLTYwYm9qdUNfQ3ZpNGduRHNoemxwbndLcHJ2emFKRGJiQTZNLVBETWpEdw?oc=5",
    "source": "Vietnam.vn",
-   "time": 1797387463000,
-   "tone": "négatif"
-  },
-  {
-   "title": "MERCIALYS Cours Action MERY, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CblFJejdKd2d5czlqQlFhQldEM3NLUDdKelg1dklxNjhyMHdSNXNkTGNsZXUtekI3MlQzUnpKaGViT0JnZFR1ejNXX1Jvcjh3SFg0?oc=5",
-   "source": "Boursorama",
-   "time": 1797384298000,
+   "time": 1797401539000,
    "tone": "neutre"
   },
   {
-   "title": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
-   "source": "Boursorama",
-   "time": 1797384123000,
+   "title": "Je perds le compte : la composition du CAC 40 a-t-elle changé en 2026 ? Et quelle est la dernière action qui y est entrée ?",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVmhTWllaUTZCS0Joak1tMWk3S0xWR2RiUGloUm9VZFd3OHJwTGhsdzhQQ3JwNDc3WGtFNkdGZVdVMmtpZGt3ZGlOMjJWUmNaWXA2V2ZIUzVheTFtVHdaSHlodGd5WUctUlh3ZXJlN2ViYUhWNVRjOGhONGZncUFMMzFuOHl6a1puaUZ6NzdjRzVfaWVuWDFVbGdJOGlDbFBhaVJfX1ZjcUpTOF9yZG95RTBaNFVkd0RkSEt5Yy1tT0haMmtsUW4yeUZvUkU3UHU5T3hSM2pocGxrTHJnY1NkdjF5Qi1uRUhNR1V3d1RoU1NzWXRnakx2cmxQaw?oc=5",
+   "source": "Le Figaro Bourse",
+   "time": 1797400800000,
    "tone": "neutre"
   },
   {
-   "title": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
-   "source": "Boursorama",
-   "time": 1797384072000,
+   "title": "BCE: une meilleure rémunération des risques de liquidité et de crédit",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekM2SGhyUWtGOG9Pelk4SEpRR3JlSzg0c3Fvai1hWURFMkxIMWo1RFJfNVNVVVZkRWdhLTRpdjF3aEI1eVF5alhVU0hsNFZDa25yelZwNllDUERLNFM1dDB3N3FDeU5weFFmZ2NYU3hrVGV5Um5ZVWtUdHFuMG9MVzhjR0dGYmNvN1N4UHhZMUpQQVpYR1NLRFNvN29vc1A5ZG96anM4UUR2cDJJQlhJX0ZsZkdGOGNtVXdmMzM1TEs?oc=5",
+   "source": "allnews.ch",
+   "time": 1797400800000,
    "tone": "neutre"
   },
   {
-   "title": "KERING Cours Action KER, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
-   "source": "Boursorama",
-   "time": 1797383146000,
-   "tone": "neutre"
-  },
-  {
-   "title": "La hausse des taux d’intérêt et l’inflation pourraient accentuer les risques de liquidité pour NEAR et les actifs numériques",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2ZnT0NvRFBDMjRPVzJOMGR5bVFCangyel9mN3pWTHZHZU52eVIxZnB4M0d4RjlOWDNEMXZFRVlkc0VQdWlKUXdMTlF3VFJvOHkwWTlPTGw0QmhhS2M1SXBYWXZUQkY1M1NQSTZsWWJkSWpDdzhfd0pLLWZiRU9Wa2ZCazdhTmFJazZxeWN0blJHdGZZQkYwQw?oc=5",
-   "source": "Traders Union",
-   "time": 1797377559000,
+   "title": "Aujourd'hui l'économie - Pourquoi la hausse du dollar pourrait fragiliser l'économie mondiale",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWm9JRi1uQTl1UkZyZFp3andsZFV3b184ckk0elN6UHJiOVFkdHo1cHFnXzN2UUVMUWVQMlJGMmZ0alU1Z0hzZkVaTWFaN1dIcHZrbjAtZGtFdmg0SnBoekF5cER3OTduWUpkQmpoYmdDbGlLUWh1Q3pjU0FkaHNsZjVJRGdscVNZQmlRLUhZSEU3ZVQybVA1WlJVT0tlVlUyWk1HMEVsb3paRzFlVlJCdUcyN2JRS2drSFJEUndiaGhfUDV1aGpR?oc=5",
+   "source": "RFI",
+   "time": 1797400666000,
    "tone": "positif"
   },
   {
-   "title": "Aussie Dollar stuck under 0.65 as a jobs report approaches",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHJPc2RuMnp6NUswZHhlQ0dabDJnWUZXQzVXeVVMdjFORUlLc2I0UnEzSXhrMlJNZGp4WjNJUmVGSHJ0Z0xSYUpLSEhTbWpyZXBIQ2x4V0FieWFvWEVkYjNmZnh0QkpvbDBUX2VwT0Z2RENqZ3lGVHRIWHVMZktJNDIwS2paYXNOdk1hZ1YzUG1LYXFHcEFhdG5COE1KS2VIUWQ1dkhpQ0dobWhQNzlyaGpoaEIyYk1PYmFYYkljRGg?oc=5",
-   "source": "tmgm.com",
-   "time": 1797376815000,
+   "title": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "source": "Boursorama",
+   "time": 1797400266000,
+   "tone": "neutre"
+  },
+  {
+   "title": "L'or recule de 0,6 %, les marchés anticipent une hausse des taux de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmloa2tiZjdkOFl1ZHpSVUZPWUFqMk13aUlaeVZMWWQwMkp4Njk3T0wwT2RIUmthTzVpclVBcVpjajJ3ZzV3OEZMckdESWVqWFo0R3dvaFY0dXNRTFgydmczd0kxNHJObGxhSXhVY3drNkVtTS1uaWdTS0VBOWZPMFR1OFBEd3VhUTlvZnJ5eDZPYUFBWW1aMHdRTXZ6SlBSbExwWFBvNDh0czJ5REwtempCX2lvX2JfZ2N3?oc=5",
+   "source": "IDNFinancials",
+   "time": 1797399300000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Les valeurs à suivre à Paris et en Europe",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczhEMTJ2ZzNPSFE5ZGpIZHhIcUtWOTBPNDdHRTg5ZDFGQzJCUmhoM19wOWZtallHaUg3bFRQWmYyZEhDTWNFOS1EY2pQN0RSTjZ5NXZWVVltSHZKSG5tMS1mRmN2V0NNWE5Ka2Y0RzdRYmY1NUNFWHpaa1d6T0R4dk96SEdvdnZ4OEFtQkRJanpHVTl1NzAycjI3TmJ1ZHBLVGRPcC1hMmNkekNFZVRfY1hMZUg1anVHeDlz0gHAAUFVX3lxTE5USmlhM1VXRDM2QXoxblRaUjJKNkJyWTZ3T0V5eXRjaUhmOFRIanVRX2dfSlBsWWtkVDNpWDJtOV8wdWh6WUlPRzhoQ1BHRU9sdV9PSWYzQlBiOGtMUTFMeVJXaFV3WGJrSjUwNGUwUHJHTEw2MlFZdExsT044M28xbXI5aW8ya2YwSXZldXJNRWNtT1NXVk9WNHI3RS02ZENGUEZ3OWRtYTYxQURVOFlNUE9lTi03ZWZ2U1VKbXl1Tw?oc=5",
+   "source": "Boursorama",
+   "time": 1797397200000,
    "tone": "neutre"
   }
  ]
