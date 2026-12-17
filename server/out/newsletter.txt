@@ -1,37 +1,42 @@
-*Quantum Algo – mercredi 16 décembre 2026*
+*Quantum Algo – jeudi 17 décembre 2026*
 
 • CAC 40 à 8 013 points : −1,4 % à la dernière séance, −2,5 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• 3 annonce(s) à fort impact aujourd'hui, la première à 08:00 (Inflation (indice des prix à la consommation) (sur un an), Royaume-Uni) : volatilité possible autour de ces horaires.
+• 8 annonce(s) à fort impact aujourd'hui, la première à 01:30 (Employment Change, Australie) : volatilité possible autour de ces horaires.
+• Résultats aujourd'hui : Nike, Micron.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
 *Agenda (fort impact)*
-08:00 🇬🇧 Inflation (indice des prix à la consommation) (sur un an) (prévu 3.7%)
-14:30 🇺🇸 Ventes au détail hors automobile (sur un mois) (prévu -0.1%)
-14:30 🇺🇸 Ventes au détail (sur un mois) (prévu 0.0%)
+01:30 🇦🇺 Employment Change (prévu 21.5K)
+01:30 🇦🇺 Taux de chômage (prévu 4.9%)
+13:00 🇬🇧 Monetary Policy Summary
+13:00 🇬🇧 MPC Official Bank Rate Votes (prévu 5-0-4)
+13:00 🇬🇧 Décision de taux de la Banque d'Angleterre (prévu 4.25%)
+14:15 🇪🇺 Décision de taux de la BCE (prévu 2.90%)
+14:15 🇪🇺 Communiqué de politique monétaire
+14:45 🇪🇺 Conférence de presse de la BCE
+
+*Résultats aujourd'hui* : Nike, Micron
 
 *À venir (fort impact)*
-jeu. 17/12 01:30 🇦🇺 Employment Change
-jeu. 17/12 01:30 🇦🇺 Taux de chômage
-jeu. 17/12 13:00 🇬🇧 Monetary Policy Summary
-jeu. 17/12 13:00 🇬🇧 MPC Official Bank Rate Votes
-jeu. 17/12 13:00 🇬🇧 Décision de taux de la Banque d'Angleterre
-jeu. 17/12 14:15 🇪🇺 Décision de taux de la BCE
+ven. 18/12 04:30 🇯🇵 Décision de taux de la Banque du Japon
+ven. 18/12 04:30 🇯🇵 Communiqué de politique monétaire
+ven. 18/12 07:30 🇯🇵 BOJ Press Conference
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Semaine difficile pour le CAC 40, qui a enfoncé plusieurs supports : sur quels seuils techniques se positionner ? (Le Figaro Bourse)
-• CAC 40 : la moitié du capital des sociétés est détenue par des investisseurs hors de France (Boursorama)
-• Pasqal, le champion français du quantique qui mise sur Wall Street (Les Echos)
+• Wall Street se réchauffe, l'Europe grelotte (Zonebourse Suisse)
+• Pernod Ricard émet 6,13 millions d'actions en paiement du dividende (Boursorama)
+• VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Une action à 10 € est-elle moins chère qu'une action à 500 € ?
-A. Oui, toujours
-B. Non, il faut comparer le prix aux bénéfices
-C. Oui si elle verse un dividende
-D. Non, c'est l'inverse
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q35
+*🎓 Question du jour* : Une tendance haussière se reconnaît à…
+A. des plus hauts et des plus bas de plus en plus hauts
+B. un RSI au-dessus de 70
+C. un volume en baisse
+D. une moyenne mobile plate
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q36
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
