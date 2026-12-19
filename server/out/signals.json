@@ -172,40 +172,45 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 47010.9296875,
-   "chg": 4.999481319157617,
-   "m1": -21.47356048376231
+   "last": 47235.12890625,
+   "chg": 3.352748274262285,
+   "m1": -20.374246919127813
   }
  ],
  "movers": {
   "up": [
    {
-    "sym": "SOI.PA",
-    "name": "Soitec",
-    "chg": 11.24517538365508
+    "sym": "CRWD",
+    "name": "CrowdStrike",
+    "chg": 5.823306897845848
    },
    {
-    "sym": "OVH.PA",
-    "name": "OVHcloud",
-    "chg": 8.395524800217679
+    "sym": "UBI.PA",
+    "name": "Ubisoft",
+    "chg": 5.440608500246635
    },
    {
-    "sym": "STMPA.PA",
-    "name": "STMicroelectronics",
-    "chg": 7.9083219867591925
+    "sym": "7974.T",
+    "name": "Nintendo",
+    "chg": 5.152471083070442
    },
    {
-    "sym": "STMMI.MI",
-    "name": "STMicroelectronics",
-    "chg": 7.89176150194888
+    "sym": "PLTR",
+    "name": "Palantir",
+    "chg": 4.856258371086697
    },
    {
-    "sym": "IFX.DE",
-    "name": "Infineon",
-    "chg": 6.129675906045495
+    "sym": "PANW",
+    "name": "Palo Alto Networks",
+    "chg": 4.605253851453472
    }
   ],
   "down": [
+   {
+    "sym": "MTX.DE",
+    "name": "MTU Aero Engines",
+    "chg": -8.841275899999212
+   },
    {
     "sym": "NKE",
     "name": "Nike",
@@ -217,19 +222,14 @@
     "chg": -6.215326943527943
    },
    {
-    "sym": "NXI.PA",
-    "name": "Nexity",
-    "chg": -4.032254188043427
+    "sym": "A2A.MI",
+    "name": "A2A",
+    "chg": -4.7148639049580225
    },
    {
-    "sym": "BEI.DE",
-    "name": "Beiersdorf",
-    "chg": -3.069505684112084
-   },
-   {
-    "sym": "UBI.PA",
-    "name": "Ubisoft",
-    "chg": -2.563468412268788
+    "sym": "6098.T",
+    "name": "Recruit",
+    "chg": -2.4676850763807323
    }
   ]
  },
@@ -1369,44 +1369,44 @@
    "e": "🇺🇸",
    "ac": "cto",
    "cur": "GBp",
-   "p": 52055,
-   "d": 4.99,
-   "w": 4.53,
-   "m": 3.75,
-   "q": -5.95,
-   "y": 12.71,
-   "a": 15.06,
+   "p": 66954.23,
+   "d": 28.62,
+   "w": 33.74,
+   "m": 32.01,
+   "q": 19.27,
+   "y": 44.98,
+   "a": 45.82,
    "h": [
-    55720,
-    56340,
-    56940,
-    57660,
-    57330,
-    56760,
-    56080,
-    54100,
-    54020,
-    53240,
-    53660,
-    54530,
-    51950,
+    56110,
+    56180,
+    57280,
+    57480,
+    56920,
+    56160,
+    54900,
+    54630,
+    54410,
+    53210,
+    54510,
+    53770,
+    52040,
+    51710,
+    49760,
+    50830,
+    52540,
+    51000,
+    50170,
+    47900,
+    48550,
+    48900,
+    50650,
     51320,
-    49300,
-    50560,
-    52320,
-    51400,
-    49630,
-    50720,
-    50320,
-    46890,
-    49600,
-    51550,
-    52140,
-    49720,
-    50290,
-    50060,
-    49530,
-    52060
+    50850,
+    49790,
+    49800,
+    50140,
+    49580,
+    66950
    ],
    "p1": 0.5,
    "p3": 0.5,
@@ -14042,6 +14042,38 @@
    "p1": 0.5,
    "p3": 0.5,
    "x3": 0
+  },
+  {
+   "s": "BTCE.DE",
+   "n": "Bitcoin (ETC Group, ETN)",
+   "k": "crypto",
+   "e": "₿",
+   "ac": "cto",
+   "cur": "EUR",
+   "p": 37.3,
+   "d": 6.88,
+   "w": -3.31,
+   "m": -25.36,
+   "q": -37.9,
+   "y": -37.9,
+   "a": -37.9,
+   "h": [
+    59.69,
+    57.36,
+    56.96,
+    51.56,
+    49.97,
+    47.25,
+    47.5,
+    48.26,
+    47.46,
+    48.17,
+    41.02,
+    37.38,
+    38.58,
+    38.21,
+    34.9
+   ]
   }
  ],
  "etfCats": {
@@ -14097,10 +14129,52 @@
    "up21": 53.5,
    "avg5": 0,
    "avg21": 0.8,
-   "baseUp21": 53.4,
+   "baseUp21": 53.5,
    "baseAvg21": 1
   },
   "hits": [
+   {
+    "sym": "COFA.PA",
+    "name": "Coface",
+    "day": 0,
+    "chg": 2.5786154543946394,
+    "gain20": 4.484303809486057,
+    "vol": 7.034023648014799,
+    "trigger": 16.309999465942383,
+    "model": {
+     "h": "1J",
+     "p": 0.5,
+     "action": "NEUTRE"
+    }
+   },
+   {
+    "sym": "TIT.MI",
+    "name": "Telecom Italia",
+    "day": 0,
+    "chg": 2.752938154647744,
+    "gain20": 10.733188516117309,
+    "vol": 2.899033801860635,
+    "trigger": 5.860000133514404,
+    "model": {
+     "h": "1J",
+     "p": 0.5,
+     "action": "NEUTRE"
+    }
+   },
+   {
+    "sym": "IFX.DE",
+    "name": "Infineon",
+    "day": 0,
+    "chg": 4.253546610654135,
+    "gain20": 10.035214593097974,
+    "vol": 2.198362207069795,
+    "trigger": 50,
+    "model": {
+     "h": "1J",
+     "p": 0.5,
+     "action": "NEUTRE"
+    }
+   },
    {
     "sym": "T",
     "name": "AT&T",
@@ -14109,6 +14183,34 @@
     "gain20": 8.10068845245766,
     "vol": 2.0041068651647955,
     "trigger": 23.6200008392334,
+    "model": {
+     "h": "1J",
+     "p": 0.5,
+     "action": "NEUTRE"
+    }
+   },
+   {
+    "sym": "LR.PA",
+    "name": "Legrand",
+    "day": 0,
+    "chg": 1.0788781792267388,
+    "gain20": 6.632656574906126,
+    "vol": 1.6071074937307939,
+    "trigger": 135.85000610351562,
+    "model": {
+     "h": "1J",
+     "p": 0.5,
+     "action": "NEUTRE"
+    }
+   },
+   {
+    "sym": "STMPA.PA",
+    "name": "STMicroelectronics",
+    "day": 0,
+    "chg": 1.2953676960279825,
+    "gain20": 18.19172135922895,
+    "vol": 1.336208184170696,
+    "trigger": 43.400001525878906,
     "model": {
      "h": "1J",
      "p": 0.5,
@@ -14134,59 +14236,59 @@
  "summary": [],
  "news": [
   {
-   "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+   "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
    "source": "Boursorama",
-   "time": 1797660416000,
+   "time": 1797681027000,
    "tone": "neutre"
   },
   {
-   "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+   "title": "FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
    "source": "Boursorama",
-   "time": 1797658191000,
+   "time": 1797680906000,
    "tone": "neutre"
   },
   {
    "title": "STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50aEdVR1RKdDMyaW5mbzVJUlVoSWhzU0d2VUZCZHZkRjdjVlVzQkptT0FVdkp4MVFwUzNwSXFMRS1SNThZSXFkTkxtVDRISkV0Tkh3Ng?oc=5",
    "source": "Boursorama",
-   "time": 1797657988000,
+   "time": 1797680664000,
    "tone": "neutre"
   },
   {
-   "title": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+   "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
    "source": "Boursorama",
-   "time": 1797656686000,
+   "time": 1797680423000,
    "tone": "neutre"
   },
   {
-   "title": "La Fed repousse son objectif d'inflation de 2 % à 2029, sous la pression croissante du développement de l'intelligence artificielle pour relever les taux d'intérêt.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTnI5UTNySjhrOTM3R0Q3ZURWUExMMmIyT1Z5WG9JZXFvMnozM0VyMFhHT1hLV1BSWWZZMVNsdUgtbmU5aGFLTGJDZ0VOdHBILThXeHJTeDc3am5hMkRXUktQYUF5TVdMbFE3NG9iYU4tOGRBMjJ2ZEtsSjkxaXo0bmcwdUdNWk1MSmFQaEx1ZnRHNmtMa1BCM2laNTNqWGM?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797655014000,
+   "title": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
+   "source": "BFM Bourse",
+   "time": 1797672468000,
    "tone": "neutre"
   },
   {
-   "title": "Les pressions énergétiques influencent une série de décisions relatives aux taux d'intérêt en fin d'année.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDlsbEo2QUlhSC05RXhFZ0FuckRTZTVDVDlxMXdGeHg0QW5CcC1vSGNyVnZEOTRwMWxqZ0dWOXBNWmpJeFhpZ2VEdnI4MVI1U204WTRfM2lzLUR5dXFSdWU3aGI5cHItNHVWQmJjLVlMM3VOVEJIVXo4QTBJWEh5SW9iOWlSSG82RDl3LTE1dw?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797648575000,
-   "tone": "neutre"
+   "title": "Intelligence artificielle : même les records ne suffisent plus à Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclhpSFIzdFM3OGhUNlNSalNralprT2Voa3l5dE8zSldaZXpTR05PVVVuaU95cURnUEFScWtXVlItMm5DWS1Sek9lZVYxbllYWEZBcDJsdVJoSDIxeTJUV2xmQlhqcWROczdLYkwtM3lXcnFKeE91aUtCS29NWlZ0aGhVbTB6NmEtNEZsTl82Z1p0Rlp3U0ktZWVOOC1SS1ZJSnVOdmQ5cWxfUTdicldvamFuMUd6b2Z6N0pJdUhLWjE?oc=5",
+   "source": "Le Revenu",
+   "time": 1797671220000,
+   "tone": "positif"
   },
   {
-   "title": "Dans quel état se trouveront les banques centrales à l'aube de 2027 ?",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjUwZnZKbENVYXhEQU14RWExN1BLSFVMdnhXdTVYNkMxSnlzMVpRYnItSWFYYXRwZFVCOEtkMmlsd0VDS2ZZZnoxaEw0TVdSaUZMWkNrM29QY2h5bmhsLU1BRFo4MVFmOU12WmFEQ2NNeXFfUkxDNVZoZmR5X1IxUVl0UUp0TmUxZUZ6WXBENjM?oc=5",
+   "title": "Les prix mondiaux du pétrole ont fortement fluctué sur fond de craintes de surproduction.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUmpHWXA1WWhBVXhGeEczd3JTUDNJM2ZRemFORHRkQm5iYnFyY3F4R1ZrRk05anBVNTQxZVhLdGNKNHA2TlpLclM3NWFEZnJIUHJYaldXVFc3dHE3ZW9mVHhNNFFBOUY0NXMwLTVYaVg5QS1mSGtKZ1ltYnZ2UjZjRjVGMDV3QQ?oc=5",
    "source": "Vietnam.vn",
-   "time": 1797646991000,
-   "tone": "neutre"
+   "time": 1797670258000,
+   "tone": "négatif"
   },
   {
-   "title": "Point sur les marchés du 19 décembre : Les cours mondiaux du pétrole s’orientent vers une forte hausse hebdomadaire, l’or du SJC s’envole | NewZMoney",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZm53Wm9oUTFqZE5IUVhtTXFEQ3FYZkttWkFIeUxILVIxYll1eTZQaExmZ0VlZzY3a3RfVm40bFR0WV8wakNHMUxMY3JGZURBdU02WVkwNDdCTkgwZElPWWp3elJiNzM4OGs3anhyUW9fNVk5UXNBMGxCZkktTEtaeDhRSlVoS2k0VE5lbHlrNG1KbWE5ZGVIUWhJdjZCWm9ES2dvcEdHdzVKYjQ4dDZDV3FkSQ?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797645876000,
+   "title": "Cette semaine à Wall Street : le Nasdaq bondit de 5,5%, Nvidia et les valeurs de l'IA rebondissent",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHhWZUFMNjczVU1UMHZEX3dadXVLM1ZGMmowNlV1ZWd2T2p5SlltZ3ItVE5mQy0yblpUSE5OLTVjZTNBYm5LQTk4UEJPM0MyMkRzYjRrWElhMkxJY3hiaHBYcjdFdHEwcE03cDU0dkJ5b3lLdU9vX2haWVdfYWFlc3VtU0NwbUhkUjB0S0hYaWkzSDk1ZU5lc3J0dHMtVkIweWt3d3dCYlExNVJNTU84?oc=5",
+   "source": "Le Revenu",
+   "time": 1797669360000,
    "tone": "positif"
   }
  ]
