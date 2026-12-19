@@ -57,7 +57,7 @@ function assetData(it, model, extra) {
   };
 }
 
-export function buildSite({ subscribeApi, outDir, templateDir, items, commoItems, commoCats, bySym, indexDefs, components, names, model, signals, track, fundamentals, iso, dateLabel }) {
+export function buildSite({ subscribeApi, outDir, templateDir, items, commoItems, commoCats, bySym, indexDefs, components, names, model, signals, track, fundamentals, analysts, rssBySym, iso, dateLabel }) {
   fs.mkdirSync(outDir, { recursive: true });
   const indexOfSym = {};
   for (const d of indexDefs) for (const s of components[d.id] || []) (indexOfSym[s] ||= []).push(d.id);
@@ -71,7 +71,7 @@ export function buildSite({ subscribeApi, outDir, templateDir, items, commoItems
       name: names[it.sym], index: indexOfSym[it.sym] || [],
       fund: f ? { pe: r2(f.pe), fpe: r2(f.fpe), eps: r2(f.eps), epsCur: r2(f.epsCur), epsFwd: r2(f.epsFwd), yield: r2(f.yield), rating: f.rating, target: r2(f.target), hi52: r2(f.hi52), lo52: r2(f.lo52), cap: f.cap } : null,
       earnings: f?.earnings ? new Date(f.earnings).toISOString() : null,
-      news: newsBySym[it.sym] || null,
+      news: newsBySym[it.sym] || (rssBySym && rssBySym[it.sym]) || null,
     });
   }
   // matieres premieres : meme fiche que les actions (page #/v/SYMBOLE), liste dans l'onglet Matieres
@@ -82,6 +82,11 @@ export function buildSite({ subscribeApi, outDir, templateDir, items, commoItems
       a.commo = it.commo; a.cur = it.c.currency || "USD";
       stocks[it.sym] = a; commo.push(it.sym);
     } catch (e) { /* matiere suivante */ }
+  }
+  // avis des analystes, compacts
+  for (const [sym, an] of Object.entries(analysts || {})) {
+    if (!stocks[sym] || !an || sym === "__error") continue;
+    stocks[sym].an = { n: an.n, key: an.key, mean: r2(an.mean), t: r2(an.tMean), hi: r2(an.tHi), lo: r2(an.tLo), tr: an.trend, acts: (an.acts || []).map((x) => [new Date(x[0] * 1000).toISOString().slice(0, 10), x[1], x[2], x[3], x[4]]) };
   }
   const indices = [];
   for (const d of indexDefs) {

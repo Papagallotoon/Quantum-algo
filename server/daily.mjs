@@ -27,7 +27,7 @@ import { trainAll } from "../src/quantum/core/learn.js";
 import { INDEX_DEFS, INDEX_QUERY } from "../src/quantum/core/universe.js";
 import { FULL_COMPONENTS as COMPONENTS, FULL_NAMES as NEWS_NAMES } from "../src/quantum/core/universe-full.js";
 import { fetchMany, fetchCandles } from "./lib/fetch.mjs";
-import { fetchAgenda, fetchFundamentals, fetchNasdaqEarnings, fetchNews, dedupeNews, parisDay } from "./lib/extras.mjs";
+import { fetchAgenda, fetchFundamentals, fetchNasdaqEarnings, fetchNews, dedupeNews, parisDay, fetchAnalysts, fetchRssNews, newsAbout } from "./lib/extras.mjs";
 import { buildLetter } from "./lib/letter.mjs";
 import { buildSite } from "./lib/site.mjs";
 import { sendAll, channelsConfigured, fetchSubscribers, sendToSubscribers } from "./lib/send.mjs";
@@ -370,10 +370,13 @@ function buildEtfs(er) {
 }
 if (FAKE) { const { fakeUniverse } = await import("./lib/fake.mjs"); buildEtfs({ ok: fakeUniverse(ETF_LIST.map((x) => x[0])), failed: {} }); }
 let vixCtx = null;
-let agenda = { today: [], tomorrow: [] }, fundamentals = {}, context = [], marketNews = [], earnings = { today: [], week: [] };
+let agenda = { today: [], tomorrow: [] }, fundamentals = {}, context = [], marketNews = [], earnings = { today: [], week: [] }, analysts = {}, rssNews = [], rssBySym = {};
 if (!FAKE) {
   const pday = parisDay();
   [agenda, fundamentals] = await Promise.all([fetchAgenda(pday), fetchFundamentals(stocks)]);
+  [analysts, rssNews] = await Promise.all([fetchAnalysts(stocks), fetchRssNews(36, log)]);
+  log(`analystes : ${analysts.__error ? "indisponibles (" + analysts.__error + ")" : Object.keys(analysts).length + " valeurs"} | actualites RSS : ${rssNews.length} titres`);
+  for (const s of stocks) { const l = newsAbout(rssNews, NEWS_NAMES[s] || names[s], 3); if (l.length) rssBySym[s] = l; }
   log(`agenda : ${agenda.ok ? agenda.today.length + " annonces aujourd'hui" : "indisponible (" + agenda.error + ")"} | donnees de fond : ${fundamentals.__error ? "indisponibles (" + fundamentals.__error + ")" : Object.keys(fundamentals).length + " valeurs"}`);
   for (const [sym, label] of CONTEXT) {
     try {
@@ -414,8 +417,11 @@ if (!FAKE) {
   }
   // actualites
   const qs = ["Bourse de Paris CAC 40", "Wall Street Bourse", "BCE OR Fed taux d'intérêt", "pétrole OR dollar marchés"];
-  marketNews = dedupeNews((await Promise.all(qs.map((q) => fetchNews(q, 4)))).flat()).sort((a, b) => (b.time || 0) - (a.time || 0)).slice(0, 8);
-  for (const p of [...picks, ...watch]) p.news = await fetchNews((NEWS_NAMES[p.sym] || p.name) + " action", 2);
+  // actualite du marche : Google Actualites + fils RSS des sites boursiers (une source ne prend pas toute la place)
+  const gnews = (await Promise.all(qs.map((q) => fetchNews(q, 4)))).flat();
+  const perSrc = {}; const rssTop = rssNews.filter((n) => (perSrc[n.source] = (perSrc[n.source] || 0) + 1) <= 3);
+  marketNews = dedupeNews([...gnews, ...rssTop]).sort((a, b) => (b.time || 0) - (a.time || 0)).slice(0, 12);
+  for (const p of [...picks, ...watch]) p.news = dedupeNews([...(rssBySym[p.sym] || []), ...(await fetchNews((NEWS_NAMES[p.sym] || p.name) + " action", 2))]).sort((a, b) => (b.time || 0) - (a.time || 0)).slice(0, 3);
   // plan du jour avec alertes (resultats proches, actualite chargee)
   for (const p of [...picks, ...avoid, ...watch]) {
     const f = fundamentals[p.sym];
@@ -471,7 +477,7 @@ try {
     subscribeApi: process.env.SUBSCRIBE_API || config.subscribeApi || null,
     outDir: path.join(HERE, "..", "docs"), templateDir: path.join(HERE, "site"),
     items, commoItems, commoCats: COMMO_CATS, bySym, indexDefs: INDEX_DEFS, components: COMPONENTS, names, model,
-    signals: { ...signals, watchNews: watch }, track, fundamentals, iso, dateLabel,
+    signals: { ...signals, watchNews: watch }, track, fundamentals, analysts, rssBySym, iso, dateLabel,
   });
   log("site genere dans docs/ (" + (SITE_URL || "adresse non configuree") + ")");
 } catch (e) { log("site : echec", e.message); }

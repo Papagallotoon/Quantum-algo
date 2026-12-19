@@ -279,3 +279,83 @@ export async function fetchFundDetails(symbols) {
   }
   return out;
 }
+
+// ---------------------------------------------------------------------------
+// Avis des analystes (Yahoo quoteSummary) : consensus, objectifs de cours, repartition, derniers changements
+// ---------------------------------------------------------------------------
+export async function fetchAnalysts(symbols, concurrency = 4) {
+  const out = {};
+  let auth;
+  try { auth = await yahooCrumb(); } catch (e) { return { __error: e.message }; }
+  const raw = (x) => (x && typeof x === "object" && "raw" in x ? x.raw : x ?? null);
+  const modules = "financialData,recommendationTrend,upgradeDowngradeHistory";
+  const queue = symbols.slice();
+  const ACT = { up: "relève", down: "abaisse", main: "maintient", init: "débute", reit: "réitère" };
+  async function one(sym) {
+    try {
+      const url = `https://query2.finance.yahoo.com/v10/finance/quoteSummary/${encodeURIComponent(sym)}?modules=${modules}&crumb=${encodeURIComponent(auth.crumb)}`;
+      const j = await getJson(url, { Cookie: auth.cookie });
+      const r = j?.quoteSummary?.result?.[0];
+      if (!r) return;
+      const fd = r.financialData || {}, tr = (r.recommendationTrend?.trend || []).find((t) => t.period === "0m") || null;
+      const n = raw(fd.numberOfAnalystOpinions);
+      const since = Date.now() / 1000 - 90 * 86400;
+      const acts = (r.upgradeDowngradeHistory?.history || []).filter((h) => h.epochGradeDate >= since).slice(0, 4)
+        .map((h) => [h.epochGradeDate, h.firm, h.fromGrade || "", h.toGrade || "", ACT[h.action] || h.action || ""]);
+      if (!n && !tr && !acts.length) return;
+      out[sym] = {
+        n: n || null, key: fd.recommendationKey || null, mean: raw(fd.recommendationMean),
+        tMean: raw(fd.targetMeanPrice), tHi: raw(fd.targetHighPrice), tLo: raw(fd.targetLowPrice),
+        trend: tr ? [tr.strongBuy || 0, tr.buy || 0, tr.hold || 0, tr.sell || 0, tr.strongSell || 0] : null,
+        acts,
+      };
+    } catch (e) { /* valeur suivante */ }
+  }
+  await Promise.all(Array.from({ length: concurrency }, async () => { while (queue.length) { await one(queue.shift()); await sleep(150); } }));
+  return out;
+}
+
+// ---------------------------------------------------------------------------
+// Fils RSS publics de sites boursiers francais (en plus de Google Actualites)
+// ---------------------------------------------------------------------------
+export const RSS_FEEDS = [
+  ["Easybourse (Reuters, Cercle Finance)", "https://www.easybourse.com/feeds/news/fr/"],
+  ["Easybourse", "https://www.easybourse.com/feeds/media/"],
+  ["Le Figaro Bourse", "https://www.lefigaro.fr/rss/figaro_societes.xml"],
+  ["Investing.com France", "https://fr.investing.com/rss/news.rss"],
+  ["Investing.com France (marchés)", "https://fr.investing.com/rss/news_25.rss"],
+];
+export async function fetchRssNews(maxAgeH = 36, log = () => {}) {
+  const all = [];
+  const now = Date.now();
+  const clean = (s) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&amp;/g, "&").replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#(\d+);/g, (_, d) => String.fromCharCode(+d)).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  for (const [name, url] of RSS_FEEDS) {
+    try {
+      const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 15000);
+      const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/rss+xml, application/xml, text/xml" }, signal: ctl.signal });
+      clearTimeout(to);
+      if (!res.ok) { log(`RSS ${name} : HTTP ${res.status}`); continue; }
+      const xml = await res.text();
+      let k = 0;
+      for (const m of xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/g)) {
+        const b = m[0];
+        const tag = (n) => { const x = b.match(new RegExp(`<${n}\\b[^>]*>([\\s\\S]*?)</${n}>`)); return x ? clean(x[1]) : ""; };
+        const title = tag("title");
+        let link = tag("link"); if (!link) { const h = b.match(/<link[^>]*href="([^"]+)"/); link = h ? h[1] : ""; }
+        const pub = Date.parse(tag("pubDate") || tag("published") || tag("updated") || tag("dc:date"));
+        if (!title || !/^https?:/.test(link)) continue;
+        if (!isNaN(pub) && now - pub > maxAgeH * 3600e3) continue;
+        all.push({ title, link, source: name.replace(/ \(.*\)$/, ""), time: isNaN(pub) ? null : pub, tone: tone(title) }); k++;
+      }
+      log(`RSS ${name} : ${k} titres`);
+    } catch (e) { log(`RSS ${name} : ${e.name === "AbortError" ? "délai dépassé" : e.message}`); }
+  }
+  return dedupeNews(all).sort((a, b) => (b.time || 0) - (a.time || 0));
+}
+// titres RSS qui parlent d'une valeur donnee (nom court, sans "SA", "Group"...)
+export function newsAbout(list, name, count = 3) {
+  const n = String(name || "").replace(/\b(SA|SE|NV|AG|plc|Inc\.?|Corp\.?|Group|Groupe|Holding|S\.A\.)\b/gi, "").replace(/[()]/g, "").trim();
+  if (n.length < 3) return [];
+  const re = new RegExp("(^|[^\\p{L}])" + n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "($|[^\\p{L}])", "iu");
+  return list.filter((x) => re.test(x.title)).slice(0, count);
+}

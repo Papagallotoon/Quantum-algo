@@ -1103,6 +1103,7 @@
     h += '<p class="note">⚡ frais = le signal vient d\'apparaître · 🏃 en route = il dure depuis quelques jours · 🐢 en retard = le cours a déjà fait une bonne partie de la hausse attendue (on peut encore y aller, mais avec moins à gagner). Les signaux frais passent en premier.</p>';
 
     h += radarBlock(t.radar);
+    h += analystTop();
 
     // ---- ETF ----
     var L = (D.etf && D.etf.list) || [], ek = st.ep && st.ep !== "p" ? st.ep : "m";
@@ -1343,6 +1344,7 @@
     h += '<div class="card">' + chart(a, st.h) + '</div>';
     h += planCard(a);
     h += valoCard(a);
+    h += analystCard(a);
     h += dayCard(a);
     h += '<div class="grid2"><div class="card"><h2>Poids de chaque famille dans le score</h2>' + (a.fam || []).map(function (f) {
       var pos = f[1] >= 0, w = Math.min(50, Math.abs(f[1]) / 2);
@@ -1356,6 +1358,46 @@
     return h;
   }
   // Valorisation simple : BPA = benefice / nombre d'actions ; PER = cours / BPA ; donc cours = PER x BPA
+  // ---------- avis des analystes ----------
+  var ANK = { strong_buy: ["Achat fort", "up", "🟢"], buy: ["Achat", "up", "🟢"], hold: ["Conserver", "flat", "🟡"], underperform: ["Alléger", "down", "🟠"], sell: ["Vendre", "down", "🔴"], strong_sell: ["Vente forte", "down", "🔴"] };
+  var GR = { "strong buy": "Achat fort", buy: "Achat", outperform: "Surperformance", overweight: "Surpondérer", "sector outperform": "Surperformance", "market outperform": "Surperformance", accumulate: "Accumuler", positive: "Positif", hold: "Conserver", neutral: "Neutre", "equal-weight": "Neutre", "equal weight": "Neutre", "market perform": "Neutre", "sector perform": "Neutre", "in-line": "Neutre", "peer perform": "Neutre", underweight: "Sous-pondérer", underperform: "Sous-performance", reduce: "Alléger", sell: "Vendre", "strong sell": "Vente forte", negative: "Négatif" };
+  function grFr(g) { var k = String(g || "").toLowerCase().trim(); return GR[k] || g || ""; }
+  function anUp(a) { return a.an && ok(a.an.t) && ok(a.price) && a.price > 0 ? (a.an.t / a.price - 1) * 100 : null; }
+  function analystCard(a) {
+    var x = a.an; if (!x || (!x.n && !x.tr && !(x.acts && x.acts.length))) return "";
+    var k = ANK[x.key] || null, up = anUp(a), h = '<div class="card"><h2>🧑‍💼 Avis des analystes</h2>';
+    h += '<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">' +
+      (k ? '<div><div class="small dimmer">Consensus</div><div class="' + k[1] + '" style="font-family:var(--fun);font-size:24px;font-weight:800">' + k[2] + ' ' + k[0] + '</div><div class="small dimmer">' + (x.n ? x.n + ' analyste' + (x.n > 1 ? 's' : '') : '') + (ok(x.mean) ? ' · note ' + f1(x.mean) + ' / 5 (1 = achat fort)' : '') + '</div></div>' : '') +
+      (ok(x.t) ? '<div><div class="small dimmer">Objectif de cours moyen</div><div class="mono" style="font-size:22px;font-weight:700">' + f2(x.t) + ' <span class="muted" style="font-size:13px">' + esc(a.cur) + '</span></div><div class="small ' + cls(up) + '">' + (ok(up) ? (up >= 0 ? 'potentiel ' : 'risque ') + sp(up, 1) : '') + '</div></div>' : '') + '</div>';
+    if (ok(x.lo) && ok(x.hi) && x.hi > x.lo) {
+      var pos = function (v) { return Math.max(0, Math.min(100, (v - x.lo) / (x.hi - x.lo) * 100)); };
+      h += '<div style="margin:16px 4px 4px"><div style="position:relative;height:8px;border-radius:4px;background:linear-gradient(90deg,rgba(255,107,91,.35),rgba(255,209,102,.35),rgba(52,211,153,.4))">' +
+        '<span title="Cours actuel" style="position:absolute;top:-5px;left:calc(' + pos(a.price) + '% - 2px);width:4px;height:18px;border-radius:2px;background:var(--text)"></span>' +
+        (ok(x.t) ? '<span title="Objectif moyen" style="position:absolute;top:-4px;left:calc(' + pos(x.t) + '% - 8px);font-size:12px">🎯</span>' : '') + '</div>' +
+        '<div class="mono dimmer" style="display:flex;justify-content:space-between;font-size:11px;margin-top:8px"><span>plus bas ' + f2(x.lo) + '</span><span>▮ cours ' + f2(a.price) + '</span><span>plus haut ' + f2(x.hi) + '</span></div></div>';
+    }
+    if (x.tr && x.tr.some(function (v) { return v > 0; })) {
+      var tot = x.tr.reduce(function (s, v) { return s + v; }, 0), C = ["#1FA971", "#34D399", "rgba(255,209,102,.8)", "rgba(255,107,91,.7)", "#E0483A"], L = ["Achat fort", "Achat", "Conserver", "Vendre", "Vente forte"];
+      h += '<div style="margin-top:14px"><div style="display:flex;height:22px;border-radius:7px;overflow:hidden;gap:2px">' + x.tr.map(function (v, i) { return v ? '<div title="' + L[i] + ' : ' + v + '" style="width:' + v / tot * 100 + '%;background:' + C[i] + ';color:#07120c;font-size:11px;font-weight:700;text-align:center;line-height:22px">' + v + '</div>' : ''; }).join("") + '</div>' +
+        '<div class="small dimmer" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px">' + x.tr.map(function (v, i) { return v ? '<span><i style="display:inline-block;width:8px;height:8px;border-radius:2px;background:' + C[i] + ';margin-right:4px"></i>' + L[i] + ' ' + v + '</span>' : ''; }).join("") + '</div></div>';
+    }
+    if (x.acts && x.acts.length) h += '<div style="margin-top:14px"><div class="lab">DERNIERS CHANGEMENTS</div>' + x.acts.map(function (c) {
+      var ic = c[4] === "relève" ? "⬆️" : c[4] === "abaisse" ? "⬇️" : c[4] === "débute" ? "🆕" : "➡️";
+      return '<div class="kv"><span>' + ic + ' <b>' + esc(c[1]) + '</b> ' + esc(c[4]) + (c[2] && c[2] !== c[3] ? ' : ' + esc(grFr(c[2])) + ' → ' : ' : ') + esc(grFr(c[3])) + '</span><span class="dimmer">' + dfr(c[0]) + '</span></div>';
+    }).join("") + '</div>';
+    return h + '<p class="small dimmer" style="margin:10px 0 0">Source : consensus des analystes (Yahoo Finance). Ce n\'est pas l\'avis du modèle Quantum Algo, et les objectifs des analystes sont souvent trop optimistes.</p></div>';
+  }
+  function analystTop() {
+    var all = Object.keys(D.stocks).map(function (k) { return D.stocks[k]; }).filter(function (a) { return !a.commo && a.an && a.an.n >= 5 && ok(a.an.mean) && a.an.mean <= 2.2 && ok(anUp(a)); });
+    if (all.length < 3) return "";
+    all.sort(function (x, y) { return anUp(y) - anUp(x); });
+    var top = all.slice(0, 8), mx = Math.max.apply(null, top.map(anUp).concat([1]));
+    var ups = Object.keys(D.stocks).map(function (k) { return D.stocks[k]; }).filter(function (a) { return a.an && a.an.acts && a.an.acts[0] && a.an.acts[0][4] === "relève" && (Date.now() - new Date(a.an.acts[0][0])) < 8 * 864e5; }).slice(0, 6);
+    return secT("🧑‍💼", "Les préférées des analystes", "Les valeurs suivies que les analystes conseillent d'acheter (5 analystes ou plus), classées selon le potentiel jusqu'à leur objectif de cours moyen. À croiser avec le feu du modèle.") +
+      '<div class="card">' + top.map(function (a) { var L = a.plan ? lightOf(a.plan.action) : null; return hbar(anUp(a), mx, "#/v/" + encodeURIComponent(a.sym), flagSym(a.sym) + esc(a.name), (ANK[a.an.key] || ["", ""])[0] + " · " + a.an.n + " analystes" + (L ? " · modèle " + L.e : "")); }).join("") +
+      (ups.length ? '<div class="lab" style="margin-top:12px">⬆️ RECOMMANDATIONS RELEVÉES CETTE SEMAINE</div>' + ups.map(function (a) { var c = a.an.acts[0]; return '<a class="kv" href="#/v/' + encodeURIComponent(a.sym) + '" style="color:inherit;text-decoration:none"><span>' + flagSym(a.sym) + '<b>' + esc(a.name) + '</b> · ' + esc(c[1]) + ' → ' + esc(grFr(c[3])) + '</span><span class="dimmer">' + dfr(c[0]) + '</span></a>'; }).join("") : '') +
+      '</div>';
+  }
   function valoCard(a) {
     var f = a.fund; if (!f) return "";
     var eps = f.eps, epsF = ok(f.epsCur) ? f.epsCur : f.epsFwd, pe = ok(f.pe) ? f.pe : (ok(eps) && eps > 0 ? a.price / eps : null), fpe = f.fpe;
