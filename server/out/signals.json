@@ -172,9 +172,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 47056.80078125,
-   "chg": 2.962557705503044,
-   "m1": -20.674860288402353
+   "last": 47041.73046875,
+   "chg": 2.9295831323348676,
+   "m1": -20.700264791571133
   }
  ],
  "movers": {
@@ -14042,38 +14042,6 @@
    "p1": 0.5,
    "p3": 0.5,
    "x3": 0
-  },
-  {
-   "s": "BTCE.DE",
-   "n": "Bitcoin (ETC Group, ETN)",
-   "k": "crypto",
-   "e": "₿",
-   "ac": "cto",
-   "cur": "EUR",
-   "p": 37.3,
-   "d": 6.88,
-   "w": -3.31,
-   "m": -25.36,
-   "q": -37.9,
-   "y": -37.9,
-   "a": -37.9,
-   "h": [
-    59.69,
-    57.36,
-    56.96,
-    51.56,
-    49.97,
-    47.25,
-    47.5,
-    48.26,
-    47.46,
-    48.17,
-    41.02,
-    37.38,
-    38.58,
-    38.21,
-    34.9
-   ]
   }
  ],
  "etfCats": {
@@ -14236,52 +14204,24 @@
  "summary": [],
  "news": [
   {
-   "title": "Trump annonce la publication de documents sensibles dans les prochaines semaines",
-   "link": "https://fr.investing.com/news/economy-news/trump-annonce-la-publication-de-documents-sensibles-dans-les-prochaines-semaines-3742197",
+   "title": "Vietjet reçoit 14 nouveaux avions, dont ses premiers A330neo",
+   "link": "https://fr.investing.com/news/stock-market-news/vietjet-recoit-14-nouveaux-avions-dont-ses-premiers-a330neo-93CH-3742191",
    "source": "Investing.com France",
-   "time": 1797715704000,
+   "time": 1797709652000,
    "tone": "neutre"
   },
   {
-   "title": "Le PDG de Clean Energy Fuels achète pour 56.977$ d’actions ordinaires",
-   "link": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-clean-energy-fuels-achete-pour-56977-dactions-ordinaires-93CH-3742195",
+   "title": "L’Iraq approuve des accords préliminaires avec Chevron et Exxon sur des champs pétroliers",
+   "link": "https://fr.investing.com/news/stock-market-news/liraq-approuve-des-accords-preliminaires-avec-chevron-et-exxon-sur-des-champs-petroliers-3742179",
    "source": "Investing.com France",
-   "time": 1797714130000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Melania Trump répond à Massie sur les fichiers Epstein et exige des preuves",
-   "link": "https://fr.investing.com/news/economy-news/melania-trump-repond-a-massie-sur-les-fichiers-epstein-et-exige-des-preuves-3742192",
-   "source": "Investing.com France",
-   "time": 1797712387000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Les femmes n’ont jamais autant investi en Bourse en France, mais de grosses différences subsistent",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHJVX05mRU9FQ1VBUUViSHcxcUY4U2NUQVN1emxsbldQeDNwSk02bi16S0xYbjh5QUV0c2t4OTZBbzlSM1llbUJ4X1ZGVWpMTEJUV3VLby1yenBpTzB5cnZVSU1yNnJtblpOLXU0TTdJUHRvTkhuNlRvd3pVd19ibElLczZIdGFjdllkeWFrM1B2MnZhdEp0c0tTSmZDLUpXRTVjbTdpUzlIYkY1T29nRWRGMnFMVFRheDM2QmZySi1HZ0JwMUE?oc=5",
-   "source": "Presse-citron",
-   "time": 1797691503000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Marché informel des changes : le dollar se fige et l'euro remonte à Cuba",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY19WbGdsbVJNRW9BV3VFNFlUYVJvUXpUdG0yR2stQVpvWjhKbkhoZ0hLUnF5Tno1cHVVczh3OUZDNGFHRjhRbWtJQkVhWndQWDEyS09sd1pKanBMYTV5bHFZd2lZZ21hS3c3VFZYOGFjX1hVOVo1bXNVcEgtTU8tN1JBYm9vQk9Qa1I2OVZuMG1WTUEySm83ZEF4X1d1aG5JSmF4WWdTcERraVNKdm0tdzkyckVkRzlkdU5qNjd6NDNYQQ?oc=5",
-   "source": "CiberCuba",
-   "time": 1797690972000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Marché noir : l’euro reste stable, mais ces devises grimpent ce 19 décembre",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWJ6RXNrcVlvMWNpNkJENk0tV3kzSGlUelVSNkJOejZXSEp4dmRfc0M3V2UtLWpaUFdSVTh6RzlmM3RtcjdhSE1JTTRzak1YN3lIWFU4UUF1bEUwZnd2V3VZLTFoeXZwTFJKaFpWYTJxc3FXQW9uV2tMTy1BLVlpN21FTQ?oc=5",
-   "source": "Algérie Zoom",
-   "time": 1797690279000,
+   "time": 1797696162000,
    "tone": "positif"
   },
   {
-   "title": "Scénario actuel pour les cours de l'or pendant la semaine de Noël.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczFtRmppay1KREZOWWoyaHVNVV91R09TTFlqaVN6MmNRZDhCT24zSU10b0VHbU5nRTQ0b0dNaEpld2hwNTNyLUtWSmtBcjhaMm42SmpLaUVUSllTTTJ2dEp2aWFXTl9iYmtMSkRPcG9HSUtIdWNTQ3dkQTR1X2FRYVRkRQ?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797687282000,
+   "title": "Un incendie se déclare dans une usine Safran en zone industrielle à risque",
+   "link": "https://fr.investing.com/news/stock-market-news/un-incendie-se-declare-dans-une-usine-safran-en-zone-industrielle-a-risque-3742175",
+   "source": "Investing.com France",
+   "time": 1797692040000,
    "tone": "neutre"
   },
   {
@@ -14292,18 +14232,18 @@
    "tone": "neutre"
   },
   {
+   "title": "L'action Deezer bondit de 9 % après un premier bénéfice net historique",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjVDT1lPaUhnT0V6WUM0LWZubS03aG9leklmM3NPNF90RlB5MlI2aXZPQTVuUWNTZ3RFb19kWnRHRXFwYWVaQTJPMXBHYmptNV85RlpqREhPby12SUNMd2g0alg0d0hCUHN2dGJOVmdXUTdiSnhVWl9nVVhha20wSFNkRFdCVDdvNTFDLXZLX2VzNkg2NE5yMkh3ak01WjB3UFZYRXB1SXVSNWhrOWF0MDFyODFzdHBlWUNr?oc=5",
+   "source": "Idéal Investisseur",
+   "time": 1797676054000,
+   "tone": "positif"
+  },
+  {
    "title": "Intelligence artificielle : même les records ne suffisent plus à Wall Street",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclhpSFIzdFM3OGhUNlNSalNralprT2Voa3l5dE8zSldaZXpTR05PVVVuaU95cURnUEFScWtXVlItMm5DWS1Sek9lZVYxbllYWEZBcDJsdVJoSDIxeTJUV2xmQlhqcWROczdLYkwtM3lXcnFKeE91aUtCS29NWlZ0aGhVbTB6NmEtNEZsTl82Z1p0Rlp3U0ktZWVOOC1SS1ZJSnVOdmQ5cWxfUTdicldvamFuMUd6b2Z6N0pJdUhLWjE?oc=5",
    "source": "Le Revenu",
    "time": 1797671220000,
    "tone": "positif"
-  },
-  {
-   "title": "Les prix mondiaux du pétrole ont fortement fluctué sur fond de craintes de surproduction.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUmpHWXA1WWhBVXhGeEczd3JTUDNJM2ZRemFORHRkQm5iYnFyY3F4R1ZrRk05anBVNTQxZVhLdGNKNHA2TlpLclM3NWFEZnJIUHJYaldXVFc3dHE3ZW9mVHhNNFFBOUY0NXMwLTVYaVg5QS1mSGtKZ1ltYnZ2UjZjRjVGMDV3QQ?oc=5",
-   "source": "Vietnam.vn",
-   "time": 1797670258000,
-   "tone": "négatif"
   },
   {
    "title": "Cette semaine à Wall Street : le Nasdaq bondit de 5,5%, Nvidia et les valeurs de l'IA rebondissent",
@@ -14318,6 +14258,34 @@
    "source": "Le Revenu",
    "time": 1797669300000,
    "tone": "positif"
+  },
+  {
+   "title": "Le prix de l'or mondial plonge dans le rouge lors de la dernière séance de négociation de la semaine",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZldWbDNyaWNVOV9IR2w3SGRlMEMzOWxHdnEzd3NtN1EyRnBsMHM5ODBWdHUyd1BxdlJhcGJDNkUwUk0wYlowdlAtOG0wMm4xTXRINWhRRjhaNDlicmxleEpiNGF6R2VxUUI4MlNUMElOb1FQMTNZZC1ZdHJpZkxCcmhrU2VubHF6WDB0UGpmUi1oQ3JOMWVxdW9HWUYtY2k5XzBqaGxPcV9QY25XT1phYXBn?oc=5",
+   "source": "Laodong.vn",
+   "time": 1797668045000,
+   "tone": "négatif"
+  },
+  {
+   "title": "Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWQ2QldQTVhrRW1yRnV6cXJHNmktZk82cVRaZE82bkpOcG9BZ3ZzN3dLOFpXbTRPQXJWSEhndnNFUTFweXZSdXA2ZG9DQjRaQ0p1TS1EeERkZmlnVkNkRVFWb0F1T3ZEaUZkR25PMTF6dEQ2aWlSaXJibU5ITnd2TExLWkFnOVlIX0NTR2IxQ2l0blZwYV9YcHZ4ZE5YZFBrdXg5M1dmOGlidlFHRUhkM2xleWx0RGJSTFhmNUpkYWd0U3Jxd3c?oc=5",
+   "source": "Le Soir",
+   "time": 1797666557000,
+   "tone": "neutre"
+  },
+  {
+   "title": "L'Europe prolonge son rebond, le CAC 40 en tête",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRHZTNXdmclJYYWVKSHVSVGNVaXhJaUZGejBlNmx4TWJfY21USGZEOEJIWXJyN0JPUmgtMlR1U25YeU1CNUltWUxONmlNTHlVeWlad3RWYjBiY3RKR0lVLXN6TXY1Ml93QzFVRmNQbi1VYWQyUDRlSXNDNUw4c0FEQzlOMlR0NmJ4WkRVNm9oelpzYnpieGpFMmk3STVPYURMLWVmLTZiQ2xjcVk2N0xkUkw2bTlpaFhnb3VqZUhRR3JOYlhmZmhTRmJZeks1WjBzTF9SZ2R1bGNZZmJFRVpZMjZlSUZtb2VyZmpHXzFGNmVheWVSNmcwVW5sRnZuSFhMVTJ0VkdpTThET28?oc=5",
+   "source": "Bourse Direct",
+   "time": 1797665700000,
+   "tone": "positif"
+  },
+  {
+   "title": "Haïti – Pétrole : qui sont les actionnaires de South Energy Company S.A., cette société à laquelle Alix Didier Fils-Aimé ouvre les portes du marché haïtien",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdmppRGpYY2xFdDZrXzVuVVNNQmlYbWI5NTJHcmw0b1hsQXg1TFhCT3hWTVNqb1htMUQ1aWpSSlF3cTd0dUFhSFJIYTltT2FXNEExLWZUbG0xWmxhaHdXR3dzU0pxTXMzVnBlVmlyLUxiZG1POGxlT05td0ZUaHVxNTgybjhoN2JWOHNmNzFzcjI2RGd5MVFrNE9fc212bFNiaTdsU0V2dVRzYWJsSENhTjB0SU1BWmUxa2NQajNOS1loU09RVGd5UUVxbmpMQkdKY3NsUzhjckZvSjA4ZHowRjkwUFF0RERtMDFZUUpCbmgxcmltWUE4THRTUzdxR0czbmVBbUNXWkJfV3MwalE?oc=5",
+   "source": "- Rezo Nòdwès",
+   "time": 1797652468000,
+   "tone": "neutre"
   }
  ]
 }
