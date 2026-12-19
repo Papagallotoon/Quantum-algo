@@ -1,29 +1,24 @@
-*Quantum Algo – vendredi 18 décembre 2026*
+*Quantum Algo – samedi 19 décembre 2026*
 
-• CAC 40 à 8 115 points : +0,5 % à la dernière séance, +0,4 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché nerveux.
-• 3 annonce(s) à fort impact aujourd'hui, la première à 03:53 (Décision de taux de la Banque du Japon, Japon) : volatilité possible autour de ces horaires.
+• CAC 40 à 8 154 points : +1,0 % à la dernière séance, +0,9 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
+• Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
-
-*Agenda (fort impact)*
-03:53 🇯🇵 Décision de taux de la Banque du Japon (prévu <1.50%)
-03:53 🇯🇵 Communiqué de politique monétaire
-07:30 🇯🇵 BOJ Press Conference
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• John Williams de la Fed de New York déclare qu'une demande plus forte signifie des taux plus élevés. (fr.qz.com)
-• L’indice du dollar américain vise une huitième hausse hebdomadaire consécutive sur fond de perspectives restrictives pour la Fed (www.tmgm.com)
-• Dollar américain : le ton restrictif de la Fed soutient les perspectives à 3–6 mois - Nordea (www.tmgm.com)
+• ORANGE Cours Action ORA, Cotation Bourse Euronext Paris (Boursorama)
+• CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris (Boursorama)
+• STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Une résistance cassée devient souvent…
-A. un nouveau support
-B. sans importance
-C. une résistance plus forte
-D. un signal de vente
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q37
+*🎓 Question du jour* : Une cassure de résistance est plus fiable quand…
+A. le volume est faible
+B. le volume est nettement supérieur à la moyenne
+C. elle a lieu un vendredi
+D. le RSI est sous 30
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q38
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
