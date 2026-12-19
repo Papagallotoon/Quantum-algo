@@ -231,9 +231,12 @@ export async function fetchNews(query, count = 4, maxAgeH = 36) {
   }
 }
 
+// sources hors sujet qui remontent parfois dans Google Actualites (changes au marche noir, etc.)
+const OFF_SOURCES = /cibercuba|alg[ée]rie|vietnam\.vn|dzair|maroc|senego|presse-citron/i;
 export function dedupeNews(list) {
   const seen = new Set();
   return list.filter((n) => {
+    if (OFF_SOURCES.test(n.source || "")) return false;
     const k = n.title.toLowerCase().replace(/[^a-z0-9àâçéèêëîïôûùüÿñæœ]+/g, " ").slice(0, 70);
     if (seen.has(k)) return false;
     seen.add(k);
@@ -322,8 +325,8 @@ export const RSS_FEEDS = [
   ["Easybourse (Reuters, Cercle Finance)", "https://www.easybourse.com/feeds/news/fr/"],
   ["Easybourse", "https://www.easybourse.com/feeds/media/"],
   ["Le Figaro Bourse", "https://www.lefigaro.fr/rss/figaro_societes.xml"],
-  ["Investing.com France", "https://fr.investing.com/rss/news.rss"],
-  ["Investing.com France (marchés)", "https://fr.investing.com/rss/news_25.rss"],
+  ["Investing.com France", "https://fr.investing.com/rss/news_25.rss"],
+  ["Investing.com France (actions)", "https://fr.investing.com/rss/stock_Stocks.rss"],
 ];
 export async function fetchRssNews(maxAgeH = 36, log = () => {}) {
   const all = [];
