@@ -172,9 +172,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 47235.12890625,
-   "chg": 3.352748274262285,
-   "m1": -20.374246919127813
+   "last": 47056.80078125,
+   "chg": 2.962557705503044,
+   "m1": -20.674860288402353
   }
  ],
  "movers": {
@@ -14236,10 +14236,52 @@
  "summary": [],
  "news": [
   {
-   "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-   "source": "Boursorama",
-   "time": 1797681027000,
+   "title": "Trump annonce la publication de documents sensibles dans les prochaines semaines",
+   "link": "https://fr.investing.com/news/economy-news/trump-annonce-la-publication-de-documents-sensibles-dans-les-prochaines-semaines-3742197",
+   "source": "Investing.com France",
+   "time": 1797715704000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Le PDG de Clean Energy Fuels achète pour 56.977$ d’actions ordinaires",
+   "link": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-clean-energy-fuels-achete-pour-56977-dactions-ordinaires-93CH-3742195",
+   "source": "Investing.com France",
+   "time": 1797714130000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Melania Trump répond à Massie sur les fichiers Epstein et exige des preuves",
+   "link": "https://fr.investing.com/news/economy-news/melania-trump-repond-a-massie-sur-les-fichiers-epstein-et-exige-des-preuves-3742192",
+   "source": "Investing.com France",
+   "time": 1797712387000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Les femmes n’ont jamais autant investi en Bourse en France, mais de grosses différences subsistent",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHJVX05mRU9FQ1VBUUViSHcxcUY4U2NUQVN1emxsbldQeDNwSk02bi16S0xYbjh5QUV0c2t4OTZBbzlSM1llbUJ4X1ZGVWpMTEJUV3VLby1yenBpTzB5cnZVSU1yNnJtblpOLXU0TTdJUHRvTkhuNlRvd3pVd19ibElLczZIdGFjdllkeWFrM1B2MnZhdEp0c0tTSmZDLUpXRTVjbTdpUzlIYkY1T29nRWRGMnFMVFRheDM2QmZySi1HZ0JwMUE?oc=5",
+   "source": "Presse-citron",
+   "time": 1797691503000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Marché informel des changes : le dollar se fige et l'euro remonte à Cuba",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY19WbGdsbVJNRW9BV3VFNFlUYVJvUXpUdG0yR2stQVpvWjhKbkhoZ0hLUnF5Tno1cHVVczh3OUZDNGFHRjhRbWtJQkVhWndQWDEyS09sd1pKanBMYTV5bHFZd2lZZ21hS3c3VFZYOGFjX1hVOVo1bXNVcEgtTU8tN1JBYm9vQk9Qa1I2OVZuMG1WTUEySm83ZEF4X1d1aG5JSmF4WWdTcERraVNKdm0tdzkyckVkRzlkdU5qNjd6NDNYQQ?oc=5",
+   "source": "CiberCuba",
+   "time": 1797690972000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Marché noir : l’euro reste stable, mais ces devises grimpent ce 19 décembre",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWJ6RXNrcVlvMWNpNkJENk0tV3kzSGlUelVSNkJOejZXSEp4dmRfc0M3V2UtLWpaUFdSVTh6RzlmM3RtcjdhSE1JTTRzak1YN3lIWFU4UUF1bEUwZnd2V3VZLTFoeXZwTFJKaFpWYTJxc3FXQW9uV2tMTy1BLVlpN21FTQ?oc=5",
+   "source": "Algérie Zoom",
+   "time": 1797690279000,
+   "tone": "positif"
+  },
+  {
+   "title": "Scénario actuel pour les cours de l'or pendant la semaine de Noël.",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczFtRmppay1KREZOWWoyaHVNVV91R09TTFlqaVN6MmNRZDhCT24zSU10b0VHbU5nRTQ0b0dNaEpld2hwNTNyLUtWSmtBcjhaMm42SmpLaUVUSllTTTJ2dEp2aWFXTl9iYmtMSkRPcG9HSUtIdWNTQ3dkQTR1X2FRYVRkRQ?oc=5",
+   "source": "Vietnam.vn",
+   "time": 1797687282000,
    "tone": "neutre"
   },
   {
@@ -14247,27 +14289,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
    "source": "Boursorama",
    "time": 1797680906000,
-   "tone": "neutre"
-  },
-  {
-   "title": "STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50aEdVR1RKdDMyaW5mbzVJUlVoSWhzU0d2VUZCZHZkRjdjVlVzQkptT0FVdkp4MVFwUzNwSXFMRS1SNThZSXFkTkxtVDRISkV0Tkh3Ng?oc=5",
-   "source": "Boursorama",
-   "time": 1797680664000,
-   "tone": "neutre"
-  },
-  {
-   "title": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-   "source": "Boursorama",
-   "time": 1797680423000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
-   "source": "BFM Bourse",
-   "time": 1797672468000,
    "tone": "neutre"
   },
   {
@@ -14289,6 +14310,13 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHhWZUFMNjczVU1UMHZEX3dadXVLM1ZGMmowNlV1ZWd2T2p5SlltZ3ItVE5mQy0yblpUSE5OLTVjZTNBYm5LQTk4UEJPM0MyMkRzYjRrWElhMkxJY3hiaHBYcjdFdHEwcE03cDU0dkJ5b3lLdU9vX2haWVdfYWFlc3VtU0NwbUhkUjB0S0hYaWkzSDk1ZU5lc3J0dHMtVkIweWt3d3dCYlExNVJNTU84?oc=5",
    "source": "Le Revenu",
    "time": 1797669360000,
+   "tone": "positif"
+  },
+  {
+   "title": "CAC40 : Stellantis décroche, Aubay bondit de 41 % sur la semaine",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUd0WDVrQ1V5RndDZ01NQmlqLWVuVHNmdWd2eGxSeHRpUTltSWU4QlVldzkwWkZnUW4tdVIycEYxczJqSmc0dkZTc3VPdG5XUzZwYXZfYWFpSmVEaFZKUXA2clpFem5XOXpDUjdxa0lVNjJ6N19jNnZXSWo3RGpBWDlJakF3eVZGZFV6U1I3NnVoRnRiT21UMHJ3ZkRxMFZqdmItQlhIV0U4c1RhVDN0QV9JOG5ZRTQ?oc=5",
+   "source": "Le Revenu",
+   "time": 1797669300000,
    "tone": "positif"
   }
  ]

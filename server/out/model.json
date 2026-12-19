@@ -408,7 +408,7 @@
    }
   }
  },
- "createdAt": "2026-12-19T13:49:03.806Z",
+ "createdAt": "2026-12-19T22:08:00.512Z",
  "universe": 260,
  "summary": "Modèle ré-entraîné le 19/12 sur 260 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
  "report": {
@@ -669,7 +669,7 @@
    "BREVO_API_KEY": "absent",
    "CALLMEBOT_PHONE": "absent",
    "CALLMEBOT_APIKEY": "absent",
-   "event": "schedule"
+   "event": "workflow_dispatch"
   }
  }
 }
