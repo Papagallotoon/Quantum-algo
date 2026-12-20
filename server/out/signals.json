@@ -355,9 +355,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 46582.5390625,
-   "chg": 1.924850110137477,
-   "m1": -21.474338291052643
+   "last": 46521.1015625,
+   "chg": -1.1174784172455765,
+   "m1": -22.41243892034387
   }
  ],
  "movers": {
@@ -14225,6 +14225,38 @@
    "p1": 0.5,
    "p3": 0.5,
    "x3": 0
+  },
+  {
+   "s": "BTCE.DE",
+   "n": "Bitcoin (ETC Group, ETN)",
+   "k": "crypto",
+   "e": "₿",
+   "ac": "cto",
+   "cur": "EUR",
+   "p": 37.3,
+   "d": 6.88,
+   "w": -3.31,
+   "m": -25.36,
+   "q": -37.9,
+   "y": -37.9,
+   "a": -37.9,
+   "h": [
+    59.69,
+    57.36,
+    56.96,
+    51.56,
+    49.97,
+    47.25,
+    47.5,
+    48.26,
+    47.46,
+    48.17,
+    41.02,
+    37.38,
+    38.58,
+    38.21,
+    34.9
+   ]
   }
  ],
  "etfCats": {
@@ -14387,24 +14419,66 @@
  "summary": [],
  "news": [
   {
+   "title": "Un outil de piratage chinois dopé à l’IA déclenche une vague d’attaques contre les banques mondiales",
+   "link": "https://fr.investing.com/news/stock-market-news/un-outil-de-piratage-chinois-alimente-par-lia-cible-les-banques-mondiales-3742277",
+   "source": "Investing.com France",
+   "time": 1797764489000,
+   "tone": "neutre"
+  },
+  {
+   "title": "S’inspirant des avions, «l’idée originale» d’Alstom pour révolutionner le ferroviaire",
+   "link": "https://www.lefigaro.fr/societes/s-inspirant-des-avions-l-idee-originale-d-alstom-pour-revolutionner-le-ferroviaire-20261220",
+   "source": "Le Figaro Bourse",
+   "time": 1797763500000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Figma sacrifie ses revenus pour conquérir l'IA, Wall Street sanctionne",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPa2djZUNTdmFCWmJvbEs4eS1LZXZYZ200V2JXR2Jyb2hhS20tOXlRUW55TUFRdTJMZk9vZ1hwdDFxUnp5bm5CNG9nTVZBX0hFdkZ2UGh0Z0JSaUxNa0RXSUpCRHBSOFgtc0YtY2hlaWRZQlhLeldvRHhjOFZNenA0M19NcTE4dkRhbGtxSWoxZU00YnZMc0NLbEx0R2hvby1ST2I5M3gxaDRYZUxDWDk2S2VnYm1RdTFtMDVRazUxRnVuTUN6Uk1NS3RRc2V3SEoyaE1hTFhxVTNOSk9KVUlfMTZLclMxV0Z1T3VmTk9IT2Q0ZXV1bXdZQzhjNThlanBTaEwtQ3p2dFJYMDFqNFZsQ3NoZUs5aXZDNEE?oc=5",
+   "source": "Bourse Direct",
+   "time": 1797759540000,
+   "tone": "négatif"
+  },
+  {
+   "title": "5 grands mouvements d’analystes sur l’IA : Anthropic en tête, Microsoft à l’achat",
+   "link": "https://fr.investing.com/news/stock-market-news/5-grands-mouvements-danalystes-sur-lia--anthropic-en-tete-microsoft-a-lachat-3742266",
+   "source": "Investing.com France",
+   "time": 1797757210000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Équipes, activités, projets… Alstom se transforme pour enfin livrer à l’heure",
+   "link": "https://www.lefigaro.fr/societes/equipes-activites-projets-alstom-se-transforme-pour-enfin-livrer-a-l-heure-20261220",
+   "source": "Le Figaro Bourse",
+   "time": 1797756300000,
+   "tone": "neutre"
+  },
+  {
+   "title": "VALEO Cours Action FR, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rRnJjVFhnNjZBLWgtWkN0ZHBOeW1NY2JmQmlMQVJWbHRleUg4Um9HdXFhdkZiUG84VTg0NzJvS2loWXJIbGFfYktyRFVORjFo?oc=5",
+   "source": "Boursorama",
+   "time": 1797751447000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Le marché américain, îlot de prospérité pour les géants du luxe",
+   "link": "https://www.lefigaro.fr/societes/le-marche-americain-ilot-de-prosperite-pour-les-geants-du-luxe-20261220",
+   "source": "Le Figaro Bourse",
+   "time": 1797750900000,
+   "tone": "neutre"
+  },
+  {
    "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
    "source": "Boursorama",
-   "time": 1797745796000,
+   "time": 1797750417000,
    "tone": "neutre"
   },
   {
-   "title": "VINCI Cours Action DG, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oX1NuMnp3Q1Ezd2xRVlIzdFlYNm1xSS1JYVB4YWhHSlBKSUpGZ0stcTF3MEhfWnpVTW52TjhLSlpfYWsxRVdIUzFZSlFIa2Jz?oc=5",
+   "title": "SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NRXZVMTVwOTVTU2FzcmRtWFVHLXdNc050V29CQTNPVTJKbkp2c2Y0NUN2OHJZLWhQeXJzNWFBSzVTaFNTalJHQlQyRjJmWEtIRVE?oc=5",
    "source": "Boursorama",
-   "time": 1797745790000,
-   "tone": "neutre"
-  },
-  {
-   "title": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
-   "source": "Boursorama",
-   "time": 1797743810000,
+   "time": 1797746968000,
    "tone": "neutre"
   },
   {
@@ -14415,17 +14489,10 @@
    "tone": "positif"
   },
   {
-   "title": "SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NRXZVMTVwOTVTU2FzcmRtWFVHLXdNc050V29CQTNPVTJKbkp2c2Y0NUN2OHJZLWhQeXJzNWFBSzVTaFNTalJHQlQyRjJmWEtIRVE?oc=5",
+   "title": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
    "source": "Boursorama",
-   "time": 1797743496000,
-   "tone": "neutre"
-  },
-  {
-   "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
-   "source": "Boursorama",
-   "time": 1797741994000,
+   "time": 1797743036000,
    "tone": "neutre"
   },
   {
@@ -14434,41 +14501,6 @@
    "source": "Investing.com France",
    "time": 1797731100000,
    "tone": "positif"
-  },
-  {
-   "title": "Le Japon relance son marché des options sur actions individuelles",
-   "link": "https://fr.investing.com/news/stock-market-news/le-japon-relance-son-marche-des-options-sur-actions-individuelles-3742219",
-   "source": "Investing.com France",
-   "time": 1797728190000,
-   "tone": "neutre"
-  },
-  {
-   "title": "La tempête parfaite de la Technologie n’est pas terminée : Yorkville mise sur l’IA",
-   "link": "https://fr.investing.com/news/stock-market-news/la-tempete-parfaite-de-la-tech-nest-pas-terminee--yorkville-mise-sur-lia-3742215",
-   "source": "Investing.com France",
-   "time": 1797724500000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Anthropic dépasse les 2 000 milliards de dollars en Bourse",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGVOdk5sN0xON0JPUnVGTmtzZkpmZXhTNkZ2RndOVjZQT3BzRUZYLVhvdHlyN2VZbThoUHhWby15RUp5SXI1ZVRiVU15S011Zk5weTFadGlpelZUeURKTnVJLUNWUkNrMzFVWkI2YkEtaUVySk9kOUpqRk5lOTBmWXFpTnpOTmJxbXdvSXYxSk9hTFh5X2xtOHlSNDdvN3dLSWVr?oc=5",
-   "source": "Dosya Haber",
-   "time": 1797697080000,
-   "tone": "positif"
-  },
-  {
-   "title": "Wall Street termine en hausse pour la troisième séance consécutive",
-   "link": "https://www.easybourse.com/marches/point-tendance/68771/wall-street-termine-en-hausse-pour-troisieme-seance-consecutive.html",
-   "source": "Easybourse",
-   "time": 1797631940000,
-   "tone": "positif"
-  },
-  {
-   "title": "Le chantier à plusieurs milliards d’euros de la RATP pour améliorer la ponctualité des métros",
-   "link": "https://www.lefigaro.fr/societes/le-chantier-a-plusieurs-milliards-d-euros-de-la-ratp-pour-ameliorer-la-ponctualite-des-metros-20261218",
-   "source": "Le Figaro Bourse",
-   "time": 1797624511000,
-   "tone": "neutre"
   }
  ]
 }
