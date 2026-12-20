@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19",
+ "version": "2026-12-20",
  "source": "learned",
  "features": [
   "sma20",
@@ -408,9 +408,9 @@
    }
   }
  },
- "createdAt": "2026-12-19T22:22:15.118Z",
+ "createdAt": "2026-12-20T06:46:46.546Z",
  "universe": 260,
- "summary": "Modèle ré-entraîné le 19/12 sur 260 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
+ "summary": "Modèle ré-entraîné le 20/12 sur 260 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
  "report": {
   "1J": {
    "samples": 142224,
@@ -656,7 +656,7 @@
   }
  },
  "newsletter": {
-  "lastSent": "19/12/2026",
+  "lastSent": "20/12/2026",
   "channels": [
    "e-mail (SMTP)"
   ],
@@ -670,6 +670,15 @@
    "CALLMEBOT_PHONE": "absent",
    "CALLMEBOT_APIKEY": "absent",
    "event": "workflow_dispatch"
+  },
+  "subscribers": 4,
+  "subs": {
+   "configured": true,
+   "at": "2026-12-20T06:49:33.243Z",
+   "count": 4,
+   "sameAsOwner": 0,
+   "sent": 4,
+   "errors": []
   }
  }
 }

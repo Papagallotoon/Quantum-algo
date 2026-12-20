@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "dateLabel": "samedi 19 décembre 2026",
+ "date": "2026-12-20",
+ "dateLabel": "dimanche 20 décembre 2026",
  "picks": [],
  "avoid": [],
  "indices": [
@@ -91,7 +91,190 @@
  "agenda": {
   "today": [],
   "tomorrow": [],
-  "week": [],
+  "week": [
+   {
+    "day": "2026-12-23",
+    "dayLabel": "mer. 23/12",
+    "time": "14:30",
+    "ts": 1798032600000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Croissance du PIB (sur un mois)",
+    "original": "GDP m/m",
+    "impact": "fort",
+    "forecast": "0.2%",
+    "previous": "-0.3%"
+   },
+   {
+    "day": "2026-12-23",
+    "dayLabel": "mer. 23/12",
+    "time": "14:30",
+    "ts": 1798032600000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Inflation PCE sous-jacente (indicateur préféré de la Fed) (sur un mois)",
+    "original": "Core PCE Price Index m/m",
+    "impact": "fort",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "day": "2026-12-23",
+    "dayLabel": "mer. 23/12",
+    "time": "14:30",
+    "ts": 1798032600000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Croissance du PIB (sur un trimestre)",
+    "original": "Final GDP q/q",
+    "impact": "fort",
+    "forecast": "4.3%",
+    "previous": "4.3%"
+   },
+   {
+    "day": "2026-12-24",
+    "dayLabel": "jeu. 24/12",
+    "time": "02:05",
+    "ts": 1798074300000,
+    "cur": "JPY",
+    "country": "Japon",
+    "flag": "🇯🇵",
+    "title": "BOJ Gov Ueda Speaks",
+    "original": "BOJ Gov Ueda Speaks",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-24",
+    "dayLabel": "jeu. 24/12",
+    "time": "08:02",
+    "ts": 1798095720000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "German Bank Holiday",
+    "original": "German Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-24",
+    "dayLabel": "jeu. 24/12",
+    "time": "22:00",
+    "ts": 1798146000000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-25",
+    "dayLabel": "ven. 25/12",
+    "time": "08:00",
+    "ts": 1798182000000,
+    "cur": "CHF",
+    "country": "Suisse",
+    "flag": "🇨🇭",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-25",
+    "dayLabel": "ven. 25/12",
+    "time": "08:01",
+    "ts": 1798182060000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "French Bank Holiday",
+    "original": "French Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-25",
+    "dayLabel": "ven. 25/12",
+    "time": "08:02",
+    "ts": 1798182120000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "German Bank Holiday",
+    "original": "German Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-25",
+    "dayLabel": "ven. 25/12",
+    "time": "08:03",
+    "ts": 1798182180000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "Italian Bank Holiday",
+    "original": "Italian Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-25",
+    "dayLabel": "ven. 25/12",
+    "time": "09:00",
+    "ts": 1798185600000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-25",
+    "dayLabel": "ven. 25/12",
+    "time": "14:00",
+    "ts": 1798203600000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-25",
+    "dayLabel": "ven. 25/12",
+    "time": "14:00",
+    "ts": 1798203600000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "ok": true
  },
  "earnings": {
@@ -151,9 +334,9 @@
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 90.0199966430664,
-   "chg": 0.4015089964904517,
-   "m1": -2.0989672313552754
+   "last": 87.80000305175781,
+   "chg": -2.0745042765792365,
+   "m1": -4.513315969787768
   },
   {
    "sym": "GC=F",
@@ -172,9 +355,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 47121.91015625,
-   "chg": 3.105020169361783,
-   "m1": -20.565103352472537
+   "last": 46582.5390625,
+   "chg": 1.924850110137477,
+   "m1": -21.474338291052643
   }
  ],
  "movers": {
@@ -14042,38 +14225,6 @@
    "p1": 0.5,
    "p3": 0.5,
    "x3": 0
-  },
-  {
-   "s": "BTCE.DE",
-   "n": "Bitcoin (ETC Group, ETN)",
-   "k": "crypto",
-   "e": "₿",
-   "ac": "cto",
-   "cur": "EUR",
-   "p": 37.3,
-   "d": 6.88,
-   "w": -3.31,
-   "m": -25.36,
-   "q": -37.9,
-   "y": -37.9,
-   "a": -37.9,
-   "h": [
-    59.69,
-    57.36,
-    56.96,
-    51.56,
-    49.97,
-    47.25,
-    47.5,
-    48.26,
-    47.46,
-    48.17,
-    41.02,
-    37.38,
-    38.58,
-    38.21,
-    34.9
-   ]
   }
  ],
  "etfCats": {
@@ -14236,87 +14387,87 @@
  "summary": [],
  "news": [
   {
-   "title": "Vietjet reçoit 14 nouveaux avions, dont ses premiers A330neo",
-   "link": "https://fr.investing.com/news/stock-market-news/vietjet-recoit-14-nouveaux-avions-dont-ses-premiers-a330neo-93CH-3742191",
-   "source": "Investing.com France",
-   "time": 1797709652000,
-   "tone": "neutre"
-  },
-  {
-   "title": "L’Iraq approuve des accords préliminaires avec Chevron et Exxon sur des champs pétroliers",
-   "link": "https://fr.investing.com/news/stock-market-news/liraq-approuve-des-accords-preliminaires-avec-chevron-et-exxon-sur-des-champs-petroliers-3742179",
-   "source": "Investing.com France",
-   "time": 1797696162000,
-   "tone": "positif"
-  },
-  {
-   "title": "Un incendie se déclare dans une usine Safran en zone industrielle à risque",
-   "link": "https://fr.investing.com/news/stock-market-news/un-incendie-se-declare-dans-une-usine-safran-en-zone-industrielle-a-risque-3742175",
-   "source": "Investing.com France",
-   "time": 1797692040000,
-   "tone": "neutre"
-  },
-  {
-   "title": "FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
+   "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
    "source": "Boursorama",
-   "time": 1797680906000,
+   "time": 1797745796000,
    "tone": "neutre"
   },
   {
-   "title": "Intelligence artificielle : même les records ne suffisent plus à Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclhpSFIzdFM3OGhUNlNSalNralprT2Voa3l5dE8zSldaZXpTR05PVVVuaU95cURnUEFScWtXVlItMm5DWS1Sek9lZVYxbllYWEZBcDJsdVJoSDIxeTJUV2xmQlhqcWROczdLYkwtM3lXcnFKeE91aUtCS29NWlZ0aGhVbTB6NmEtNEZsTl82Z1p0Rlp3U0ktZWVOOC1SS1ZJSnVOdmQ5cWxfUTdicldvamFuMUd6b2Z6N0pJdUhLWjE?oc=5",
-   "source": "Le Revenu",
-   "time": 1797671220000,
-   "tone": "positif"
-  },
-  {
-   "title": "Cette semaine à Wall Street : le Nasdaq bondit de 5,5%, Nvidia et les valeurs de l'IA rebondissent",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHhWZUFMNjczVU1UMHZEX3dadXVLM1ZGMmowNlV1ZWd2T2p5SlltZ3ItVE5mQy0yblpUSE5OLTVjZTNBYm5LQTk4UEJPM0MyMkRzYjRrWElhMkxJY3hiaHBYcjdFdHEwcE03cDU0dkJ5b3lLdU9vX2haWVdfYWFlc3VtU0NwbUhkUjB0S0hYaWkzSDk1ZU5lc3J0dHMtVkIweWt3d3dCYlExNVJNTU84?oc=5",
-   "source": "Le Revenu",
-   "time": 1797669360000,
-   "tone": "positif"
-  },
-  {
-   "title": "CAC40 : Stellantis décroche, Aubay bondit de 41 % sur la semaine",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUd0WDVrQ1V5RndDZ01NQmlqLWVuVHNmdWd2eGxSeHRpUTltSWU4QlVldzkwWkZnUW4tdVIycEYxczJqSmc0dkZTc3VPdG5XUzZwYXZfYWFpSmVEaFZKUXA2clpFem5XOXpDUjdxa0lVNjJ6N19jNnZXSWo3RGpBWDlJakF3eVZGZFV6U1I3NnVoRnRiT21UMHJ3ZkRxMFZqdmItQlhIV0U4c1RhVDN0QV9JOG5ZRTQ?oc=5",
-   "source": "Le Revenu",
-   "time": 1797669300000,
-   "tone": "positif"
-  },
-  {
-   "title": "Le prix de l'or mondial plonge dans le rouge lors de la dernière séance de négociation de la semaine",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZldWbDNyaWNVOV9IR2w3SGRlMEMzOWxHdnEzd3NtN1EyRnBsMHM5ODBWdHUyd1BxdlJhcGJDNkUwUk0wYlowdlAtOG0wMm4xTXRINWhRRjhaNDlicmxleEpiNGF6R2VxUUI4MlNUMElOb1FQMTNZZC1ZdHJpZkxCcmhrU2VubHF6WDB0UGpmUi1oQ3JOMWVxdW9HWUYtY2k5XzBqaGxPcV9QY25XT1phYXBn?oc=5",
-   "source": "Laodong.vn",
-   "time": 1797668045000,
-   "tone": "négatif"
-  },
-  {
-   "title": "Pourquoi Boeing peine à redresser la barre à Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUloRl9KLUNUd0ZaSG9aaFItUzEwbnFnRzFvNFNBa1A4WjZTd2RUMUd2SURyMWpCYUtLNDAzV3FBSlVBSnVuTll4YXpGbXo3c1pxOXNUZGdqcC1KTm9pTG9ZU3NFaVBUNTJaYUdKVGtxUXpSTFFSZndFbzNUcDE1M01JSDNuTmpzMnRaeFlQQUs4b0FTZnFhTXdORGlQNF9YVmg5ZmJXOGdhZE9TRzBsSHJvYS1GM1FOZV8w?oc=5",
-   "source": "Les Echos",
-   "time": 1797666308000,
+   "title": "VINCI Cours Action DG, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oX1NuMnp3Q1Ezd2xRVlIzdFlYNm1xSS1JYVB4YWhHSlBKSUpGZ0stcTF3MEhfWnpVTW52TjhLSlpfYWsxRVdIUzFZSlFIa2Jz?oc=5",
+   "source": "Boursorama",
+   "time": 1797745790000,
    "tone": "neutre"
   },
   {
-   "title": "L'Europe prolonge son rebond, le CAC 40 en tête",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRHZTNXdmclJYYWVKSHVSVGNVaXhJaUZGejBlNmx4TWJfY21USGZEOEJIWXJyN0JPUmgtMlR1U25YeU1CNUltWUxONmlNTHlVeWlad3RWYjBiY3RKR0lVLXN6TXY1Ml93QzFVRmNQbi1VYWQyUDRlSXNDNUw4c0FEQzlOMlR0NmJ4WkRVNm9oelpzYnpieGpFMmk3STVPYURMLWVmLTZiQ2xjcVk2N0xkUkw2bTlpaFhnb3VqZUhRR3JOYlhmZmhTRmJZeks1WjBzTF9SZ2R1bGNZZmJFRVpZMjZlSUZtb2VyZmpHXzFGNmVheWVSNmcwVW5sRnZuSFhMVTJ0VkdpTThET28?oc=5",
-   "source": "Bourse Direct",
-   "time": 1797665700000,
-   "tone": "positif"
-  },
-  {
-   "title": "CAC 40, Orange, Air France-KLM, Dassault Aviation… les actions en Bourse au programme de Momentum",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ3lhR2NEUkJoQnoxWVRRakNUbjdvSUM3WGRfUlE4aEE3YWZlMHdqUnBkM0RkZXlYb291MGpZdUkxU2I2UExpY3d6OGxoYXZPNWFHMDhLOE96M1lZeU56cFJKY2N3cHRqUE5rc2JhSFp2dklBSUctMEJud1NEWEZCakdvTVJYbXpOU0dSTXZfc05nWXd5Y0NSbFZKVkZHcGxOWWR5RzZBRjVJN2l5MUZ2WHJEZW5jWTNRTl9NY3hGeW1VcUxRNV9oUzlhOGJyYW9iUlpINzlLdF8wNEhw?oc=5",
-   "source": "Capital.fr",
-   "time": 1797665400000,
+   "title": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
+   "source": "Boursorama",
+   "time": 1797743810000,
    "tone": "neutre"
   },
   {
-   "title": "Haïti – Pétrole : qui sont les actionnaires de South Energy Company S.A., cette société à laquelle Alix Didier Fils-Aimé ouvre les portes du marché haïtien",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdmppRGpYY2xFdDZrXzVuVVNNQmlYbWI5NTJHcmw0b1hsQXg1TFhCT3hWTVNqb1htMUQ1aWpSSlF3cTd0dUFhSFJIYTltT2FXNEExLWZUbG0xWmxhaHdXR3dzU0pxTXMzVnBlVmlyLUxiZG1POGxlT05td0ZUaHVxNTgybjhoN2JWOHNmNzFzcjI2RGd5MVFrNE9fc212bFNiaTdsU0V2dVRzYWJsSENhTjB0SU1BWmUxa2NQajNOS1loU09RVGd5UUVxbmpMQkdKY3NsUzhjckZvSjA4ZHowRjkwUFF0RERtMDFZUUpCbmgxcmltWUE4THRTUzdxR0czbmVBbUNXWkJfV3MwalE?oc=5",
-   "source": "- Rezo Nòdwès",
-   "time": 1797652468000,
+   "title": "[Chronique des marchés 2026] Édition d’avril — International | Le Nasdaq en hausse pendant 13 séances consécutives… Wall Street sur de nouveaux sommets après avoir surmonté le choc de la guerre",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTenQ1djF0WEMxdkRTY3ViTXUyNGY1dFoyOWVGRG5JZ1pnRVR6eDdnWEQyMVhSNUN6NlNKME1LLTlNU3ZNc29SV1U1ak1kdF9CdERWWVFMR1RWWlQ0RGNSUg?oc=5",
+   "source": "www.theconnectmoney.com",
+   "time": 1797743700000,
+   "tone": "positif"
+  },
+  {
+   "title": "SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NRXZVMTVwOTVTU2FzcmRtWFVHLXdNc050V29CQTNPVTJKbkp2c2Y0NUN2OHJZLWhQeXJzNWFBSzVTaFNTalJHQlQyRjJmWEtIRVE?oc=5",
+   "source": "Boursorama",
+   "time": 1797743496000,
+   "tone": "neutre"
+  },
+  {
+   "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+   "source": "Boursorama",
+   "time": 1797741994000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Wall Street mise sur un rebond des actions chinoises après un 2026 difficile",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVB6VzdLSUFaeTU4T0FUbzdZOFRacDlFX1k1b2N1NDI1Z0Y4cGw3bXNJd3V5M1JiNWpCeklwRFpXeE5wMUpoQ3hSdzBYS2g2NzlEV1NqcWZnZER6clZxemVtUEZ5N2Nyd2hBNzBBUVNDcHZRb2JBcHBPRkNCem5aOGFydGl1RVBTZ29DQ21GS09waE1oTVQ5bERUbk9DSHVvQUxhM3VrYTNHWmpXNmRNNXVuWEE0N2hjWnQxdDBsQTRFQVBjd3JwTXZSWmU?oc=5",
+   "source": "Investing.com France",
+   "time": 1797731100000,
+   "tone": "positif"
+  },
+  {
+   "title": "Le Japon relance son marché des options sur actions individuelles",
+   "link": "https://fr.investing.com/news/stock-market-news/le-japon-relance-son-marche-des-options-sur-actions-individuelles-3742219",
+   "source": "Investing.com France",
+   "time": 1797728190000,
+   "tone": "neutre"
+  },
+  {
+   "title": "La tempête parfaite de la Technologie n’est pas terminée : Yorkville mise sur l’IA",
+   "link": "https://fr.investing.com/news/stock-market-news/la-tempete-parfaite-de-la-tech-nest-pas-terminee--yorkville-mise-sur-lia-3742215",
+   "source": "Investing.com France",
+   "time": 1797724500000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Anthropic dépasse les 2 000 milliards de dollars en Bourse",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGVOdk5sN0xON0JPUnVGTmtzZkpmZXhTNkZ2RndOVjZQT3BzRUZYLVhvdHlyN2VZbThoUHhWby15RUp5SXI1ZVRiVU15S011Zk5weTFadGlpelZUeURKTnVJLUNWUkNrMzFVWkI2YkEtaUVySk9kOUpqRk5lOTBmWXFpTnpOTmJxbXdvSXYxSk9hTFh5X2xtOHlSNDdvN3dLSWVr?oc=5",
+   "source": "Dosya Haber",
+   "time": 1797697080000,
+   "tone": "positif"
+  },
+  {
+   "title": "Wall Street termine en hausse pour la troisième séance consécutive",
+   "link": "https://www.easybourse.com/marches/point-tendance/68771/wall-street-termine-en-hausse-pour-troisieme-seance-consecutive.html",
+   "source": "Easybourse",
+   "time": 1797631940000,
+   "tone": "positif"
+  },
+  {
+   "title": "Le chantier à plusieurs milliards d’euros de la RATP pour améliorer la ponctualité des métros",
+   "link": "https://www.lefigaro.fr/societes/le-chantier-a-plusieurs-milliards-d-euros-de-la-ratp-pour-ameliorer-la-ponctualite-des-metros-20261218",
+   "source": "Le Figaro Bourse",
+   "time": 1797624511000,
    "tone": "neutre"
   }
  ]

@@ -1,24 +1,32 @@
-*Quantum Algo – samedi 19 décembre 2026*
+*Quantum Algo – dimanche 20 décembre 2026*
 
 • CAC 40 à 8 154 points : +1,0 % à la dernière séance, +0,9 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
+*À venir (fort impact)*
+mer. 23/12 14:30 🇨🇦 Croissance du PIB (sur un mois)
+mer. 23/12 14:30 🇺🇸 Inflation PCE sous-jacente (indicateur préféré de la Fed) (sur un mois)
+mer. 23/12 14:30 🇺🇸 Croissance du PIB (sur un trimestre)
+jeu. 24/12 02:05 🇯🇵 BOJ Gov Ueda Speaks
+jeu. 24/12 08:02 🇪🇺 German Bank Holiday
+jeu. 24/12 22:00 🇦🇺 Jour férié (marché fermé ou réduit)
+
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Vietjet reçoit 14 nouveaux avions, dont ses premiers A330neo (Investing.com France)
-• L’Iraq approuve des accords préliminaires avec Chevron et Exxon sur des champs pétroliers (Investing.com France)
-• Un incendie se déclare dans une usine Safran en zone industrielle à risque (Investing.com France)
+• HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris (Boursorama)
+• VINCI Cours Action DG, Cotation Bourse Euronext Paris (Boursorama)
+• RENAULT Cours Action RNO, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Une cassure de résistance est plus fiable quand…
-A. le volume est faible
-B. le volume est nettement supérieur à la moyenne
-C. elle a lieu un vendredi
-D. le RSI est sous 30
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q38
+*🎓 Question du jour* : Que mesure le PER ?
+A. Le rendement du dividende
+B. Le nombre d'années de bénéfices payées
+C. La dette de l'entreprise
+D. La volatilité
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q39
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
