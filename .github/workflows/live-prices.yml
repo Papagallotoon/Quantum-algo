@@ -1,0 +1,39 @@
+name: Cours en direct (toutes les 10 min)
+
+on:
+  schedule:
+    # du lundi au vendredi, de 8 h a 22 h 50 heure de Paris (Bourse de Paris puis Wall Street)
+    - cron: "*/10 7-21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-prices
+  cancel-in-progress: true
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            server
+            docs/data.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Recuperer les cours
+        run: node server/live.mjs "$RUNNER_TEMP/live/live.json"
+      - name: Publier live.json (branche "live", sans historique pour ne pas alourdir le depot)
+        run: |
+          cd "$RUNNER_TEMP/live"
+          git init -q -b live
+          git config user.name "Quantum-Bot"
+          git config user.email "quantum-bot@users.noreply.github.com"
+          git add live.json
+          git commit -q -m "cours en direct"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" live
