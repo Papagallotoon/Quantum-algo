@@ -1,4 +1,4 @@
-*Quantum Algo – dimanche 20 décembre 2026*
+*Quantum Algo – lundi 21 décembre 2026*
 
 • CAC 40 à 8 154 points : +1,0 % à la dernière séance, +0,9 % sur un mois, sous sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
@@ -17,16 +17,16 @@ jeu. 24/12 22:00 🇦🇺 Jour férié (marché fermé ou réduit)
 Aucune aujourd'hui.
 
 *À lire*
-• Un outil de piratage chinois dopé à l’IA déclenche une vague d’attaques contre les banques mondiales (Investing.com France)
-• S’inspirant des avions, «l’idée originale» d’Alstom pour révolutionner le ferroviaire (Le Figaro Bourse)
-• Figma sacrifie ses revenus pour conquérir l'IA, Wall Street sanctionne (Bourse Direct)
+• Pourquoi l’action Sterling and Wilson Renewable Energy monte-t-elle aujourd’hui ? (Investing.com France)
+• Immobilier de luxe à Paris : le dollar fort pourrait relancer les ventes (Le Revenu)
+• JPMorgan sélectionne 7 valeurs financières européennes pour 2027 (Investing.com France)
 
-*🎓 Question du jour* : Que mesure le PER ?
-A. Le rendement du dividende
-B. Le nombre d'années de bénéfices payées
-C. La dette de l'entreprise
-D. La volatilité
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q39
+*🎓 Question du jour* : Après une publication de résultats, qu'est-ce qui fait le plus bouger le cours ?
+A. Le chiffre brut
+B. L'écart avec ce qu'attendaient les analystes et les prévisions
+C. La longueur du communiqué
+D. L'heure de publication
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q40
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
