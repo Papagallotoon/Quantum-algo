@@ -1,6 +1,6 @@
 *Quantum Algo – mardi 22 décembre 2026*
 
-• CAC 40 à 8 222 points : +0,8 % à la dernière séance, +3,7 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
+• CAC 40 à 8 282 points : +0,7 % à la dernière séance, +2,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
@@ -17,9 +17,9 @@ jeu. 24/12 22:00 🇦🇺 Jour férié (marché fermé ou réduit)
 Aucune aujourd'hui.
 
 *À lire*
-• LE BRIEF MATINAL DU 22 décembre : L'Europe attendue en hausse dans le sillage de Wall Street (Zonebourse)
-• Les actions Seer Tech bondissent de 12% grâce à un rachat et à l’IA robotique (Investing.com France)
-• Wall Street enchaîne sa quatrième séance consécutive de hausse (Zonebourse Suisse)
+• Une nouvelle ère pour la Fed (Zonebourse)
+• Pétrole : les marchés redoutent un choc sur l’offre (Le Revenu)
+• Wall Street recule, le pétrole s’envole sur fond de restrictions américaines sur les puces et de tensions au Moyen-Orient (Zonebourse Suisse)
 
 *🎓 Question du jour* : La capitalisation boursière se calcule…
 A. cours × nombre d'actions
