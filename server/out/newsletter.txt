@@ -1,4 +1,4 @@
-*Quantum Algo – lundi 21 décembre 2026*
+*Quantum Algo – mardi 22 décembre 2026*
 
 • CAC 40 à 8 222 points : +0,8 % à la dernière séance, +3,7 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
@@ -17,16 +17,16 @@ jeu. 24/12 22:00 🇦🇺 Jour férié (marché fermé ou réduit)
 Aucune aujourd'hui.
 
 *À lire*
-• La Bourse de Paris termine en hausse (France 24)
-• Kartoon Studios Acquisition Corp. lève 132,25 M$ lors de son introduction en bourse sur le NYSE (Investing.com France)
-• L'Europe finit dans le vert, en quête de son rallye de Noël (Boursorama)
+• LE BRIEF MATINAL DU 22 décembre : L'Europe attendue en hausse dans le sillage de Wall Street (Zonebourse)
+• Les actions Seer Tech bondissent de 12% grâce à un rachat et à l’IA robotique (Investing.com France)
+• Wall Street enchaîne sa quatrième séance consécutive de hausse (Zonebourse Suisse)
 
-*🎓 Question du jour* : Après une publication de résultats, qu'est-ce qui fait le plus bouger le cours ?
-A. Le chiffre brut
-B. L'écart avec ce qu'attendaient les analystes et les prévisions
-C. La longueur du communiqué
-D. L'heure de publication
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q40
+*🎓 Question du jour* : La capitalisation boursière se calcule…
+A. cours × nombre d'actions
+B. bénéfice × 10
+C. chiffre d'affaires - dettes
+D. cours ÷ bénéfice
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q41
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
