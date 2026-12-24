@@ -1,6 +1,6 @@
 *Quantum Algo – jeudi 24 décembre 2026*
 
-• CAC 40 à 8 356 points : +1,1 % à la dernière séance, +3,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
+• CAC 40 à 8 382 points : +0,3 % à la dernière séance, +5,0 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
 • 1 annonce(s) à fort impact aujourd'hui, la première à 04:44 (BOJ Gov Ueda Speaks, Japon) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
@@ -20,9 +20,9 @@ ven. 25/12 14:00 🇨🇦 Jour férié (marché fermé ou réduit)
 Aucune aujourd'hui.
 
 *À lire*
-• Les bourses en direct | Demi-séances un peu partout dans le monde en ce jour de réveillon (L'Echo)
-• UBS identifie ses valeurs phares en pharma et biotech pour 2027 (Investing.com France)
-• ORANGE Cours Action ORA, Cotation Bourse Euronext Paris (Boursorama)
+• Wall Street en hausse grâce à l'optimisme commercial et aux gains des grandes capitalisations à l'approche de (Boursorama)
+• Wall Street tente de prolonger son rallye de Noël malgré les tensions inflationnistes (Le Revenu)
+• Pourquoi l’action Agility Robotics s’envole-t-elle aujourd’hui ? (Investing.com France)
 
 *🎓 Question du jour* : Quel retracement de Fibonacci est surnommé le « nombre d'or » ?
 A. 23,6 %
