@@ -1,35 +1,24 @@
-*Quantum Algo – jeudi 24 décembre 2026*
+*Quantum Algo – vendredi 25 décembre 2026*
 
-• CAC 40 à 8 382 points : +0,3 % à la dernière séance, +5,0 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
-• 1 annonce(s) à fort impact aujourd'hui, la première à 04:44 (BOJ Gov Ueda Speaks, Japon) : volatilité possible autour de ces horaires.
+• CAC 40 à 8 382 points : +0,3 % à la dernière séance, +5,0 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché calme.
+• Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
-
-*Agenda (fort impact)*
-04:44 🇯🇵 BOJ Gov Ueda Speaks
-
-*À venir (fort impact)*
-ven. 25/12 08:00 🇨🇭 Jour férié (marché fermé ou réduit)
-ven. 25/12 08:01 🇪🇺 French Bank Holiday
-ven. 25/12 08:02 🇪🇺 German Bank Holiday
-ven. 25/12 08:03 🇪🇺 Italian Bank Holiday
-ven. 25/12 09:00 🇬🇧 Jour férié (marché fermé ou réduit)
-ven. 25/12 14:00 🇨🇦 Jour férié (marché fermé ou réduit)
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Wall Street en hausse grâce à l'optimisme commercial et aux gains des grandes capitalisations à l'approche de (Boursorama)
-• Wall Street tente de prolonger son rallye de Noël malgré les tensions inflationnistes (Le Revenu)
-• Pourquoi l’action Agility Robotics s’envole-t-elle aujourd’hui ? (Investing.com France)
+• La Chine prévoit d’augmenter ses dépenses budgétaires en 2027 (Investing.com France)
+• Les actions de Japan Tobacco progressent après le soutien d’Imperial Brands (Investing.com France)
+• BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Quel retracement de Fibonacci est surnommé le « nombre d'or » ?
-A. 23,6 %
-B. 38,2 %
-C. 50 %
-D. 61,8 %
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q43
+*🎓 Question du jour* : Le prix fait un plus haut plus haut mais le RSI un plus haut plus bas. C'est…
+A. une divergence haussière
+B. une divergence baissière
+C. une confirmation
+D. un squeeze
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q44
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
