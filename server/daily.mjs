@@ -20,6 +20,7 @@ import { evaluate } from "../src/quantum/core/model.js";
 import { ETF_LIST, ETF_CATS, etfAccess, ETF_ALT } from "./lib/etfs.mjs";
 import { COMMO_LIST, COMMO_CATS, COMMO_SYNTH } from "./lib/commodities.mjs";
 import { buildPgm, encryptJson } from "./lib/pgm.mjs";
+import { runPortfolio, PF_RULES } from "./lib/portfolio.mjs";
 import { rowsAt } from "../src/quantum/core/signals.js";
 import { votes as votesOf, familyContrib } from "../src/quantum/core/model.js";
 import { fetchFundDetails } from "./lib/extras.mjs";
@@ -471,6 +472,22 @@ brief.push(picks.length ? `${picks.length} opportunité(s) retenue(s), surtout s
 const signals = { date: iso, dateLabel, picks, avoid, indices, brief, agenda, earnings, context, movers, etfs, etfUniverse, etfCats: ETF_CATS, radar: radarOut, summary, news: marketNews };
 
 // site public (GitHub Pages, dossier docs/) : memes informations que l'app
+// ---------------------------------------------------------------------------
+// 5 bis. Portefeuille virtuel (100 000 EUR) pilote par les signaux du modele
+// ---------------------------------------------------------------------------
+let portfolio = null;
+try {
+  const bench = data["^FCHI"];
+  if (bench) {
+    const candles = Object.fromEntries(items.map((it) => [it.sym, it.c]));
+    const plans = Object.fromEntries(rows.map((r) => [r.it.sym, r.plan]));
+    portfolio = runPortfolio(readJson("portfolio.json", null), { candles, fx: data["EURUSD=X"], bench, plans, picks, names, log });
+    writeJson("portfolio.json", portfolio);
+    log(`portefeuille : ${portfolio.stats.equity} EUR (${portfolio.stats.perf} %), ${portfolio.pos.length} lignes, ${portfolio.orders.length} ordres pour la prochaine seance`);
+  }
+} catch (e) { log("portefeuille : echec", e.message); }
+signals.portfolio = portfolio ? { ...portfolio, rules: PF_RULES } : null;
+
 const SITE_URL = (process.env.SITE_URL || config.siteUrl || "").replace(/\/?$/, "/");
 try {
   buildSite({

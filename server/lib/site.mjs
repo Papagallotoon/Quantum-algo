@@ -105,6 +105,7 @@ export function buildSite({ subscribeApi, outDir, templateDir, items, commoItems
     today: { brief: signals.brief || [], agenda: signals.agenda || null, earnings: signals.earnings || null, context: signals.context || [], movers: signals.movers || null, etfs: signals.etfs || [], radar: signals.radar || null, summary: signals.summary || [], news: signals.news || [], picks: (signals.picks || []).map((p) => p.sym), avoid: (signals.avoid || []).map((p) => p.sym) },
     track, indices, stocks,
     etf: { cats: signals.etfCats || {}, list: signals.etfUniverse || [] },
+    portfolio: signals.portfolio || null,
     commo: { cats: commoCats || {}, list: commo },
   };
   fs.writeFileSync(path.join(outDir, "data.json"), JSON.stringify(data));
