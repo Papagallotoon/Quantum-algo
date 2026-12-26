@@ -1,4 +1,4 @@
-*Quantum Algo – vendredi 25 décembre 2026*
+*Quantum Algo – samedi 26 décembre 2026*
 
 • CAC 40 à 8 382 points : +0,3 % à la dernière séance, +5,0 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché calme.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
@@ -9,16 +9,16 @@
 Aucune aujourd'hui.
 
 *À lire*
-• Wall Street ouvre en hausse avant Noël (Bourse Direct)
-• FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris (Boursorama)
-• RUBIS Cours Action RUI, Cotation Bourse Euronext Paris (Boursorama)
+• Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 (Ouest-France)
+• FNAC DARTY Cours Action FNAC, Cotation Bourse Euronext Paris (Boursorama)
+• VALEO Cours Action FR, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Le prix fait un plus haut plus haut mais le RSI un plus haut plus bas. C'est…
-A. une divergence haussière
-B. une divergence baissière
-C. une confirmation
-D. un squeeze
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q44
+*🎓 Question du jour* : Dans l'analyse multi-unités de temps, l'unité supérieure sert à…
+A. choisir le point d'entrée précis
+B. donner la direction à suivre
+C. calculer les frais
+D. fixer la taille de position
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q45
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 

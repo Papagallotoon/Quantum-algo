@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "dateLabel": "vendredi 25 décembre 2026",
+ "date": "2026-12-26",
+ "dateLabel": "samedi 26 décembre 2026",
  "picks": [],
  "avoid": [],
  "indices": [
@@ -9,7 +9,7 @@
    "label": "CAC 40",
    "price": 8382.2001953125,
    "chg": 0.3173949792758757,
-   "p1S": 0.4958977230515716,
+   "p1S": 0.49818297624878444,
    "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 3.8114050189901327,
@@ -20,7 +20,7 @@
    "label": "S&P 500",
    "price": 7430.93017578125,
    "chg": 0.7114001711992834,
-   "p1S": 0.5065075975105013,
+   "p1S": 0.50776641981051,
    "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 3.2561219873995073,
@@ -31,7 +31,7 @@
    "label": "NASDAQ 100",
    "price": 28003.509765625,
    "chg": 0.4969334613686316,
-   "p1S": 0.5044451018871656,
+   "p1S": 0.5059694426036346,
    "p1M": 0.5,
    "trend": "sous SMA 200",
    "w1": 2.1791374299637623,
@@ -42,7 +42,7 @@
    "label": "DOW JONES",
    "price": 50539.1484375,
    "chg": 0.8635363422288211,
-   "p1S": 0.5064574229458921,
+   "p1S": 0.5076309756800198,
    "p1M": 0.5,
    "trend": "sous SMA 200",
    "w1": 3.196320735980418,
@@ -53,7 +53,7 @@
    "label": "DAX 40",
    "price": 26305.619140625,
    "chg": 1.4097549898187234,
-   "p1S": 0.5018094801004276,
+   "p1S": 0.503593619370268,
    "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 5.971187841598047,
@@ -64,7 +64,7 @@
    "label": "FTSE MIB",
    "price": 51193,
    "chg": 1.1020045423126401,
-   "p1S": 0.498653954251772,
+   "p1S": 0.5006055612039172,
    "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 6.075298895588577,
@@ -73,13 +73,13 @@
   {
    "id": "nkx",
    "label": "NIKKEI 225",
-   "price": 60615.390625,
-   "chg": 0.6956564285388378,
-   "p1S": 0.5015375961530554,
+   "price": 60245.0390625,
+   "chg": -0.610986019691262,
+   "p1S": 0.5015594481934521,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": 1.4212599850745855,
-   "m1": 6.321113945039314
+   "w1": -0.39236652324070587,
+   "m1": 4.775511327101589
   }
  ],
  "brief": [
@@ -89,120 +89,7 @@
   "Aucune opportunité suffisamment solide aujourd'hui."
  ],
  "agenda": {
-  "today": [
-   {
-    "day": "2026-12-25",
-    "dayLabel": "ven. 25/12",
-    "time": "00:30",
-    "ts": 1798155000000,
-    "cur": "JPY",
-    "country": "Japon",
-    "flag": "🇯🇵",
-    "title": "Tokyo Core CPI y/y",
-    "original": "Tokyo Core CPI y/y",
-    "impact": "moyen",
-    "forecast": "3.2%",
-    "previous": "2.9%"
-   },
-   {
-    "day": "2026-12-25",
-    "dayLabel": "ven. 25/12",
-    "time": "08:00",
-    "ts": 1798182000000,
-    "cur": "CHF",
-    "country": "Suisse",
-    "flag": "🇨🇭",
-    "title": "Jour férié (marché fermé ou réduit)",
-    "original": "Bank Holiday",
-    "impact": "férié",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "day": "2026-12-25",
-    "dayLabel": "ven. 25/12",
-    "time": "08:01",
-    "ts": 1798182060000,
-    "cur": "EUR",
-    "country": "Zone euro",
-    "flag": "🇪🇺",
-    "title": "French Bank Holiday",
-    "original": "French Bank Holiday",
-    "impact": "férié",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "day": "2026-12-25",
-    "dayLabel": "ven. 25/12",
-    "time": "08:02",
-    "ts": 1798182120000,
-    "cur": "EUR",
-    "country": "Zone euro",
-    "flag": "🇪🇺",
-    "title": "German Bank Holiday",
-    "original": "German Bank Holiday",
-    "impact": "férié",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "day": "2026-12-25",
-    "dayLabel": "ven. 25/12",
-    "time": "08:03",
-    "ts": 1798182180000,
-    "cur": "EUR",
-    "country": "Zone euro",
-    "flag": "🇪🇺",
-    "title": "Italian Bank Holiday",
-    "original": "Italian Bank Holiday",
-    "impact": "férié",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "day": "2026-12-25",
-    "dayLabel": "ven. 25/12",
-    "time": "09:00",
-    "ts": 1798185600000,
-    "cur": "GBP",
-    "country": "Royaume-Uni",
-    "flag": "🇬🇧",
-    "title": "Jour férié (marché fermé ou réduit)",
-    "original": "Bank Holiday",
-    "impact": "férié",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "day": "2026-12-25",
-    "dayLabel": "ven. 25/12",
-    "time": "14:00",
-    "ts": 1798203600000,
-    "cur": "CAD",
-    "country": "Canada",
-    "flag": "🇨🇦",
-    "title": "Jour férié (marché fermé ou réduit)",
-    "original": "Bank Holiday",
-    "impact": "férié",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "day": "2026-12-25",
-    "dayLabel": "ven. 25/12",
-    "time": "14:00",
-    "ts": 1798203600000,
-    "cur": "USD",
-    "country": "Etats-Unis",
-    "flag": "🇺🇸",
-    "title": "Jour férié (marché fermé ou réduit)",
-    "original": "Bank Holiday",
-    "impact": "férié",
-    "forecast": "",
-    "previous": ""
-   }
-  ],
+  "today": [],
   "tomorrow": [],
   "week": [],
   "ok": true
@@ -243,9 +130,9 @@
   {
    "sym": "^N225",
    "label": "Nikkei 225",
-   "last": 60615.390625,
-   "chg": 0.6956564285388378,
-   "m1": 6.321113945039314
+   "last": 60245.0390625,
+   "chg": -0.610986019691262,
+   "m1": 4.775511327101589
   },
   {
    "sym": "^STOXX50E",
@@ -257,9 +144,9 @@
   {
    "sym": "EURUSD=X",
    "label": "Euro / dollar",
-   "last": 1.0715816020965576,
-   "chg": 0.3857598412424501,
-   "m1": -2.3178366799697536
+   "last": 1.067463755607605,
+   "chg": -0.2647270870675622,
+   "m1": -2.623823418843585
   },
   {
    "sym": "BZ=F",
@@ -285,9 +172,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 49349.01171875,
-   "chg": 0.32836724335825185,
-   "m1": 8.798221314633615
+   "last": 48895.671875,
+   "chg": -0.5932894372053243,
+   "m1": 7.798757152470581
   }
  ],
  "movers": {
@@ -313,36 +200,36 @@
     "chg": 3.5528837875410613
    },
    {
-    "sym": "6954.T",
-    "name": "Fanuc",
-    "chg": 3.281405369572421
+    "sym": "SOI.PA",
+    "name": "Soitec",
+    "chg": 3.186505738634815
    }
   ],
   "down": [
    {
-    "sym": "7267.T",
-    "name": "Honda",
-    "chg": -3.151640402996647
+    "sym": "6981.T",
+    "name": "Murata",
+    "chg": -2.2476119123431393
    },
    {
-    "sym": "INTC",
-    "name": "Intel",
-    "chg": -1.6034488020272075
+    "sym": "7011.T",
+    "name": "Mitsubishi Heavy",
+    "chg": -1.9988412514484355
    },
    {
-    "sym": "ASML",
-    "name": "ASML",
-    "chg": -1.4996205563825638
+    "sym": "6954.T",
+    "name": "Fanuc",
+    "chg": -1.8292682926829285
    },
    {
-    "sym": "ARM",
-    "name": "Arm Holdings",
-    "chg": -1.4978745873986177
+    "sym": "8035.T",
+    "name": "Tokyo Electron",
+    "chg": -1.7513778322106544
    },
    {
-    "sym": "MU",
-    "name": "Micron",
-    "chg": -1.405915002474556
+    "sym": "9984.T",
+    "name": "SoftBank",
+    "chg": -1.7268098295328715
    }
   ]
  },
@@ -14155,39 +14042,6 @@
    "p1": 0.5,
    "p3": 0.5,
    "x3": 0
-  },
-  {
-   "s": "BTCE.DE",
-   "n": "Bitcoin (ETC Group, ETN)",
-   "k": "crypto",
-   "e": "₿",
-   "ac": "cto",
-   "cur": "EUR",
-   "p": 38.4,
-   "d": 3.07,
-   "w": 0.5,
-   "m": -18.73,
-   "q": -36.06,
-   "y": -36.06,
-   "a": -36.06,
-   "h": [
-    59.69,
-    57.36,
-    56.96,
-    51.56,
-    49.97,
-    47.25,
-    47.5,
-    48.26,
-    47.46,
-    48.17,
-    41.02,
-    37.38,
-    38.58,
-    38.21,
-    34.9,
-    37.26
-   ]
   }
  ],
  "etfCats": {
@@ -14251,39 +14105,53 @@
  "summary": [],
  "news": [
   {
+   "title": "Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOaC1FQm1yakk1a2RmT3VkaWVfc2RvNllRRUhNaDA3Q1hfWGZRQ2J2T0ZVN3h2MF9rTmtsRk1lOU5KS3dhaDhSUmtrbXhkdmVaMHhxLUhkWjZvM2t3eDU3b1VvcHd1T0x4amRpRmdtemFiRkprc3BvRktVSTZISlVQUzRaMlBqQ1hyTmV1VzZ0eDdLOTdQUk9MOTZEYkdzUnM3VGlXd29hUjlfc1hfMUgtanAyRVlSalhYZmkwdDBuaVdlX0MxaG9pa1VCVDh6dmtfcjBjUUpKZUxSUHRETUloSUEzSlMxYURXWkQtSEI3Q29IUExaVkcxX1RHZ0FfSlBUVlotQjNEeXJ0NE0?oc=5",
+   "source": "Ouest-France",
+   "time": 1798265720000,
+   "tone": "neutre"
+  },
+  {
+   "title": "FNAC DARTY Cours Action FNAC, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vSmliMnZrbGVMd3BSdldjV0NaV1JCcC1mVXptbFBfNGZtZ0lGa1dEZnJsMlk3YmNHNk53UUZrSllpZUp3UUJWUEVxLV9qUkNMVS0w?oc=5",
+   "source": "Boursorama",
+   "time": 1798253048000,
+   "tone": "neutre"
+  },
+  {
+   "title": "VALEO Cours Action FR, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rRnJjVFhnNjZBLWgtWkN0ZHBOeW1NY2JmQmlMQVJWbHRleUg4Um9HdXFhdkZiUG84VTg0NzJvS2loWXJIbGFfYktyRFVORjFo?oc=5",
+   "source": "Boursorama",
+   "time": 1798252697000,
+   "tone": "neutre"
+  },
+  {
+   "title": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
+   "source": "Boursorama",
+   "time": 1798252409000,
+   "tone": "neutre"
+  },
+  {
+   "title": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
+   "source": "Boursorama",
+   "time": 1798252352000,
+   "tone": "neutre"
+  },
+  {
+   "title": "«C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli",
+   "link": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225",
+   "source": "Le Figaro Bourse",
+   "time": 1798234277000,
+   "tone": "neutre"
+  },
+  {
    "title": "Wall Street ouvre en hausse avant Noël",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3dPLVl2blk2cU11SmpKSFpnQzFNOWpqei12UnBTQllzdnM2QXU5QnV4Znlld1dFTXM3cjIza3ZvaUNnQk1TT3ZFNmVicWlvQUNSRWRiVkU2YnN3bnNiQ1Q0N3lzQ0hfQThpYjJ3eWFDN0Z2VGYzUkN3MGVRVDN6QnRPZTFOQW85bXBhSlNyV3AwYm94OWpWei1lM2dMMDJ6OGJycnloazNtNWFCZVd4dHhwNVFpT1lwdm5LNlpIY1dQRUh0WW5tX25lYVUwQUJIN1RV?oc=5",
    "source": "Bourse Direct",
    "time": 1798202100000,
    "tone": "positif"
-  },
-  {
-   "title": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
-   "source": "Boursorama",
-   "time": 1798199987000,
-   "tone": "neutre"
-  },
-  {
-   "title": "RUBIS Cours Action RUI, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Gd2JydjFTVzJmNmtXNkx2UDA2TlAwb1MtWjVtbEhpVEd1QTduTXF1UFZHdHFhaTBCWmN4Wmx6OU5LUTZDdWwzTmJGMUNIdTV1UlE?oc=5",
-   "source": "Boursorama",
-   "time": 1798198670000,
-   "tone": "neutre"
-  },
-  {
-   "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
-   "source": "Boursorama",
-   "time": 1798198064000,
-   "tone": "neutre"
-  },
-  {
-   "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-   "source": "Boursorama",
-   "time": 1798197344000,
-   "tone": "neutre"
   },
   {
    "title": "Wall Street termine en hausse avant Noël",
@@ -14293,25 +14161,11 @@
    "tone": "positif"
   },
   {
-   "title": "Le prix de l'or mondial retrouve son vert, les investisseurs restent prudents",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGc0bkk5anVZODRCd3ZKeFVITEU0eVd3bm9FZ1hhUjlhNlE2MThoSjBobnNTSzhidVlOVHVLNElVazRyODZaV2xkMEVvNEYwcnJlZFdkZlJLLWFIbTNxXzJ5ZkpZQjNuQjRqSWNHZDJNRTNnTVg3bjVWZzBsTVdyQXhIMEcwckZleGlsUEM2cWZncElaY0V1RGw2cnRzdHMtYUxyOHZqcjY?oc=5",
-   "source": "Laodong.vn",
-   "time": 1798191923000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Prix du pétrole janvier 2027 : l'Iran ou l'excédent ?",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWJZT19pTFQ2dlBHTmlMVmZSVTB1MkF4Vm8tc0t6RmFJVEhJMFZPa1Q5SW91YWZnTDhvRXZpY3JpckgzTVlCNXR3UWNQUnEwRk13ZDZBeDltQ3hTSFRDZk5QcXpFNElnazNtNy16VnFoNDEtbmhvNU1sd1VHV0J6bTRDcXRHWTMxWWhYMDY4WVlRZlhwb20w?oc=5",
-   "source": "Admirals",
-   "time": 1798191428000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Le dollar se dirige vers sa meilleure performance annuelle depuis 2022",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMldObDZXN3dVakpGVVBYWVUwYzZVQUlGSEF2VHJ6Q0wwdFltNmpnZGdlRHkwY1k5YU5DLVpYMkl3b2ZnNzdQdHd4MjN6LURJWmI5bHRZVGdkLW1QSU5nV0dIVDI2azE4UWdOMzdfZHZnbko3U2JzbXc2ZkktS2k3eDRyczVoTjc1dU1Hc2JEaXFMb2RidV9zRi1iMUJ4ZGx6NFRZZ3JxelQ5ZjJYVHc?oc=5",
-   "source": "Ilboursa.com",
-   "time": 1798189132000,
-   "tone": "neutre"
+   "title": "Wall Street craint les cyberattaques IA et sanctionne les banques",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yeHduWEJSMFBkTXFNaG5BRXh2RGtjTWY5SFpzNU1aMTBqV0FCUEJBclA2N0FUOERjUDF1MjdlSnhNbTJjZkZSUWp3dGxfZHk1Q1lhV1pzbWlpa1ZlUU4wUkdrOWRKcHk0TklMcjZmVnc2UQ?oc=5",
+   "source": "DCOD Cybersécurité",
+   "time": 1798191000000,
+   "tone": "négatif"
   },
   {
    "title": "La Chine prévoit d’augmenter ses dépenses budgétaires en 2027",
