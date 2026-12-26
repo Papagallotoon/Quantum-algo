@@ -1198,7 +1198,8 @@
       return { p: p, px: px, e: e, pnl: e - p.costEur, pct: (e / p.costEur - 1) * 100 };
     });
     var eq = P.cash + posVal, perf = (eq / R.capital - 1) * 100, st = P.stats || {};
-    h += '<p class="sub">' + eur(R.capital) + ' fictifs au départ' + (P.start ? ' le ' + dfr(P.start) : '') + ', gérés <b>uniquement</b> avec les feux verts du modèle Quantum Algo. Aucun argent réel : c\'est un test grandeur nature pour voir si les conseils tiennent la route.</p>';
+    var dLong = P.start ? new Date(P.start + "T12:00:00Z").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) : "";
+    h += '<p class="sub">Un portefeuille d\'entraînement lancé' + (dLong ? ' le <b>' + dLong + '</b>' : '') + ' avec <b>' + eur(R.capital) + '</b> d\'argent fictif. Il achète et vend tout seul, en suivant uniquement les feux verts du modèle Quantum Algo, pour voir si ses conseils tiennent la route. Aucun argent réel n\'est engagé.</p>';
     h += '<div class="cbrief">' +
       '<div class="cbT"><div class="cbL">💰 Valeur' + (LIVE ? ' (en direct)' : '') + '</div><div class="cbV">' + eur(eq) + '</div><div class="cbS ' + cls(perf) + '">' + sp(perf, 2) + ' · ' + (eq - R.capital >= 0 ? "+" : "") + eur(eq - R.capital) + '</div></div>' +
       '<div class="cbT"><div class="cbL">🇫🇷 CAC 40 sur la même période</div><div class="cbV ' + cls(st.bench) + '">' + sp(st.bench, 2) + '</div><div class="cbS">' + (ok(st.bench) && ok(st.perf) ? (st.perf >= st.bench ? "✅ le modèle fait mieux" : "❌ le modèle fait moins bien") : "à la clôture d'hier") + '</div></div>' +
