@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "start": "2026-12-24",
+ "capital": 100000,
+ "cash": 100000,
+ "pos": [],
+ "orders": [],
+ "trades": [],
+ "hist": [
+  [
+   "2026-12-24",
+   100000,
+   8382.2
+  ]
+ ],
+ "last": "2026-12-24",
+ "stats": {
+  "equity": 100000,
+  "perf": 0,
+  "bench": 0,
+  "trades": 0,
+  "winRate": null,
+  "avgWin": null,
+  "avgLoss": null,
+  "maxDD": 0
+ }
+}
