@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "dateLabel": "dimanche 27 décembre 2026",
  "picks": [],
  "avoid": [],
@@ -89,9 +89,235 @@
   "Aucune opportunité suffisamment solide aujourd'hui."
  ],
  "agenda": {
-  "today": [],
+  "today": [
+   {
+    "day": "2026-12-27",
+    "dayLabel": "dim. 27/12",
+    "time": "22:00",
+    "ts": 1798405200000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "tomorrow": [],
-  "week": [],
+  "week": [
+   {
+    "day": "2026-12-28",
+    "dayLabel": "lun. 28/12",
+    "time": "09:00",
+    "ts": 1798444800000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-28",
+    "dayLabel": "lun. 28/12",
+    "time": "14:00",
+    "ts": 1798462800000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-30",
+    "dayLabel": "mer. 30/12",
+    "time": "20:00",
+    "ts": 1798657200000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Compte rendu de la dernière réunion de la Fed",
+    "original": "FOMC Meeting Minutes",
+    "impact": "fort",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-31",
+    "dayLabel": "jeu. 31/12",
+    "time": "01:00",
+    "ts": 1798675200000,
+    "cur": "JPY",
+    "country": "Japon",
+    "flag": "🇯🇵",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-31",
+    "dayLabel": "jeu. 31/12",
+    "time": "08:02",
+    "ts": 1798700520000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "German Bank Holiday",
+    "original": "German Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2026-12-31",
+    "dayLabel": "jeu. 31/12",
+    "time": "22:00",
+    "ts": 1798750800000,
+    "cur": "AUD",
+    "country": "Australie",
+    "flag": "🇦🇺",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "01:00",
+    "ts": 1798761600000,
+    "cur": "JPY",
+    "country": "Japon",
+    "flag": "🇯🇵",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "01:01",
+    "ts": 1798761660000,
+    "cur": "CNY",
+    "country": "Chine",
+    "flag": "🇨🇳",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "08:00",
+    "ts": 1798786800000,
+    "cur": "CHF",
+    "country": "Suisse",
+    "flag": "🇨🇭",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "08:01",
+    "ts": 1798786860000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "French Bank Holiday",
+    "original": "French Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "08:02",
+    "ts": 1798786920000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "German Bank Holiday",
+    "original": "German Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "08:03",
+    "ts": 1798786980000,
+    "cur": "EUR",
+    "country": "Zone euro",
+    "flag": "🇪🇺",
+    "title": "Italian Bank Holiday",
+    "original": "Italian Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "09:00",
+    "ts": 1798790400000,
+    "cur": "GBP",
+    "country": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "14:00",
+    "ts": 1798808400000,
+    "cur": "CAD",
+    "country": "Canada",
+    "flag": "🇨🇦",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "day": "2027-01-01",
+    "dayLabel": "ven. 01/01",
+    "time": "14:00",
+    "ts": 1798808400000,
+    "cur": "USD",
+    "country": "Etats-Unis",
+    "flag": "🇺🇸",
+    "title": "Jour férié (marché fermé ou réduit)",
+    "original": "Bank Holiday",
+    "impact": "férié",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "ok": true
  },
  "earnings": {
@@ -151,16 +377,16 @@
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 90.80000305175781,
-   "chg": 0.16547327452176575,
-   "m1": -0.656453461821016
+   "last": 87.94000244140625,
+   "chg": -2.989519072097313,
+   "m1": -3.785556922001798
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3646.699951171875,
-   "chg": 0.7765393455282599,
-   "m1": 2.3807532820427024
+   "last": 3651.5,
+   "chg": 0.9091886767222279,
+   "m1": 2.5155141950309323
   },
   {
    "sym": "^TNX",
@@ -172,9 +398,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 49247.0703125,
-   "chg": -1.2216323391157746,
-   "m1": 14.479254576582257
+   "last": 49297.2109375,
+   "chg": -1.1210617049731142,
+   "m1": 14.595810979584112
   }
  ],
  "movers": {
@@ -14042,6 +14268,39 @@
    "p1": 0.5,
    "p3": 0.5,
    "x3": 0
+  },
+  {
+   "s": "BTCE.DE",
+   "n": "Bitcoin (ETC Group, ETN)",
+   "k": "crypto",
+   "e": "₿",
+   "ac": "cto",
+   "cur": "EUR",
+   "p": 38.4,
+   "d": 3.07,
+   "w": 0.5,
+   "m": -18.73,
+   "q": -36.06,
+   "y": -36.06,
+   "a": -36.06,
+   "h": [
+    59.69,
+    57.36,
+    56.96,
+    51.56,
+    49.97,
+    47.25,
+    47.5,
+    48.26,
+    47.46,
+    48.17,
+    41.02,
+    37.38,
+    38.58,
+    38.21,
+    34.9,
+    37.26
+   ]
   }
  ],
  "etfCats": {
@@ -14105,10 +14364,45 @@
  "summary": [],
  "news": [
   {
-   "title": "Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeFpFMENEQlhYY2I2TTFLNW1SWkdfWjRmZFBxQnlicHNkWjQ5WXBvMFNTMXIySm5GbkJBbnhnNTFqbzJJaHNxd1RYVERpNVkzck8tLVFUUVRBVlBMcGRuMTRVR08xQjRkdS1HcVFVWjVlSGplTTNXNjJRRlpNcTVLSW1nanFDTHRMX3drODdRUlNwSUlMcDBESFlLSlJ3RnF6bTNVajh2UUdBY1RETHBvcV9GTlFreVZSaW5oNENxTEZnTHo5cmhsNXRCclQ2VllNVGRjREZUYVhnS2hCNy1WRGd0NHZ1WDRCZWFVUE4xeUdmbjM5T1hOeG9HcXF2SVJwRHp2c0dxeUs?oc=5",
-   "source": "Bourse Direct",
-   "time": 1798314420000,
+   "title": "Le rallye de Noël débute à Wall Street, avec en ligne de mire le compte-rendu du FOMC",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rTG44Q3U5em9JZFJxd3c5cW4wYjdmVUNUN0xIQUlyemxzLVZPeUMtR3V0azNDd3drN0FvSlZrcU9MUTNZSHdnRUVqWmU0S2xfZnFDMHRwRFlCOU5mRUdxXw?oc=5",
+   "source": "재경일보",
+   "time": 1798353615000,
+   "tone": "positif"
+  },
+  {
+   "title": "Israël élimine un commandant militaire du Hezbollah près de Beyrouth",
+   "link": "https://fr.investing.com/news/stock-market-news/israel-elimine-un-commandant-militaire-du-hezbollah-pres-de-beyrouth-93CH-3746280",
+   "source": "Investing.com France",
+   "time": 1798349345000,
+   "tone": "neutre"
+  },
+  {
+   "title": "[Chronique des marchés 2026] Édition internationale de novembre | Jensen Huang est revenu au bout de 11 jours… mais le rallye de l’IA, lui, n’est pas revenu",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWnIzMkd5M2k2QXBKc2x1Q2NBV3ZSZlZSVnhyQ0NMS1hEU2FFNk1Kd0pRUlpyMG96S190LTZQSGlwSHM2M25ta2F0WGs0bTVTNkpBZGMtLVZCOF9aN09ZeA?oc=5",
+   "source": "www.theconnectmoney.com",
+   "time": 1798348620000,
+   "tone": "positif"
+  },
+  {
+   "title": "La Fed devrait connaître un renouvellement des électeurs en 2027 dans un contexte d’attentes plutôt dovish",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenlnTTJ3dzd5MTRacFU4MFlhc21qc0FHMWxhdW1PTzlGXzhzMjFOaWthWXg3NjdXVEFlLUFtUUZ6QkVPSC04dGJhVlQ4dGdZQmVndURSajhpUmtLblRhWVpqZ0tndmFjWTZadDVyOVdabHJISThCZmI4bEJDX0Y1QjV4NDFnYVR4WVViVE5hWk01czVFamthX2NWZFhKbTV5Qmc1UVVha0duWEItdUZQTjJYb0tjNHU3bDlpQlllcDBBQnZCSmlmR24tVWtvdkVOdVdj?oc=5",
+   "source": "PortalCripto",
+   "time": 1798341500000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Musk annonce que SpaceX offrira deux actions aux nouveaux comptes enfants",
+   "link": "https://fr.investing.com/news/stock-market-news/musk-annonce-que-spacex-offrira-deux-actions-aux-nouveaux-comptes-enfants-3746275",
+   "source": "Investing.com France",
+   "time": 1798340964000,
+   "tone": "neutre"
+  },
+  {
+   "title": "SK Hynix lance la production en masse de ses puces HBM4E nouvelle génération",
+   "link": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273",
+   "source": "Investing.com France",
+   "time": 1798331133000,
    "tone": "neutre"
   },
   {
@@ -14119,31 +14413,10 @@
    "tone": "neutre"
   },
   {
-   "title": "Rogers Communications du Canada victime d’un incident de cybersécurité",
-   "link": "https://fr.investing.com/news/stock-market-news/rogers-communications-victime-dun-incident-de-cybersecurite-au-canada-3746265",
-   "source": "Investing.com France",
-   "time": 1798311185000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Donald Trump estime que les taux d'intérêt élevés de la Réserve fédérale constituent un problème plus grave pour l'économie américaine que la concurrence chinoise",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPX3hDU3VlTDdfYUZvSjVpOU8wRlNDX3Jvd1FGLXd4OGo3YjRSankxTnMxY3dGRHpFak9qUS1QVDBjUXVNN2FCQXVpOFFCT2hma3U2YTk0LWR4MVVOSlozcmt4ZkoxMFROdWR1ZGhPdU92dlhJNmxPR3FDcXBVRUNDTDA1Y183SVdfbHJsYmRNanE5NzlqLVNad21nOHM0UFpNblVYWm42eTk0bk92S0xaczFPd2RNSmRHNnNCcVE0QnNseUVPbGtjZGRUN3J0ZWFybVFrS29hWFlQYkJQMjJSOUhCY3M0V3FpanpycVhleHB6TzJtdGN6eFNaTlF4eUgxUXJCaW1ZMjdyT0pDeVliZFplQ1U?oc=5",
-   "source": "Business AM",
-   "time": 1798307040000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Renault alerte les propriétaires d’Alpine A390 sur un risque d’incendie",
-   "link": "https://fr.investing.com/news/stock-market-news/renault-alerte-les-proprietaires-dalpine-a390-sur-un-risque-dincendie-3746259",
-   "source": "Investing.com France",
-   "time": 1798299982000,
-   "tone": "négatif"
-  },
-  {
-   "title": "L’économie de l’IA : levées, introductions en Bourse et risque de bulle",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GOG4ydUtOWlFDYTBDYldhbVBQRzlYZWdVdnhKNGZFc0pwQkdzQ1kxOWhOSXZTdVI3UzNlWnoyUTdnZmM0cGJ3Yzd5TVIySHRWUzdjMlNwOWdiNUpwZ2JGSUhGcUQwZw?oc=5",
-   "source": "BlogNT",
-   "time": 1798295532000,
+   "title": "actualites VIE PUT 35.5 01/27 (100) (VI1M2735.5) - Option | FREX04625072 - Cotation EURONEXT PARIS MONEP",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdDljbGVnNGViTk8yQkEtaEJYbHhVRDBmWUdHVlBBOTRMT3ExZkFJZ1g1LXRpUzBlUjJ0ZWpkTmRtRHNqWk14NzFYX1F3emdEM2dabEYtLWlVVko3V0VHWnFtc3BuUlZ3Y3psQlRLaVVzOUg2c3RPMDltVk42MTNta3NsT1lPVUFaSzFZc1lCVHVUNGpubmRWeFU4alg4Zml3NWRaVENDZVgwZTRKSi1uZGZzaEV3Z0N2Nk85THZGS2pMYjZVdlhMY2czMA?oc=5",
+   "source": "Bourse Direct",
+   "time": 1798306686000,
    "tone": "neutre"
   },
   {
@@ -14154,20 +14427,6 @@
    "tone": "neutre"
   },
   {
-   "title": "L'Iran évoque des mines près d'Ormuz le 25 décembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjNBdEdSMFV5alJabXFhQXJuXzlDcDJ4SmlKYU1qcjdvYW9vNHpvZ3ZiSmZZajNCaTlNTElPbThIb2wtVjRyOFRTM1VDWkQ3UVdTdU9yMGdNRnpjZVIwMzBmcnhJOXB3VGlhekxYd3h5U2Jja0Q1enlfbmlUWHVrTWJzYVpuV3lrSER5Wkk3RFJOaGRVLXhCalo3NmY4SFBoOFE?oc=5",
-   "source": "Admirals",
-   "time": 1798292938000,
-   "tone": "neutre"
-  },
-  {
-   "title": "La récession atteint la plupart des pays du Moyen-Orient",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTBYVXBFdVVfeE8wWURqaFFHSUtYUk1tUVpKTnhVeGNwMFdGb3F2VjFvRnVTbENjTFZrRVdROTVFODZuX2RoNkNILTZoaVZZaUJLLVFhbjY3QnUwQ25OVHpQdGFfTy15THZXOEpvSUtHMl8xUFhkdm9kWWJVbE5VU01NMlpTTlBmdDdFM1JyTWNQaHY0anVuUm1rQU83czFs?oc=5",
-   "source": "L'Agefi",
-   "time": 1798283700000,
-   "tone": "neutre"
-  },
-  {
    "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français",
    "link": "https://www.lefigaro.fr/actualite-france/mcdonald-s-contre-le-groupe-bertrand-la-course-au-gigantisme-de-deux-enseignes-de-la-restauration-qui-tissent-leur-toile-sur-le-territoire-francais-20261226",
    "source": "Le Figaro Bourse",
@@ -14175,18 +14434,18 @@
    "tone": "neutre"
   },
   {
-   "title": "Peter Lynch, l’investisseur qui a transformé 10 000 dollars en 280 000 dollars en treize ans",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TaFl5X2pqa3dMTDZTRU5JYXEwbWg0ZWlveUlqN3BqeDMwdjZsNWJmYmxRVldTaXZObVVzNEFuSkZqaUZZcXE1VFZfbEl2X2JlNHdkNWRZcDBzNVR6UHZjTjJCQUFsbHp6c3dkcWxhTVdvTFE?oc=5",
-   "source": "FranceTransactions.com",
-   "time": 1798281000000,
+   "title": "La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJkb3RtV3k4UDFxV2wySFBmS2sxSjBzTU1lbUU3ZmlUbFVWbkhDa0lLd2ZmOUZfazU0aDJ5MGFPMDlIX0cydGQzaEdGYVE2Y3JCNzN3Y2Uydk9qek9KSm55aTJ5cXpVMzZRaHBNdTctX2hyRnNKUmdxeFhXV08yc3hCRGdteHRIbDdaSFY1T0ZheEJvZFRzaUhWZjlfNjI1T0E?oc=5",
+   "source": "Mediaterranee",
+   "time": 1798275636000,
    "tone": "neutre"
   },
   {
-   "title": "Iran : le rial regagne un peu de terrain en décembre, mais a perdu 54 % face au dollar en un an",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOclBhQW5UQTZRY0IwYnRCZmhxODJYZUVqNlp5dUEwVjhJUzJQX1lqRWp1R2RCRF9uQnJCYXZfaHV1aDQ2RWVuN3d6V1ZHVTgydGUzcEt5Y0s5RnNLS2t3Nk5vX3lyWXUxczhhNFdVVnhoNjFfV0k1YkRfai1Da2w2a1kzM29aQ0FxSzdpSk9ocjNMMkVROEk3Tko5QThOMzR4cno3LTY3c1JCVWFWOWp5ckFwYw?oc=5",
-   "source": "Libnanews",
-   "time": 1798280342000,
-   "tone": "neutre"
+   "title": "Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KLXJUb2hweGxhRW5SUmJDblFpUktnYU1zU0NFenVaY1JOci13STZyS0gtdDBScmxObndITE9yYVZmZWU5WnJvZV9FQXBsWGlJbVFIWWZLYzZwOVE5N0dmYUQ2SQ?oc=5",
+   "source": "EduBourse",
+   "time": 1798273573000,
+   "tone": "positif"
   }
  ],
  "portfolio": {

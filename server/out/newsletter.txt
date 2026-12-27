@@ -5,20 +5,28 @@
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
+*À venir (fort impact)*
+lun. 28/12 09:00 🇬🇧 Jour férié (marché fermé ou réduit)
+lun. 28/12 14:00 🇨🇦 Jour férié (marché fermé ou réduit)
+mer. 30/12 20:00 🇺🇸 Compte rendu de la dernière réunion de la Fed
+jeu. 31/12 01:00 🇯🇵 Jour férié (marché fermé ou réduit)
+jeu. 31/12 08:02 🇪🇺 German Bank Holiday
+jeu. 31/12 22:00 🇦🇺 Jour férié (marché fermé ou réduit)
+
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie (Bourse Direct)
-• Cinq développements haussiers pour Hyperliquid à l’approche de 2027 (BeInCrypto)
-• Rogers Communications du Canada victime d’un incident de cybersécurité (Investing.com France)
+• Le rallye de Noël débute à Wall Street, avec en ligne de mire le compte-rendu du FOMC (재경일보)
+• Israël élimine un commandant militaire du Hezbollah près de Beyrouth (Investing.com France)
+• [Chronique des marchés 2026] Édition internationale de novembre | Jensen Huang est revenu au bout de 11 jours… mais le rallye de l’IA, lui, n’est pas revenu (www.theconnectmoney.com)
 
-*🎓 Question du jour* : Dans l'analyse multi-unités de temps, l'unité supérieure sert à…
-A. choisir le point d'entrée précis
-B. donner la direction à suivre
-C. calculer les frais
-D. fixer la taille de position
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q45
+*🎓 Question du jour* : Quel état financier est le plus difficile à maquiller ?
+A. Le compte de résultat
+B. Le bilan
+C. Le tableau des flux de trésorerie
+D. Le rapport du président
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q46
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
