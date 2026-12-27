@@ -398,9 +398,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 49297.2109375,
-   "chg": -1.1210617049731142,
-   "m1": 14.595810979584112
+   "last": 49788,
+   "chg": 0.9946833635005925,
+   "m1": 7.281032727810199
   }
  ],
  "movers": {
@@ -14364,88 +14364,88 @@
  "summary": [],
  "news": [
   {
-   "title": "Le rallye de Noël débute à Wall Street, avec en ligne de mire le compte-rendu du FOMC",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rTG44Q3U5em9JZFJxd3c5cW4wYjdmVUNUN0xIQUlyemxzLVZPeUMtR3V0azNDd3drN0FvSlZrcU9MUTNZSHdnRUVqWmU0S2xfZnFDMHRwRFlCOU5mRUdxXw?oc=5",
-   "source": "재경일보",
-   "time": 1798353615000,
+   "title": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1nOFdHYkRNYko3LWY0QzN5U2hyYml4X0s0WnM2b2pmMndDOXYta3hPdzczU2ZHNFJmRWQ1Q01vNFlxamx5WEtyb3hKdFhhb1FDMnJWTHpPNW5BeHdhNlktLXozUkxSY0dVNU91M3dCRzJQU1RvRVpyX2ZfTGpnX3hDNjBQMDFud1hDT01kOUJybm40NXdlTmR2Qld0QTNPMjcxN1VyazB3cFM1UWdiNWViNXN1bnFqZzFHWHMzTHlHNmhuNUtuZUN3UVpLZ0tPaFBDVXdSUlE?oc=5",
+   "source": "L'Echo",
+   "time": 1798382254000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Wall Street : les investisseurs attendent le compte rendu de la Fed pour clôturer une année mouvementée pour les actions américaines",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLTFkdkNVTnZFbmEtRGFhcXpXV0JoOGlZV3BsRFBoZzYzcWxFNEpVcllKcUNsdXc4QkVCUC1MbjhvY1BQTlJoZGIxT1BOamZfYmdLcUZWSXF1TlhpNkFqaHY4SEFwSkl2ZWw1SFhQOHJsdWpQQzVEb1k0VkIwOUJIX05STS1UT1F6SWxRaERrN0haMTVGWGpzNjlzZHpFa1VjdzJwSWd1S1JrS3RIUjV3WkdRZ3JnVEx4YXA0bmVKeTZvYjdTZjVDWHc4dGc0T2RVVWdnVEFrX3NaZHBMRXFEU1pKTDZzeHZSTTFUVDdkTQ?oc=5",
+   "source": "Zonebourse Suisse",
+   "time": 1798380216000,
+   "tone": "neutre"
+  },
+  {
+   "title": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNUHIyclJQNzZwb28tTkRmS25FdUxOcVhNal9nTUhvZ2hVYnlnazdYbnFfQkZZRUlxb1lhMEdWX25PUnpHb1NQTFRJdnNjd0hWM01RWjY2b1k3YU9WX1l1QjFoYXdRaVp3clJ0TkNhZFd2bFF0blR3a3g4VE94NVYyOHRDYlFEbURwc2xZZ1JFVV9ZajZwU3lvWEg2RlFUd3EtREYxMkJXMGI0X0FEbEpoZFlZS0JBc1l4Q0RiTnExYUZPMDNOMmNPd3kzd0l4WGp5NU91VTZfZktmRzZMejVDRlMycVBGZTI5RFpVZjlnUFN3UWtjQlRCWkJKZmlIWVBnU21BT3h5Njd1aVhyX08zcGI5aFdWQUxUNkhacXREU0JOdDZHaHlWS1lJdy1YVGZUXzRuc0JNeVBsVUgzR1FKWnBCMEhxc3VCTU1oZUJUSUlDNHdGbWZpZGhR0gHfAkFVX3lxTE5sWEE2dFpZTTR3ODlfUXdzVkhSRGp4MWdVMjM1VGRNZENTQ25abU5wdkQ2eTJUQXVOZlQ0eUpBanZMUkQyVmtTUWtWOG00Y0c1YkxwczNJTDQwbjVVM2NHNHJTVDljMnhDSXk5ZUtFSzlFend3N25CMHZhZmJ5RGJoem9wbk1vbTlHWUJwdEQtT0o2SG5GcDd4QUVTbUh2eGVwemJzbGRUcVhDRk9jRFBXX0VVNWFMNkUtX0FHMkQxZmozcS1SalRIeUswZ3RvMzMyWDZkTG5CMXNNaWNrNnNsU1B6N2JyMHNsSUdIN0ZqUlJ3cXRkVnJQcVRhLUhmdkNtTnM1dVlHRkc5NGF2ZzJYNEF2bFNuSGpzZko2M1Z6UjdGMThsMW5YTWVreXlpYUUwellTNlRlM3ZyeDBnUGd0S0xjVkRwREl1OGpVR2JkZERfcUNWaGZYVXlOR2Z6SQ?oc=5",
+   "source": "Boursorama",
+   "time": 1798380039000,
+   "tone": "neutre"
+  },
+  {
+   "title": "La Fed face à un nouveau test sur le marché du travail américain",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXo0OFMyZnZjSjdIajUzVExKcWtTVzhHa1NEa0NQaTE3WEl2bFRKMVdrWlRDX1pQYU9KY19BZHE5dHZ3SXdKY2MwS3JQQS1WbHNzVG1IS3lDXzc0UVc2czd3eVRPOUxISUNwWTlETi15R2hXMUZyd3o5cmZyMWJyTUszUGFpdnNzRk81eHpna05XcEFqWVhDemc3dVltSmpMWFE?oc=5",
+   "source": "Antigua News",
+   "time": 1798378124000,
+   "tone": "neutre"
+  },
+  {
+   "title": "À Wall Street, les semi-conducteurs restent à l’écart de la hausse",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakQzWUM4Vlh6SEYweFBnZlZSRDlBbHQ0TnZmNm1jdW5kd25YaTl1UzBoYzBkWU5uUnp5UE5LTmI0Uml3cEJBTDBLOHFjS0RRWkRLN0ZteFpsYUdtQzh1eDJhR2VneHI5NXlVQ0hLSU50Ui1QUjBfOWlGclZoTkFBVWVjOEU5MHY5ZmxHN1RB?oc=5",
+   "source": "Antigua News",
+   "time": 1798377786000,
    "tone": "positif"
   },
   {
-   "title": "Israël élimine un commandant militaire du Hezbollah près de Beyrouth",
-   "link": "https://fr.investing.com/news/stock-market-news/israel-elimine-un-commandant-militaire-du-hezbollah-pres-de-beyrouth-93CH-3746280",
+   "title": "Pétrole et gaz : la crise d'Ormuz a coûté près de 19 milliards d'euros de plus à la France en 2026, selon une étude",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaVc3V1lXblRKTHc1LXFpYVgwb3BfbkZuTWxiRnBPWURpdUlPMmc0aUJCRGdWeS1qZ2dTU0tIVmJwUFJpR21WUmRfYTdMVFU3WHJGbWlSRE5WMC1ZR3VROEZfbmh5aGZ0V29Ra1RKTzRrQ1JOV3VFR3Y3bkxUa3phdi0xM1BQMklKMGhEMHYxR3hDMkp1VkMtX3NTNDJCUjl5NEYzVko0ZklJS1RvUmJpVmp1SWFjQTI2?oc=5",
+   "source": "JeChange",
+   "time": 1798376280000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Bourse : l’Europe a raté l’IA, mais elle a battu Wall Street... deux années de suite",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3B5Y0ZFaWZFaFA0LW1yb2txbWwxN1Izb1Z0NVJzT0l2SU8yQkhpeEtDLVJjcWcxcHdhT3lhaThCaW1Zbk1kNUNOWHFGNlJncEtlUFB4bXVxZTFGazhWWDlkTmF4R0ZLTzItWU90alZPbmJlUEdjbnNNMTctbGN5OURlTzhIMTdpMG8wODhpRmNINjYxYTB2Mmw3UTRWVWN2V0hRaV9XSDhSQ2taWG5zLTR0ZUpwOVozN3RR?oc=5",
+   "source": "Le Revenu",
+   "time": 1798374660000,
+   "tone": "neutre"
+  },
+  {
+   "title": "2026, l’année où la géopolitique a fait flamber les prix de l’énergie",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSjVNWjludTFqVjNDTHdNZjdfWnBVZ3ptMWpzRHlTSFpfazBqRUs1SExNWjlPTnlmNmRTdjBMMVAwSGJ2bFcxUjFJZFdqbDB3YnVQaWVOTVZuQ3FQWElOclNMM0EzNHpJZXgxUXg2djAwS0Y4dnotNm9hem1Xa3NkVzdXYk0teGF1QXVaUk1oV3FpTTBIQjRXeFRsZXpNczF0Q3ZzRlowaU80QQ?oc=5",
+   "source": "Atlantico",
+   "time": 1798368111000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Quelle puissance aura Hernández de Cos pour faire monter ou baisser les taux d’intérêt de la BCE",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR2pfQ0R4RlZhdEttYjlXSHB0eExuYXhFU3B6c3J2WGFPNUgwYVZSaGZNYW84WFA2WGJsTHFLTGZ3OU9RTUhLUmxDTnczeFo5bzZsckhZdURuVDJJcUxyalBDdkY1Z0pvb094M0d2cHcwZEZ4elVNVzN5b2t3dDU4emJRdjVJd2wydlFvV1U4a2hDamozYnljN2VPbExXYkR6YXhpYUR1akpJSzBOQ3Y2eW95Znl4cThIRDNxQVoyVlZBSVg2N3FJM0p4RDY5bG_SAdQBQVVfeXFMUGtIeDQ3Y1RfNHFSbFhLb3NwYV85eXJJZm9iRjFId2kxRHN1ajZhaW9jZ3Fsc0E1MlJaUUVNS0hQUzV3Y3RxSjZwSTVIZjZET0s5N29mSlVQaC1IYnFLUUZrWkRkTk5qRHRuS3l0OU1iWG0wSjBYM1I5WTJFeEs4ZHh4ZlFnZjRXcTdnUlJteTFVV3VvNXVjYS1rUFlRSkxwWF9EdEFDNGM3RDVMa3NzZzlwblNRdEwxOUFCYXR1UzBacEVsMHVSRURSTW1QNERNR0dEY18?oc=5",
+   "source": "Demócrata",
+   "time": 1798363338000,
+   "tone": "négatif"
+  },
+  {
+   "title": "UBS dévoile ses 13 valeurs biotechs small et mid-cap favorites pour 2027",
+   "link": "https://fr.investing.com/news/stock-market-news/ubs-devoile-ses-13-valeurs-biotechs-small-et-midcap-favorites-pour-2027-3746284",
    "source": "Investing.com France",
-   "time": 1798349345000,
+   "time": 1798358651000,
    "tone": "neutre"
   },
   {
-   "title": "[Chronique des marchés 2026] Édition internationale de novembre | Jensen Huang est revenu au bout de 11 jours… mais le rallye de l’IA, lui, n’est pas revenu",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWnIzMkd5M2k2QXBKc2x1Q2NBV3ZSZlZSVnhyQ0NMS1hEU2FFNk1Kd0pRUlpyMG96S190LTZQSGlwSHM2M25ta2F0WGs0bTVTNkpBZGMtLVZCOF9aN09ZeA?oc=5",
-   "source": "www.theconnectmoney.com",
-   "time": 1798348620000,
-   "tone": "positif"
-  },
-  {
-   "title": "La Fed devrait connaître un renouvellement des électeurs en 2027 dans un contexte d’attentes plutôt dovish",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenlnTTJ3dzd5MTRacFU4MFlhc21qc0FHMWxhdW1PTzlGXzhzMjFOaWthWXg3NjdXVEFlLUFtUUZ6QkVPSC04dGJhVlQ4dGdZQmVndURSajhpUmtLblRhWVpqZ0tndmFjWTZadDVyOVdabHJISThCZmI4bEJDX0Y1QjV4NDFnYVR4WVViVE5hWk01czVFamthX2NWZFhKbTV5Qmc1UVVha0duWEItdUZQTjJYb0tjNHU3bDlpQlllcDBBQnZCSmlmR24tVWtvdkVOdVdj?oc=5",
-   "source": "PortalCripto",
-   "time": 1798341500000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Musk annonce que SpaceX offrira deux actions aux nouveaux comptes enfants",
-   "link": "https://fr.investing.com/news/stock-market-news/musk-annonce-que-spacex-offrira-deux-actions-aux-nouveaux-comptes-enfants-3746275",
-   "source": "Investing.com France",
-   "time": 1798340964000,
-   "tone": "neutre"
-  },
-  {
-   "title": "SK Hynix lance la production en masse de ses puces HBM4E nouvelle génération",
-   "link": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273",
-   "source": "Investing.com France",
-   "time": 1798331133000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Cinq développements haussiers pour Hyperliquid à l’approche de 2027",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3Z3cUI2Nm4zd19XYzk5N2FreWpCbUZPRHJOV2pjSzJxNGxzcjJfTUVfUUs4TGRRX09aVFgwV3pqYmpVWk5hamNFRlpobklZRVNqVEw5UF95VkpCc0RnSjBxbzVTNTdLWUp1SXFHc0dDNnlFQnlGRjJuSndKU1Q1N2xERzg?oc=5",
-   "source": "BeInCrypto",
-   "time": 1798311720000,
-   "tone": "neutre"
-  },
-  {
-   "title": "actualites VIE PUT 35.5 01/27 (100) (VI1M2735.5) - Option | FREX04625072 - Cotation EURONEXT PARIS MONEP",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdDljbGVnNGViTk8yQkEtaEJYbHhVRDBmWUdHVlBBOTRMT3ExZkFJZ1g1LXRpUzBlUjJ0ZWpkTmRtRHNqWk14NzFYX1F3emdEM2dabEYtLWlVVko3V0VHWnFtc3BuUlZ3Y3psQlRLaVVzOUg2c3RPMDltVk42MTNta3NsT1lPVUFaSzFZc1lCVHVUNGpubmRWeFU4alg4Zml3NWRaVENDZVgwZTRKSi1uZGZzaEV3Z0N2Nk85THZGS2pMYjZVdlhMY2czMA?oc=5",
-   "source": "Bourse Direct",
-   "time": 1798306686000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Tarifs de rachat d’électricité solaire : le bras de fer se poursuit devant le Conseil constitutionnel",
-   "link": "https://www.lefigaro.fr/societes/tarifs-de-rachat-d-electricite-solaire-le-bras-de-fer-se-poursuit-devant-le-conseil-constitutionnel-20261223",
-   "source": "Le Figaro Bourse",
-   "time": 1798294226000,
-   "tone": "neutre"
-  },
-  {
-   "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français",
-   "link": "https://www.lefigaro.fr/actualite-france/mcdonald-s-contre-le-groupe-bertrand-la-course-au-gigantisme-de-deux-enseignes-de-la-restauration-qui-tissent-leur-toile-sur-le-territoire-francais-20261226",
-   "source": "Le Figaro Bourse",
-   "time": 1798282800000,
-   "tone": "neutre"
-  },
-  {
-   "title": "La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJkb3RtV3k4UDFxV2wySFBmS2sxSjBzTU1lbUU3ZmlUbFVWbkhDa0lLd2ZmOUZfazU0aDJ5MGFPMDlIX0cydGQzaEdGYVE2Y3JCNzN3Y2Uydk9qek9KSm55aTJ5cXpVMzZRaHBNdTctX2hyRnNKUmdxeFhXV08yc3hCRGdteHRIbDdaSFY1T0ZheEJvZFRzaUhWZjlfNjI1T0E?oc=5",
-   "source": "Mediaterranee",
-   "time": 1798275636000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KLXJUb2hweGxhRW5SUmJDblFpUktnYU1zU0NFenVaY1JOci13STZyS0gtdDBScmxObndITE9yYVZmZWU5WnJvZV9FQXBsWGlJbVFIWWZLYzZwOVE5N0dmYUQ2SQ?oc=5",
+   "title": "Agenda Bourse de la semaine du 28 décembre 2026",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tNUw3U0Z3YjV1MG1HQnJ5Vy1IaXlOOEZzeVNSTlNVR2FsREtqNi1Sa2ptTThrNW41MVJfa2hjUmx5VkxLUVRheUdjRG1nM2hGRmR6UUZyOEJSbU1rOG02X1RjWTVXMVlIYk04Yy13?oc=5",
    "source": "EduBourse",
-   "time": 1798273573000,
-   "tone": "positif"
+   "time": 1798354615000,
+   "tone": "neutre"
+  },
+  {
+   "title": "L’association chinoise des valeurs mobilières appelle à soutenir les marchés",
+   "link": "https://fr.investing.com/news/stock-market-news/lassociation-chinoise-des-valeurs-mobilieres-appelle-a-soutenir-les-marches-3746282",
+   "source": "Investing.com France",
+   "time": 1798353711000,
+   "tone": "neutre"
   }
  ],
  "portfolio": {
