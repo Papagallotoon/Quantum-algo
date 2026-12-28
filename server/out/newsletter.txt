@@ -1,4 +1,4 @@
-*Quantum Algo – dimanche 27 décembre 2026*
+*Quantum Algo – lundi 28 décembre 2026*
 
 • CAC 40 à 8 382 points : +0,3 % à la dernière séance, +5,0 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché calme.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
@@ -6,27 +6,27 @@
 • Aucune opportunité suffisamment solide aujourd'hui.
 
 *À venir (fort impact)*
-lun. 28/12 09:00 🇬🇧 Jour férié (marché fermé ou réduit)
-lun. 28/12 14:00 🇨🇦 Jour férié (marché fermé ou réduit)
 mer. 30/12 20:00 🇺🇸 Compte rendu de la dernière réunion de la Fed
 jeu. 31/12 01:00 🇯🇵 Jour férié (marché fermé ou réduit)
 jeu. 31/12 08:02 🇪🇺 German Bank Holiday
 jeu. 31/12 22:00 🇦🇺 Jour férié (marché fermé ou réduit)
+ven. 01/01 01:00 🇯🇵 Jour férié (marché fermé ou réduit)
+ven. 01/01 01:01 🇨🇳 Jour férié (marché fermé ou réduit)
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI (L'Echo)
-• Wall Street : les investisseurs attendent le compte rendu de la Fed pour clôturer une année mouvementée pour les actions américaines (Zonebourse Suisse)
-• La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année (Boursorama)
+• Le Nikkei finit en baisse de 0,49% (Investir Les Echos)
+• Les marchés actions vacillent sur fond d'inquiétudes concernant les semi-conducteurs ; le yen à son plus bas niveau en cinq mois (Zonebourse Suisse)
+• CAC 40 : +2,79 % en une semaine, et après ? (https://www.leconseilpatrimoine.fr/)
 
-*🎓 Question du jour* : Quel état financier est le plus difficile à maquiller ?
-A. Le compte de résultat
-B. Le bilan
-C. Le tableau des flux de trésorerie
-D. Le rapport du président
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q46
+*🎓 Question du jour* : Un ROE très élevé peut être trompeur car…
+A. il ignore la dette
+B. il inclut les dividendes
+C. il est calculé en dollars
+D. il dépend du cours de bourse
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q47
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 

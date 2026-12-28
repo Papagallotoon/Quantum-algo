@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "dateLabel": "dimanche 27 décembre 2026",
+ "date": "2026-12-28",
+ "dateLabel": "lundi 28 décembre 2026",
  "picks": [],
  "avoid": [],
  "indices": [
@@ -9,7 +9,7 @@
    "label": "CAC 40",
    "price": 8382.2001953125,
    "chg": 0.3173949792758757,
-   "p1S": 0.49818297624878444,
+   "p1S": 0.5,
    "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 3.8114050189901327,
@@ -20,7 +20,7 @@
    "label": "S&P 500",
    "price": 7430.93017578125,
    "chg": 0.7114001711992834,
-   "p1S": 0.50776641981051,
+   "p1S": 0.5,
    "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 3.2561219873995073,
@@ -31,7 +31,7 @@
    "label": "NASDAQ 100",
    "price": 28003.509765625,
    "chg": 0.4969334613686316,
-   "p1S": 0.5059694426036346,
+   "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
    "w1": 2.1791374299637623,
@@ -42,7 +42,7 @@
    "label": "DOW JONES",
    "price": 50539.1484375,
    "chg": 0.8635363422288211,
-   "p1S": 0.5076309756800198,
+   "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
    "w1": 3.196320735980418,
@@ -53,7 +53,7 @@
    "label": "DAX 40",
    "price": 26305.619140625,
    "chg": 1.4097549898187234,
-   "p1S": 0.503593619370268,
+   "p1S": 0.5,
    "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 5.971187841598047,
@@ -64,7 +64,7 @@
    "label": "FTSE MIB",
    "price": 51193,
    "chg": 1.1020045423126401,
-   "p1S": 0.5006055612039172,
+   "p1S": 0.5,
    "p1M": 0.5,
    "trend": "au-dessus SMA 200",
    "w1": 6.075298895588577,
@@ -73,13 +73,13 @@
   {
    "id": "nkx",
    "label": "NIKKEI 225",
-   "price": 60245.0390625,
-   "chg": -0.610986019691262,
-   "p1S": 0.5015594481934521,
+   "price": 59947.26953125,
+   "chg": -0.4942639856886588,
+   "p1S": 0.5,
    "p1M": 0.5,
    "trend": "sous SMA 200",
-   "w1": -0.39236652324070587,
-   "m1": 4.775511327101589
+   "w1": -2.4276078257039813,
+   "m1": 2.105496164881493
   }
  ],
  "brief": [
@@ -90,23 +90,6 @@
  ],
  "agenda": {
   "today": [
-   {
-    "day": "2026-12-27",
-    "dayLabel": "dim. 27/12",
-    "time": "22:00",
-    "ts": 1798405200000,
-    "cur": "AUD",
-    "country": "Australie",
-    "flag": "🇦🇺",
-    "title": "Jour férié (marché fermé ou réduit)",
-    "original": "Bank Holiday",
-    "impact": "férié",
-    "forecast": "",
-    "previous": ""
-   }
-  ],
-  "tomorrow": [],
-  "week": [
    {
     "day": "2026-12-28",
     "dayLabel": "lun. 28/12",
@@ -134,7 +117,10 @@
     "impact": "férié",
     "forecast": "",
     "previous": ""
-   },
+   }
+  ],
+  "tomorrow": [],
+  "week": [
    {
     "day": "2026-12-30",
     "dayLabel": "mer. 30/12",
@@ -356,9 +342,9 @@
   {
    "sym": "^N225",
    "label": "Nikkei 225",
-   "last": 60245.0390625,
-   "chg": -0.610986019691262,
-   "m1": 4.775511327101589
+   "last": 59947.26953125,
+   "chg": -0.4942639856886588,
+   "m1": 2.105496164881493
   },
   {
    "sym": "^STOXX50E",
@@ -370,23 +356,23 @@
   {
    "sym": "EURUSD=X",
    "label": "Euro / dollar",
-   "last": 1.067463755607605,
-   "chg": -0.2647270870675622,
-   "m1": -2.623823418843585
+   "last": 1.0698620080947876,
+   "chg": 0.22466828260763183,
+   "m1": -2.4745897091337565
   },
   {
    "sym": "BZ=F",
    "label": "Pétrole Brent",
-   "last": 87.94000244140625,
-   "chg": -2.989519072097313,
-   "m1": -3.785556922001798
+   "last": 88.41999816894531,
+   "chg": -2.6211506639001403,
+   "m1": -6.542651306915836
   },
   {
    "sym": "GC=F",
    "label": "Or",
-   "last": 3651.5,
-   "chg": 0.9091886767222279,
-   "m1": 2.5155141950309323
+   "last": 3618.10009765625,
+   "chg": -0.7842667041041973,
+   "m1": 2.327621689337378
   },
   {
    "sym": "^TNX",
@@ -398,9 +384,9 @@
   {
    "sym": "BTC-USD",
    "label": "Bitcoin",
-   "last": 49788,
-   "chg": 0.9946833635005925,
-   "m1": 7.281032727810199
+   "last": 48304.8203125,
+   "chg": -2.013938451198505,
+   "m1": 4.085141175711082
   }
  ],
  "movers": {
@@ -433,29 +419,29 @@
   ],
   "down": [
    {
-    "sym": "6981.T",
-    "name": "Murata",
-    "chg": -2.2476119123431393
-   },
-   {
-    "sym": "7011.T",
-    "name": "Mitsubishi Heavy",
-    "chg": -1.9988412514484355
-   },
-   {
-    "sym": "6954.T",
-    "name": "Fanuc",
-    "chg": -1.8292682926829285
-   },
-   {
-    "sym": "8035.T",
-    "name": "Tokyo Electron",
-    "chg": -1.7513778322106544
-   },
-   {
     "sym": "9984.T",
     "name": "SoftBank",
-    "chg": -1.7268098295328715
+    "chg": -2.342870015769316
+   },
+   {
+    "sym": "6098.T",
+    "name": "Recruit",
+    "chg": -1.6193095019859438
+   },
+   {
+    "sym": "INTC",
+    "name": "Intel",
+    "chg": -1.6034488020272075
+   },
+   {
+    "sym": "ASML",
+    "name": "ASML",
+    "chg": -1.4996205563825638
+   },
+   {
+    "sym": "ARM",
+    "name": "Arm Holdings",
+    "chg": -1.4978745873986177
    }
   ]
  },
@@ -14268,39 +14254,6 @@
    "p1": 0.5,
    "p3": 0.5,
    "x3": 0
-  },
-  {
-   "s": "BTCE.DE",
-   "n": "Bitcoin (ETC Group, ETN)",
-   "k": "crypto",
-   "e": "₿",
-   "ac": "cto",
-   "cur": "EUR",
-   "p": 38.4,
-   "d": 3.07,
-   "w": 0.5,
-   "m": -18.73,
-   "q": -36.06,
-   "y": -36.06,
-   "a": -36.06,
-   "h": [
-    59.69,
-    57.36,
-    56.96,
-    51.56,
-    49.97,
-    47.25,
-    47.5,
-    48.26,
-    47.46,
-    48.17,
-    41.02,
-    37.38,
-    38.58,
-    38.21,
-    34.9,
-    37.26
-   ]
   }
  ],
  "etfCats": {
@@ -14364,88 +14317,88 @@
  "summary": [],
  "news": [
   {
-   "title": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1nOFdHYkRNYko3LWY0QzN5U2hyYml4X0s0WnM2b2pmMndDOXYta3hPdzczU2ZHNFJmRWQ1Q01vNFlxamx5WEtyb3hKdFhhb1FDMnJWTHpPNW5BeHdhNlktLXozUkxSY0dVNU91M3dCRzJQU1RvRVpyX2ZfTGpnX3hDNjBQMDFud1hDT01kOUJybm40NXdlTmR2Qld0QTNPMjcxN1VyazB3cFM1UWdiNWViNXN1bnFqZzFHWHMzTHlHNmhuNUtuZUN3UVpLZ0tPaFBDVXdSUlE?oc=5",
-   "source": "L'Echo",
-   "time": 1798382254000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Wall Street : les investisseurs attendent le compte rendu de la Fed pour clôturer une année mouvementée pour les actions américaines",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLTFkdkNVTnZFbmEtRGFhcXpXV0JoOGlZV3BsRFBoZzYzcWxFNEpVcllKcUNsdXc4QkVCUC1MbjhvY1BQTlJoZGIxT1BOamZfYmdLcUZWSXF1TlhpNkFqaHY4SEFwSkl2ZWw1SFhQOHJsdWpQQzVEb1k0VkIwOUJIX05STS1UT1F6SWxRaERrN0haMTVGWGpzNjlzZHpFa1VjdzJwSWd1S1JrS3RIUjV3WkdRZ3JnVEx4YXA0bmVKeTZvYjdTZjVDWHc4dGc0T2RVVWdnVEFrX3NaZHBMRXFEU1pKTDZzeHZSTTFUVDdkTQ?oc=5",
-   "source": "Zonebourse Suisse",
-   "time": 1798380216000,
-   "tone": "neutre"
-  },
-  {
-   "title": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNUHIyclJQNzZwb28tTkRmS25FdUxOcVhNal9nTUhvZ2hVYnlnazdYbnFfQkZZRUlxb1lhMEdWX25PUnpHb1NQTFRJdnNjd0hWM01RWjY2b1k3YU9WX1l1QjFoYXdRaVp3clJ0TkNhZFd2bFF0blR3a3g4VE94NVYyOHRDYlFEbURwc2xZZ1JFVV9ZajZwU3lvWEg2RlFUd3EtREYxMkJXMGI0X0FEbEpoZFlZS0JBc1l4Q0RiTnExYUZPMDNOMmNPd3kzd0l4WGp5NU91VTZfZktmRzZMejVDRlMycVBGZTI5RFpVZjlnUFN3UWtjQlRCWkJKZmlIWVBnU21BT3h5Njd1aVhyX08zcGI5aFdWQUxUNkhacXREU0JOdDZHaHlWS1lJdy1YVGZUXzRuc0JNeVBsVUgzR1FKWnBCMEhxc3VCTU1oZUJUSUlDNHdGbWZpZGhR0gHfAkFVX3lxTE5sWEE2dFpZTTR3ODlfUXdzVkhSRGp4MWdVMjM1VGRNZENTQ25abU5wdkQ2eTJUQXVOZlQ0eUpBanZMUkQyVmtTUWtWOG00Y0c1YkxwczNJTDQwbjVVM2NHNHJTVDljMnhDSXk5ZUtFSzlFend3N25CMHZhZmJ5RGJoem9wbk1vbTlHWUJwdEQtT0o2SG5GcDd4QUVTbUh2eGVwemJzbGRUcVhDRk9jRFBXX0VVNWFMNkUtX0FHMkQxZmozcS1SalRIeUswZ3RvMzMyWDZkTG5CMXNNaWNrNnNsU1B6N2JyMHNsSUdIN0ZqUlJ3cXRkVnJQcVRhLUhmdkNtTnM1dVlHRkc5NGF2ZzJYNEF2bFNuSGpzZko2M1Z6UjdGMThsMW5YTWVreXlpYUUwellTNlRlM3ZyeDBnUGd0S0xjVkRwREl1OGpVR2JkZERfcUNWaGZYVXlOR2Z6SQ?oc=5",
-   "source": "Boursorama",
-   "time": 1798380039000,
-   "tone": "neutre"
-  },
-  {
-   "title": "La Fed face à un nouveau test sur le marché du travail américain",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXo0OFMyZnZjSjdIajUzVExKcWtTVzhHa1NEa0NQaTE3WEl2bFRKMVdrWlRDX1pQYU9KY19BZHE5dHZ3SXdKY2MwS3JQQS1WbHNzVG1IS3lDXzc0UVc2czd3eVRPOUxISUNwWTlETi15R2hXMUZyd3o5cmZyMWJyTUszUGFpdnNzRk81eHpna05XcEFqWVhDemc3dVltSmpMWFE?oc=5",
-   "source": "Antigua News",
-   "time": 1798378124000,
-   "tone": "neutre"
-  },
-  {
-   "title": "À Wall Street, les semi-conducteurs restent à l’écart de la hausse",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakQzWUM4Vlh6SEYweFBnZlZSRDlBbHQ0TnZmNm1jdW5kd25YaTl1UzBoYzBkWU5uUnp5UE5LTmI0Uml3cEJBTDBLOHFjS0RRWkRLN0ZteFpsYUdtQzh1eDJhR2VneHI5NXlVQ0hLSU50Ui1QUjBfOWlGclZoTkFBVWVjOEU5MHY5ZmxHN1RB?oc=5",
-   "source": "Antigua News",
-   "time": 1798377786000,
-   "tone": "positif"
-  },
-  {
-   "title": "Pétrole et gaz : la crise d'Ormuz a coûté près de 19 milliards d'euros de plus à la France en 2026, selon une étude",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaVc3V1lXblRKTHc1LXFpYVgwb3BfbkZuTWxiRnBPWURpdUlPMmc0aUJCRGdWeS1qZ2dTU0tIVmJwUFJpR21WUmRfYTdMVFU3WHJGbWlSRE5WMC1ZR3VROEZfbmh5aGZ0V29Ra1RKTzRrQ1JOV3VFR3Y3bkxUa3phdi0xM1BQMklKMGhEMHYxR3hDMkp1VkMtX3NTNDJCUjl5NEYzVko0ZklJS1RvUmJpVmp1SWFjQTI2?oc=5",
-   "source": "JeChange",
-   "time": 1798376280000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Bourse : l’Europe a raté l’IA, mais elle a battu Wall Street... deux années de suite",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3B5Y0ZFaWZFaFA0LW1yb2txbWwxN1Izb1Z0NVJzT0l2SU8yQkhpeEtDLVJjcWcxcHdhT3lhaThCaW1Zbk1kNUNOWHFGNlJncEtlUFB4bXVxZTFGazhWWDlkTmF4R0ZLTzItWU90alZPbmJlUEdjbnNNMTctbGN5OURlTzhIMTdpMG8wODhpRmNINjYxYTB2Mmw3UTRWVWN2V0hRaV9XSDhSQ2taWG5zLTR0ZUpwOVozN3RR?oc=5",
-   "source": "Le Revenu",
-   "time": 1798374660000,
-   "tone": "neutre"
-  },
-  {
-   "title": "2026, l’année où la géopolitique a fait flamber les prix de l’énergie",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSjVNWjludTFqVjNDTHdNZjdfWnBVZ3ptMWpzRHlTSFpfazBqRUs1SExNWjlPTnlmNmRTdjBMMVAwSGJ2bFcxUjFJZFdqbDB3YnVQaWVOTVZuQ3FQWElOclNMM0EzNHpJZXgxUXg2djAwS0Y4dnotNm9hem1Xa3NkVzdXYk0teGF1QXVaUk1oV3FpTTBIQjRXeFRsZXpNczF0Q3ZzRlowaU80QQ?oc=5",
-   "source": "Atlantico",
-   "time": 1798368111000,
-   "tone": "neutre"
-  },
-  {
-   "title": "Quelle puissance aura Hernández de Cos pour faire monter ou baisser les taux d’intérêt de la BCE",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR2pfQ0R4RlZhdEttYjlXSHB0eExuYXhFU3B6c3J2WGFPNUgwYVZSaGZNYW84WFA2WGJsTHFLTGZ3OU9RTUhLUmxDTnczeFo5bzZsckhZdURuVDJJcUxyalBDdkY1Z0pvb094M0d2cHcwZEZ4elVNVzN5b2t3dDU4emJRdjVJd2wydlFvV1U4a2hDamozYnljN2VPbExXYkR6YXhpYUR1akpJSzBOQ3Y2eW95Znl4cThIRDNxQVoyVlZBSVg2N3FJM0p4RDY5bG_SAdQBQVVfeXFMUGtIeDQ3Y1RfNHFSbFhLb3NwYV85eXJJZm9iRjFId2kxRHN1ajZhaW9jZ3Fsc0E1MlJaUUVNS0hQUzV3Y3RxSjZwSTVIZjZET0s5N29mSlVQaC1IYnFLUUZrWkRkTk5qRHRuS3l0OU1iWG0wSjBYM1I5WTJFeEs4ZHh4ZlFnZjRXcTdnUlJteTFVV3VvNXVjYS1rUFlRSkxwWF9EdEFDNGM3RDVMa3NzZzlwblNRdEwxOUFCYXR1UzBacEVsMHVSRURSTW1QNERNR0dEY18?oc=5",
-   "source": "Demócrata",
-   "time": 1798363338000,
+   "title": "Le Nikkei finit en baisse de 0,49%",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSS1MOGVpNU1XU0w0MER6MVd2RHU3TmFXdGo0U3otYnNDMmpnN1dERnZyZXd2TWlhdzVKZENJdFVucDVDUEdQVmRHakZzZWNtcVpzQ1ZsSW5oYVB1bndMUWY0ajRkTDhYenpWLUdtcERzWjdqbXhsWjBYTDhkMmw2dEVJUnBXeGVQOElEWGI0MGZxZ1kxbXZlT2M3V0Y3aHNCUmsyTVBn?oc=5",
+   "source": "Investir Les Echos",
+   "time": 1798439626000,
    "tone": "négatif"
   },
   {
-   "title": "UBS dévoile ses 13 valeurs biotechs small et mid-cap favorites pour 2027",
-   "link": "https://fr.investing.com/news/stock-market-news/ubs-devoile-ses-13-valeurs-biotechs-small-et-midcap-favorites-pour-2027-3746284",
-   "source": "Investing.com France",
-   "time": 1798358651000,
+   "title": "Les marchés actions vacillent sur fond d'inquiétudes concernant les semi-conducteurs ; le yen à son plus bas niveau en cinq mois",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeElqSzhEMTQ5SVMzUmVhUng0d2oyejlPTTV3ZWdPMms1dTVuQWMtWGRaWlVzMlRpakJ1VVJFNlNaLV9zbXQ3Y2NvUXJiVEZGT25Ua1RDM3pvaHdZTEszbjRpVGg2d3NyRDJZU0YwVGZUZWxOc3hGOE5zZGZBUGZpRVJ1Y3RpUENJZzg5aFplMzZ2eVd6QldHSlUxd005X1dEUmI1T1FPdUc5Q284ZWNyVG0yQV9rYTlfaHMwM1NGR3hBR1o0Mnk4NGRJc0VVckhRX3JoNmUxNUFPRHdmN3RER1V2YUQ1WWdmZ3N0REJn?oc=5",
+   "source": "Zonebourse Suisse",
+   "time": 1798438934000,
+   "tone": "négatif"
+  },
+  {
+   "title": "CAC 40 : +2,79 % en une semaine, et après ?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ2o1SFpTX2ZvR3JJcVNGRTYzN2RObWZueWp4MHpHQm9vUnJmSHQ5RVJUZTFzdXFQc3pJX3d2a20xQlNET0wyc3BIaE9ta0FoYTVWUkNrQUR1bGlzQVE3ODMyWTJ1LWhocVNvVWNQYVRRLVllRGtfdnAtOWNTY3RjM1RNc0ZEN2FWUEFGeGptOVVyUUczNi1TUEFLazdIczZ4SGc?oc=5",
+   "source": "https://www.leconseilpatrimoine.fr/",
+   "time": 1798438702000,
    "tone": "neutre"
   },
   {
-   "title": "Agenda Bourse de la semaine du 28 décembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tNUw3U0Z3YjV1MG1HQnJ5Vy1IaXlOOEZzeVNSTlNVR2FsREtqNi1Sa2ptTThrNW41MVJfa2hjUmx5VkxLUVRheUdjRG1nM2hGRmR6UUZyOEJSbU1rOG02X1RjWTVXMVlIYk04Yy13?oc=5",
-   "source": "EduBourse",
-   "time": 1798354615000,
+   "title": "Orange va créer une coentreprise pour ses data centers en France",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbEdEZi1IcWtISldoOUtsMWhVRlF2QUxKTzN0Q1BLWjJoWmlaV0NpSmxfRFIwTWc3QVdfdEJVc1laOWtnN0RlMGduNXdFb3dScUZabENUTUVCSjhWWk9PczR2Y21UN3VjSXd0bVQtLUZWOVBfUUxEdVB0eTFHaFB2dVBjRHR1MTdhSkMyRDdSLTZueFJ6ajlEcWRUTXBmRjNsZ0JyQWUwVjg3b2pCUncyS2dNVWx6SkkxSWlsSE42QTd4MjJ0QUV6b0lUY0RPSmZudXZ2NHRBcU9lZ9IB3wFBVV95cUxOQ21ucU1YaU44Q3p1clAxYTlrVWxETDBCZjVZSmpRN19NdjRhUnc5LUZvNTBldWo5SlloeG0yVkV1bW10NGVkOVc1dlN1eGdvQnhTN0lBcFAwOHF6aDliakcyR2Q0cnJja1dGRXJaT2JwN25yN0VPenBXQWVkSkpPbHBCcEtta0tCaFJCN1VCMkZrUDduRHJ0bzBTazZKV2dod2tkalJmZS1vRDk0Zmp4ZnF1RWYtclg0SnRVYTlXSDlaSXFlX0thUXNnRUZ1VUpuc19uNzB1OWxTNUFNbWNJ?oc=5",
+   "source": "Boursorama",
+   "time": 1798438500000,
    "tone": "neutre"
   },
   {
-   "title": "L’association chinoise des valeurs mobilières appelle à soutenir les marchés",
-   "link": "https://fr.investing.com/news/stock-market-news/lassociation-chinoise-des-valeurs-mobilieres-appelle-a-soutenir-les-marches-3746282",
-   "source": "Investing.com France",
-   "time": 1798353711000,
+   "title": "Les valeurs à suivre à Paris et en Europe",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWkptQUQyVmFmenh3NWx3bmxnUlEyWXpXLWZwZkRfbTRMd1VzQkc3VHIwVS1saEJDNjh0TnVFUTEwZDdTZGlvVDhCNFVKY0E2Yy0yaDhwdHYyUzA0UXlINzR3NFlZcXBGREVmdVlGNmZQTUN3ejVxWTZJNXJwX2JCczJJV2VpNkQzRENJRm5adDI4WUZQR2xRNDg5WjdRd2NNTWVDMFAxdkhpSm5iSTg1bW9fV1R6U0xFWkw00gHAAUFVX3lxTE9MWDMzdmwwcnYzb1dlU0lQVDFVWk90eDdRQl82Mlk5RkZ6ZVFveWY0VEc5WmpDTmxyV3JqYncxY1RETDc4bWd2NTRWODJNUjlwS3BBcU95YXdqUTR0MDFJLWROY0I3SlMtRTdfQ2NWbnlWT3ZtdmVCdXZBaGZEd0FsS245NTZkOXVFekV5enZrU3VrdEN3VXVmMEdFenVGNDlISzlCVUR6Q3p3RnlVOXN5QjZYUk1qZ2hkVFdvY3NUWA?oc=5",
+   "source": "Boursorama",
+   "time": 1798438024000,
    "tone": "neutre"
+  },
+  {
+   "title": "United States Dollar Index rises on FOMC caution, US-China chip tensions",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGlwNnFDNVo5MjZJeXJ2MlJvWC1iY3VXdFJFaDJTUXo2cm5wbHJXUVRMR0RyWGdzMHRiXzd5UmlYR0FfQWRITXh3eEI1NWY0N3NMS3FPdkc1SjlWYTMxNXVaZlVRNVBHVU1GXzNzQU1LeERmSXVmcHFvUXBjcnQxR1VOdWx3SmdDcWtOaWg5V2R3Y19TaEVwaUJpQnJPRm9iWERvSkQ4dEphYmNYclAxdWk3NThUXzJUbnJUSnJEUU1JcGRuV21EWEYwZEJ3YmVEeU9F?oc=5",
+   "source": "tmgm.com",
+   "time": 1798436686000,
+   "tone": "négatif"
+  },
+  {
+   "title": "Indian Rupee falls sharply as US Dollar remains firm into year-end",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnp5Sko4aV9PM2xYalAzMDI3OF93cmp0bGxLQWN0SnhSdVpkd0Q1ZVFjdnFPMmd5UC1QQ3Nkdk1saHRZTmhVR2hQQTRmSVNsSDlaUmdHTlJzMFdxRXlXWVMyY1pja1ZScHVSbHRvc0Y3dVlKZTU5RW1JeUQyVFhZeURzVU9jSzNMSjNlTDYycENsUUZmNXU5ZWRPZE8zclB3VGxHOFFheTBNUHBUV2ZIbnFsYkxQbkc0Sm15Q21RRkNqMUl1dzVVcDlBSHg?oc=5",
+   "source": "tmgm.com",
+   "time": 1798436684000,
+   "tone": "négatif"
+  },
+  {
+   "title": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1nOFdHYkRNYko3LWY0QzN5U2hyYml4X0s0WnM2b2pmMndDOXYta3hPdzczU2ZHNFJmRWQ1Q01vNFlxamx5WEtyb3hKdFhhb1FDMnJWTHpPNW5BeHdhNlktLXozUkxSY0dVNU91M3dCRzJQU1RvRVpyX2ZfTGpnX3hDNjBQMDFud1hDT01kOUJybm40NXdlTmR2Qld0QTNPMjcxN1VyazB3cFM1UWdiNWViNXN1bnFqZzFHWHMzTHlHNmhuNUtuZUN3UVpLZ0tPaFBDVXdSUlE?oc=5",
+   "source": "L'Echo",
+   "time": 1798436267000,
+   "tone": "neutre"
+  },
+  {
+   "title": "La croissance des revenus d’OpenAI ralentit et les résultats du T4 déçoivent",
+   "link": "https://fr.investing.com/news/stock-market-news/la-croissance-des-revenus-dopenai-ralentit-et-les-resultats-du-t4-decoivent-3746331",
+   "source": "Investing.com France",
+   "time": 1798435110000,
+   "tone": "positif"
+  },
+  {
+   "title": "Marchés en Asie: les restrictions américaines sur les puces minent les Bourses",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnBsT2hhQkVfZFNCN0U1MGdhTnRFM1JWVERFT2N6OE05Z0YwYzIzakt1MjQ2WnR2b3lkSXMtTDdvZEI5OWhnVW82TEY0S1Ywb2lzcmkyN3FHS3VlaFJWanVvSWZwNUFzV1M0bHA0M1M1ZlZCWXZsQ05KNE5JUGlJQ09XUnpzd2w0dndDVVVTd1hTU20yVzVaVXVadjZGS0ZlcDZQV1lBMnFtNnpGZGZCdWFnQzVQWW1zQ1dCckU2TkVPeGNRSHJDNkNYeDVCNFlscVNJ?oc=5",
+   "source": "Zonebourse Suisse",
+   "time": 1798433473000,
+   "tone": "neutre"
+  },
+  {
+   "title": "Trump fustige la Fed alors que les traders voient 85% de chances d'une hausse des taux en janvier",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS3liWE16bF82ZDFJTmkzSWF5VUFuMGM1QzNaLXBBZ09fQnFGcnI5TklMY0s5TjBLbFpMa2djckVaNTFfdl9WYWlNQUtZTXhZcVd2Nll2SkVSMHF6eTUwVFlCcmJGSThGTkRVdW9ZWXRISFFCcVJZWGhOaV9jWHMwckR3?oc=5",
+   "source": "Cryptopolitan",
+   "time": 1798433167000,
+   "tone": "positif"
+  },
+  {
+   "title": "Pourquoi l’action SK Hynix chute-t-elle aujourd’hui ?",
+   "link": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-sk-hynix-chutetelle-aujourdhui--93CH-3746329",
+   "source": "Investing.com France",
+   "time": 1798430856000,
+   "tone": "négatif"
   }
  ],
  "portfolio": {
