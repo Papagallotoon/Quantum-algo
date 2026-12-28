@@ -1,6 +1,6 @@
 *Quantum Algo – lundi 28 décembre 2026*
 
-• CAC 40 à 8 382 points : +0,3 % à la dernière séance, +5,0 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché calme.
+• CAC 40 à 8 401 points : +0,2 % à la dernière séance, +3,6 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
@@ -17,9 +17,9 @@ ven. 01/01 01:01 🇨🇳 Jour férié (marché fermé ou réduit)
 Aucune aujourd'hui.
 
 *À lire*
-• Le Nikkei finit en baisse de 0,49% (Investir Les Echos)
-• Les marchés actions vacillent sur fond d'inquiétudes concernant les semi-conducteurs ; le yen à son plus bas niveau en cinq mois (Zonebourse Suisse)
-• CAC 40 : +2,79 % en une semaine, et après ? (https://www.leconseilpatrimoine.fr/)
+• Comment le géant français Manutan veut devenir un maillon clé de la logistique de défense (Le Figaro Bourse)
+• Électricité : vingt ans après l’ouverture du marché, le bilan est loin de convaincre (Le Figaro Bourse)
+• La grippe aviaire déjà de retour en France (Le Figaro Bourse)
 
 *🎓 Question du jour* : Un ROE très élevé peut être trompeur car…
 A. il ignore la dette
