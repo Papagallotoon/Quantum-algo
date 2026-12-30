@@ -1,32 +1,35 @@
-*Quantum Algo – mardi 29 décembre 2026*
+*Quantum Algo – mercredi 30 décembre 2026*
 
-• CAC 40 à 8 400 points : −0,0 % à la dernière séance, +3,0 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
-• Pas d'annonce macroéconomique majeure aujourd'hui.
+• CAC 40 à 8 396 points : −0,1 % à la dernière séance, +2,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
+• 1 annonce(s) à fort impact aujourd'hui, la première à 20:00 (Compte rendu de la dernière réunion de la Fed, Etats-Unis) : volatilité possible autour de ces horaires.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
+*Agenda (fort impact)*
+20:00 🇺🇸 Compte rendu de la dernière réunion de la Fed
+
 *À venir (fort impact)*
-mer. 30/12 20:00 🇺🇸 Compte rendu de la dernière réunion de la Fed
 jeu. 31/12 01:00 🇯🇵 Jour férié (marché fermé ou réduit)
 jeu. 31/12 08:02 🇪🇺 German Bank Holiday
 jeu. 31/12 22:00 🇦🇺 Jour férié (marché fermé ou réduit)
 ven. 01/01 01:00 🇯🇵 Jour férié (marché fermé ou réduit)
 ven. 01/01 01:01 🇨🇳 Jour férié (marché fermé ou réduit)
+ven. 01/01 08:00 🇨🇭 Jour férié (marché fermé ou réduit)
 
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Starbucks mise sur les bouchées pizza et les snacks pour booster son activité alimentaire de 6 milliards $ (Investing.com France)
-• Trump sème le chaos, Wall Street cultive l'indifférence (Zonebourse Suisse)
-• Pourquoi l’action Universal Technical Institute monte-t-elle aujourd’hui ? (Investing.com France)
+• Indian Rupee weakens further as US Dollar extends rally (tmgm.com)
+• Le ralentissement des investissements dans l’IA entraînera une baisse des taux d’intérêt (Morningstar)
+• Gaz, pétrole : cinq graphiques pour comprendre le grand tumulte qui bouleverse les marchés (Les Echos)
 
-*🎓 Question du jour* : Dette nette / EBITDA de 4,5 pour un industriel signifie…
-A. une dette très confortable
-B. un endettement élevé à surveiller
-C. aucune dette
-D. une entreprise en croissance
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q48
+*🎓 Question du jour* : Pour une valeur cyclique, un PER très bas au sommet du cycle est souvent…
+A. une affaire à saisir
+B. un piège : les bénéfices sont au plus haut et vont baisser
+C. sans importance
+D. un signe de croissance
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q49
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
