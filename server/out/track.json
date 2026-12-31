@@ -1,30 +1,30 @@
 {
- "updatedAt": "2026-12-31T06:46:53.193Z",
+ "updatedAt": "2026-12-31T15:57:38.910Z",
  "since": "10/10/2026",
  "byHorizon": {
   "1J": {
-   "n": 17994,
+   "n": 18315,
    "hit": 0,
    "nConf": 0,
    "hitConf": 0,
    "brier": 0.25
   },
   "1S": {
-   "n": 13087,
+   "n": 13248,
    "hit": 173,
    "nConf": 0,
    "hitConf": 0,
-   "brier": 0.25107229570184136
+   "brier": 0.2510592643304648
   },
   "1M": {
-   "n": 8987,
-   "hit": 4720,
+   "n": 9148,
+   "hit": 4814,
    "nConf": 589,
    "hitConf": 319,
-   "brier": 0.24917541160453896
+   "brier": 0.24916566554110114
   }
  },
- "pending": 21683,
+ "pending": 21684,
  "picks": [
   {
    "d": "11/10",
@@ -39,7 +39,7 @@
   "n": 1,
   "avg": 8.46,
   "winRate": 1,
-  "benchAvg": 0.5364931996240648
+  "benchAvg": 0.5592756664034626
  },
  "changes": [
   "23/12 - 1M : nouvelle configuration adoptee (ridge alpha=0.0005), 50.5 % de bonnes directions sur 120 seances test",
