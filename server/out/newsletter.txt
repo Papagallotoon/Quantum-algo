@@ -1,32 +1,24 @@
-*Quantum Algo – jeudi 31 décembre 2026*
+*Quantum Algo – vendredi 1 janvier 2027*
 
 • CAC 40 à 8 378 points : −0,3 % à la dernière séance, +1,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
 • Pas de tendance nette des indices à 1 mois.
 • Aucune opportunité suffisamment solide aujourd'hui.
 
-*À venir (fort impact)*
-ven. 01/01 01:00 🇯🇵 Jour férié (marché fermé ou réduit)
-ven. 01/01 01:01 🇨🇳 Jour férié (marché fermé ou réduit)
-ven. 01/01 08:00 🇨🇭 Jour férié (marché fermé ou réduit)
-ven. 01/01 08:01 🇪🇺 French Bank Holiday
-ven. 01/01 08:02 🇪🇺 German Bank Holiday
-ven. 01/01 08:03 🇪🇺 Italian Bank Holiday
-
 *Opportunités*
 Aucune aujourd'hui.
 
 *À lire*
-• Wall Street : trois risques à surveiller en 2027 (Le Revenu)
-• Bourse : +2,80 % pour le CAC 40, +375 % pour Soitec, −69 % pour Stellantis… les grands écarts de 2026 (Idéal Investisseur)
-• Bourse: Wall Street ouvre en baisse sa dernière séance de l’année (Les Affaires)
+• CAC 40 : en 2026, les dividendes font plus que doubler la hausse de l'indice (Mediaterranee)
+• CAC 40 en 2026 : +2,8 %, Paris à la traîne en Europe (business-times.fr)
+• Marché : Il y en aura deux de moins qu'en 2026... Quel est le calendrier des jours fériés à la Bourse de Paris en 2027? (BFM Bourse)
 
-*🎓 Question du jour* : Un PMI à 47 indique…
-A. une expansion
-B. une contraction de l'activité
-C. une inflation forte
-D. une hausse de taux
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q50
+*🎓 Question du jour* : Que représente une action ?
+A. Un prêt fait à une entreprise
+B. Une part de propriété d'une entreprise
+C. Une garantie de dividende
+D. Un contrat à durée limitée
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q01
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
