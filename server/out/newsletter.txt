@@ -1,4 +1,4 @@
-*Quantum Algo – vendredi 1 janvier 2027*
+*Quantum Algo – samedi 2 janvier 2027*
 
 • CAC 40 à 8 378 points : −0,3 % à la dernière séance, +1,9 % sur un mois, au-dessus de sa moyenne 200 jours ; pas d'avis net à 1 mois (≈ pile ou face), climat de marché normal.
 • Pas d'annonce macroéconomique majeure aujourd'hui.
@@ -9,16 +9,16 @@
 Aucune aujourd'hui.
 
 *À lire*
-• Wall Street en 2027 : pourquoi 1 300 points séparent les prévisions de deux grandes banques (Tunisie Numérique)
-• Nvidia chute, l’or recule, le pétrole bondit : l’année boursière 2026 a tout bousculé (Le Télégramme)
-• CAC40 : Sur la réserve avant la BCE (Bourse Direct)
+• Sbf 120 : Soitec, STMicro, OVH, Stellantis, Alstom, Kering… Voici les tops et les flops de 2026 sur le SBF 120, le deuxième grand indice de la Bourse de Paris (BFM Bourse)
+• CAC 40 PUT 7000 12/28 (10) (Bourse Direct)
+• ORANGE Cours Action ORA, Cotation Bourse Euronext Paris (Boursorama)
 
-*🎓 Question du jour* : Que représente une action ?
-A. Un prêt fait à une entreprise
-B. Une part de propriété d'une entreprise
-C. Une garantie de dividende
-D. Un contrat à durée limitée
-Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q01
+*🎓 Question du jour* : Qu'est-ce que le « spread » ?
+A. L'écart entre le prix acheteur (bid) et le prix vendeur (ask)
+B. Les frais de garde annuels
+C. La variation du jour
+D. Le dividende annuel
+Réponse : https://papagallotoon.github.io/Quantum-algo/#/apprendre/q/q02
 
 Détails : https://papagallotoon.github.io/Quantum-algo/
 
