@@ -491,7 +491,7 @@
    }
   }
  },
- "createdAt": "2027-01-02T06:46:34.104Z",
+ "createdAt": "2027-01-02T15:02:10.765Z",
  "universe": 260,
  "summary": "Modèle ré-entraîné le 02/01 sur 260 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
  "report": {
@@ -778,16 +778,7 @@
    "BREVO_API_KEY": "absent",
    "CALLMEBOT_PHONE": "absent",
    "CALLMEBOT_APIKEY": "absent",
-   "event": "workflow_dispatch"
-  },
-  "subscribers": 4,
-  "subs": {
-   "configured": true,
-   "at": "2027-01-02T06:50:34.876Z",
-   "count": 4,
-   "sameAsOwner": 0,
-   "sent": 4,
-   "errors": []
+   "event": "schedule"
   }
  }
 }
